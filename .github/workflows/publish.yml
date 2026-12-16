@@ -1,0 +1,77 @@
+name: collect-and-publish
+
+on:
+  schedule:
+    - cron: "0 3,9 * * *"        # 매일 12:00, 18:00 (KST)
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "과거 N일치 공시부터 다시 수집 (처음 한 번은 60 권장, 평소엔 0)"
+        default: "0"
+      rates_from:
+        description: "이 날짜 이후 발행분의 빈 금리를 다시 조회 (예: 2026-11-27, 평소엔 비움)"
+        default: ""
+  push:                           # PC에서 수집해 올린 경우: 수집은 건너뛰고 게시만
+    branches: [main]
+    paths: ["site/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: abs-monitor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    # 저장소 변수 COLLECT_ON_GITHUB 를 false 로 두면 GitHub에서는 수집하지 않는다(PC 수집 전용)
+    if: github.event_name != 'push' && vars.COLLECT_ON_GITHUB != 'false'
+    # 저장소 변수 RUNNER_LABEL 에 self-hosted 를 넣으면 국내 회선의 자체 러너(PC·서버)에서 수집한다
+    runs-on: ${{ vars.RUNNER_LABEL || 'ubuntu-latest' }}
+    timeout-minutes: 240
+    defaults:
+      run:
+        shell: bash
+    env:
+      KOFIA_PROXY: ${{ secrets.KOFIA_PROXY }}   # 국내 프록시를 쓸 때만 등록(없으면 직접 접속)
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 수집
+        run: |
+          python -m collector.build --check-kofia || echo "::warning::이 러너에서는 KOFIA 접속이 안 됩니다 — README의 'KOFIA 금리 수집' 절을 보세요"
+          ARGS=(--backfill "${{ github.event.inputs.backfill || '0' }}")
+          if [ -n "${{ github.event.inputs.rates_from }}" ]; then ARGS+=(--rates-from "${{ github.event.inputs.rates_from }}"); fi
+          python -m collector.build "${ARGS[@]}"
+      - name: 결과 저장
+        run: |
+          git config user.name "abs-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/store.json site/data.js
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') 수집"
+          git push
+
+  deploy:
+    needs: collect
+    if: always() && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main                # 방금 수집해 올린 커밋까지 포함
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
