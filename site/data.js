@@ -1,4 +1,4 @@
-window.ABS_META = {"generated_at": "2026-12-17 08:23", "retain_days": 180, "sources": {"KIS": {"count": 60, "error": null, "last_ok": "2026-12-17 08:19", "last_try": "2026-12-17 08:19", "ok": true, "pending": 0}, "KOFIA": {"error": "모든 접속 설정 실패 — 응답 없음(시간 초과) — 회선 차단 가능성 | 원문:  port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x7647ffe50fb0>, 'Con", "filled": 0, "last_ok": "2026-12-16 18:01", "last_try": "2026-12-17 08:22", "ok": false, "pending": 23}, "KR": {"count": 79, "error": null, "last_ok": "2026-12-17 08:19", "last_try": "2026-12-17 08:19", "ok": true, "pending": 0}, "NICE": {"count": 227, "error": "400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/dayRatingNews.do?secuTyp=ABS&strDate=2026-12-10&endDate=2026-12-16&today=2026-12-17&cmpCd=&seriesNm=", "last_ok": "2026-12-16 18:00", "last_try": "2026-12-17 08:19", "ok": false, "pending": 0}, "NICE_SPC": {"date": "2026-12-16", "matched": 1389, "total": 2596}, "SCR": {"count": 5, "error": "HTTPSConnectionPool(host='www.scri.co.kr', port=443): Max retries exceeded with url: /sub/Grade_Notice/Date.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.scri.co.kr', port=443) at 0x76", "last_ok": "2026-12-16 18:01", "last_try": "2026-12-17 08:19", "ok": false, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-17 08:41", "retain_days": 180, "sources": {"KIS": {"count": 60, "error": null, "last_ok": "2026-12-17 08:41", "last_try": "2026-12-17 08:41", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2026-12-17 08:41", "last_try": "2026-12-17 08:41", "ok": true, "pending": 12}, "KR": {"count": 79, "error": null, "last_ok": "2026-12-17 08:41", "last_try": "2026-12-17 08:41", "ok": true, "pending": 0}, "NICE": {"count": 222, "error": null, "last_ok": "2026-12-17 08:41", "last_try": "2026-12-17 08:41", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1407, "total": 2612}, "SCR": {"count": 5, "error": null, "last_ok": "2026-12-17 08:41", "last_try": "2026-12-17 08:41", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "PF",
@@ -201,9 +201,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "농협은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 농협은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "포르티스제이차",
@@ -402,10 +403,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.1,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.1,
+"n": 19,
+"top": 4.1,
+"wavg": 4.1
+},
 "kofia_maturity": null
 },
 {
@@ -624,9 +630,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "우리희망제4차",
@@ -665,9 +672,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "우리희망제4차",
@@ -706,9 +714,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "우리희망제4차",
@@ -747,9 +756,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "우리희망제4차",
@@ -982,10 +992,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.5,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.5,
+"n": 1,
+"top": 4.5,
+"wavg": 4.5
+},
 "kofia_maturity": null
 },
 {
@@ -1019,14 +1034,14 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": 4.03,
-"kofia_rate_source": "매출",
+"kofia_rate": 4.04,
+"kofia_rate_source": "직접매입(할인)",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 4.03,
-"n": 6,
-"top": 4.03,
-"wavg": 4.03
+"min": 4.04,
+"n": 22,
+"top": 4.04,
+"wavg": 4.04
 },
 "kofia_maturity": null
 },
@@ -1062,13 +1077,13 @@ window.ABS_DATA = [
 "NICE"
 ],
 "kofia_rate": 4.05,
-"kofia_rate_source": "매출",
+"kofia_rate_source": "직접매입(할인)",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 4.04,
-"n": 8,
-"top": 4.04,
-"wavg": 4.04
+"min": 4.05,
+"n": 16,
+"top": 4.05,
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -1105,14 +1120,14 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": 4.04,
-"kofia_rate_source": "매출",
+"kofia_rate": 4.05,
+"kofia_rate_source": "직접매입(할인)",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 4.04,
-"n": 4,
-"top": 4.04,
-"wavg": 4.04
+"min": 4.05,
+"n": 10,
+"top": 4.05,
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -1188,10 +1203,10 @@ window.ABS_DATA = [
 "kofia_rate_source": "매출",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 4.29,
-"n": 1,
-"top": 4.29,
-"wavg": 4.29
+"min": 4.25,
+"n": 2,
+"top": 4.25,
+"wavg": 4.27
 },
 "kofia_maturity": null
 },
@@ -1226,10 +1241,13 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.5,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.5,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -1263,10 +1281,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.04,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.04,
+"n": 6,
+"top": 4.04,
+"wavg": 4.04
+},
 "kofia_maturity": null
 },
 {
@@ -1300,10 +1323,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.05,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.05,
+"n": 2,
+"top": 4.05,
+"wavg": 4.05
+},
 "kofia_maturity": null
 },
 {
@@ -1339,22 +1367,23 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": 4.04,
-"kofia_rate_source": "매출",
+"kofia_rate": 4.05,
+"kofia_rate_source": "직접매입(할인)",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 4.04,
-"n": 6,
-"top": 4.04,
-"wavg": 4.04
+"min": 4.05,
+"n": 40,
+"top": 4.05,
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "시그니처제일차",
@@ -1393,9 +1422,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "시그니처제일차",
@@ -1434,9 +1464,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "시그니처제일차",
@@ -1475,9 +1506,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "우리은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 우리은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "시그니처제일차",
@@ -1980,19 +2012,20 @@ window.ABS_DATA = [
 "kofia_rate_source": "매출",
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
-"min": 3.8,
-"n": 1,
+"min": 3.5,
+"n": 2,
 "top": 3.8,
-"wavg": 3.8
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA",
-"asset": "정기예금",
+"asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(원화)",
 "의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "국민사랑제8차",
@@ -2032,9 +2065,10 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA",
-"asset": "정기예금",
+"asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(원화)",
 "의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "국민사랑제8차",
@@ -2074,9 +2108,10 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA",
-"asset": "정기예금",
+"asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(원화)",
 "의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "국민사랑제8차",
@@ -2118,9 +2153,10 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA",
-"asset": "정기예금",
+"asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(원화)",
 "의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "국민사랑제8차",
@@ -4711,11 +4747,16 @@ window.ABS_DATA = [
 "agencies": [
 "KR"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
-"kofia_maturity": null
+"kofia_rate": 4.2,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.2,
+"n": 1,
+"top": 4.2,
+"wavg": 4.2
+},
+"kofia_maturity": "2027.03.14"
 },
 {
 "pf": "Non-PF",
@@ -5078,11 +5119,16 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
-"kofia_maturity": null
+"kofia_rate": 3.75,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 3.75,
+"n": 1,
+"top": 3.75,
+"wavg": 3.75
+},
+"kofia_maturity": "2026.12.23"
 },
 {
 "pf": "Non-PF",
@@ -29725,11 +29771,11 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "PF",
+"pf": "Non-PF",
 "pf_source": "KOFIA",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: PF AB · 대출채권",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권"
 ],
 "spc_name": "어센트문래제일차",
@@ -61323,11 +61369,11 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "PF",
+"pf": "Non-PF",
 "pf_source": "KOFIA",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: PF AB · 대출채권",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권"
 ],
 "spc_name": "어센트문래제일차",
@@ -87717,11 +87763,11 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "PF",
+"pf": "Non-PF",
 "pf_source": "KOFIA",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: PF AB · 대출채권",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권"
 ],
 "spc_name": "어센트문래제일차",
