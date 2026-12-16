@@ -200585,41 +200585,6 @@
    "series": "4-1",
    "spc_name": "글로리고덕제이차"
   },
-  "글로리배방제일차|ABSTB|4": {
-   "arranger": "한국투자증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.18",
-     "prev": null,
-     "rating": "A2+(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "한화",
-     "detail": "㈜한화의 자금보충 및 채무인수 의무로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "800",
-   "issue_date": "2026.06.19",
-   "key_name": "글로리배방제일차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 4.1,
-   "kofia_rate_detail": {
-    "min": 3.5,
-    "n": 10,
-    "top": 4.1,
-    "wavg": 4.05
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "매출",
-   "maturity_date": "2026.08.06",
-   "sec_type": "ABSTB",
-   "series": "4",
-   "spc_name": "글로리배방제일차"
-  },
   "글로리세운제일차|ABCP|2-2": {
    "arranger": "한국투자증권",
    "by_agency": {
@@ -203577,111 +203542,6 @@
    "sec_type": "ABCP",
    "series": "5-3",
    "spc_name": "농협베스트제1차"
-  },
-  "농협베스트제2차|ABCP|3-1": {
-   "arranger": "부국증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.19",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "농협은행",
-     "detail": "정기예금 원리금 상환의무자인 농협은행㈜의 신용도 수준으로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "2,000",
-   "issue_date": "2026.06.19",
-   "key_name": "농협베스트제2차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 3.12,
-   "kofia_rate_detail": {
-    "min": 3.12,
-    "n": 40,
-    "top": 3.12,
-    "wavg": 3.12
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "직접매입(할인)",
-   "maturity_date": "2026.08.27",
-   "sec_type": "ABCP",
-   "series": "3-1",
-   "spc_name": "농협베스트제2차"
-  },
-  "농협베스트제2차|ABCP|3-2": {
-   "arranger": "부국증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.19",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "농협은행",
-     "detail": "정기예금 원리금 상환의무자인 농협은행㈜의 신용도 수준으로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "400",
-   "issue_date": "2026.06.19",
-   "key_name": "농협베스트제2차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 3.14,
-   "kofia_rate_detail": {
-    "min": 3.14,
-    "n": 8,
-    "top": 3.14,
-    "wavg": 3.14
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "직접매입(할인)",
-   "maturity_date": "2026.09.07",
-   "sec_type": "ABCP",
-   "series": "3-2",
-   "spc_name": "농협베스트제2차"
-  },
-  "농협베스트제2차|ABCP|3-3": {
-   "arranger": "부국증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.19",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "농협은행",
-     "detail": "정기예금 원리금 상환의무자인 농협은행㈜의 신용도 수준으로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "2.29",
-   "issue_date": "2026.06.19",
-   "key_name": "농협베스트제2차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 3.6,
-   "kofia_rate_detail": {
-    "min": 3.6,
-    "n": 1,
-    "top": 3.6,
-    "wavg": 3.6
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "직접매입(할인)",
-   "maturity_date": "2027.03.11",
-   "sec_type": "ABCP",
-   "series": "3-3",
-   "spc_name": "농협베스트제2차"
   },
   "농협베스트제2차|ABCP|4-1": {
    "arranger": "부국증권",
@@ -216000,41 +215860,6 @@
    "sec_type": "ABSTB",
    "series": "1",
    "spc_name": "뉴알바트로스제일차"
-  },
-  "뉴월드가산제오차|ABSTB|1": {
-   "arranger": "엔에이치투자증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.18",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "엔에이치투자증권",
-     "detail": "엔에이치투자증권㈜의 사모사채 인수의무로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "800",
-   "issue_date": "2026.06.19",
-   "key_name": "뉴월드가산제오차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 3.85,
-   "kofia_rate_detail": {
-    "min": 3.75,
-    "n": 8,
-    "top": 3.75,
-    "wavg": 3.8
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "매출",
-   "maturity_date": "2026.07.20",
-   "sec_type": "ABSTB",
-   "series": "1",
-   "spc_name": "뉴월드가산제오차"
   },
   "뉴월드가산제오차|ABSTB|10": {
    "arranger": "엔에이치투자증권",
@@ -287839,41 +287664,6 @@
    "series": "1",
    "spc_name": "센티넬지엠제삼십일차"
   },
-  "센티넬지엠제십팔차|ABSTB|1": {
-   "arranger": "엔에이치투자증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.18",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "엔에이치투자증권",
-     "detail": "엔에이치투자증권㈜의 사모사채 인수의무로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "100",
-   "issue_date": "2026.06.19",
-   "key_name": "센티넬지엠제십팔차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 3.85,
-   "kofia_rate_detail": {
-    "min": 3.75,
-    "n": 2,
-    "top": 3.75,
-    "wavg": 3.8
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "매출",
-   "maturity_date": "2026.07.20",
-   "sec_type": "ABSTB",
-   "series": "1",
-   "spc_name": "센티넬지엠제십팔차"
-  },
   "센티넬지엠제십팔차|ABSTB|10": {
    "arranger": "엔에이치투자증권",
    "by_agency": {
@@ -346719,34 +346509,6 @@
    "series": "9",
    "spc_name": "올디비"
   },
-  "와이디옥정제삼차|ABSTB|30": {
-   "arranger": "대신증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.19",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "대신증권",
-     "detail": "대신증권㈜의 대출채권 매입 및 사모사채 인수 확약으로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "122",
-   "issue_date": "2026.06.19",
-   "key_name": "와이디옥정제삼차",
-   "kofia_done": true,
-   "kofia_rate": null,
-   "kofia_rate_lag_days": null,
-   "kofia_rate_source": null,
-   "maturity_date": "2026.07.21",
-   "sec_type": "ABSTB",
-   "series": "30",
-   "spc_name": "와이디옥정제삼차"
-  },
   "와이디옥정제삼차|ABSTB|31": {
    "arranger": "대신증권",
    "by_agency": {
@@ -371462,41 +371224,6 @@
    "series": "5",
    "spc_name": "이터널음성제일차"
   },
-  "이터널음성제일차|ABSTB|4": {
-   "arranger": "한국투자증권",
-   "by_agency": {
-    "NICE": {
-     "eval_date": "2026.06.18",
-     "prev": null,
-     "rating": "A2(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "아이파크현대산업개발",
-     "detail": "아이파크현대산업개발㈜의 자금보충 및 채무인수 의무로 통제"
-    }
-   ],
-   "detail_source": "NICE",
-   "issue_amount": "355",
-   "issue_date": "2026.06.19",
-   "key_name": "이터널음성제일차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 4.15,
-   "kofia_rate_detail": {
-    "min": 4.1,
-    "n": 2,
-    "top": 4.1,
-    "wavg": 4.12
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "매출",
-   "maturity_date": "2026.09.04",
-   "sec_type": "ABSTB",
-   "series": "4",
-   "spc_name": "이터널음성제일차"
-  },
   "이터널제일차|ABCP|5-1": {
    "arranger": "유진투자증권",
    "by_agency": {
@@ -392928,41 +392655,6 @@
    "sec_type": "ABCP",
    "series": "3-2",
    "spc_name": "케이에이치엘제삼차"
-  },
-  "케이에이치엘제십육차|ABCP|3-2": {
-   "arranger": "한국투자증권",
-   "by_agency": {
-    "KIS": {
-     "eval_date": "2026.06.19",
-     "prev": null,
-     "rating": "A1(sf)"
-    }
-   },
-   "credit_supports": [
-    {
-     "company": "현대건설",
-     "detail": "현대건설(주)의 기초자산 연대보증"
-    }
-   ],
-   "detail_source": "KIS",
-   "issue_amount": "2",
-   "issue_date": "2026.06.19",
-   "key_name": "케이에이치엘제십육차",
-   "kofia_done": true,
-   "kofia_maturity": null,
-   "kofia_rate": 5.0,
-   "kofia_rate_detail": {
-    "min": 5.0,
-    "n": 1,
-    "top": 5.0,
-    "wavg": 5.0
-   },
-   "kofia_rate_lag_days": 0,
-   "kofia_rate_source": "직접매입(할인)",
-   "maturity_date": "2026.12.18",
-   "sec_type": "ABCP",
-   "series": "3-2",
-   "spc_name": "케이에이치엘제십육차"
   },
   "케이에이치엘제십육차|ABCP|5-2": {
    "arranger": "한국투자증권",
@@ -423936,35 +423628,35 @@
  },
  "sources": {
   "KIS": {
-   "count": 70,
+   "count": 60,
    "error": null,
-   "last_ok": "2026-12-16 18:00",
-   "last_try": "2026-12-16 18:00",
+   "last_ok": "2026-12-17 08:19",
+   "last_try": "2026-12-17 08:19",
    "ok": true,
    "pending": 0
   },
   "KOFIA": {
-   "error": null,
-   "filled": 37,
+   "error": "모든 접속 설정 실패 — 응답 없음(시간 초과) — 회선 차단 가능성 | 원문:  port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofiabond.or.kr', port=443) at 0x7647ffe50fb0>, 'Con",
+   "filled": 0,
    "last_ok": "2026-12-16 18:01",
-   "last_try": "2026-12-16 18:01",
-   "ok": true,
-   "pending": 19
+   "last_try": "2026-12-17 08:22",
+   "ok": false,
+   "pending": 23
   },
   "KR": {
-   "count": 90,
+   "count": 79,
    "error": null,
-   "last_ok": "2026-12-16 18:01",
-   "last_try": "2026-12-16 18:00",
+   "last_ok": "2026-12-17 08:19",
+   "last_try": "2026-12-17 08:19",
    "ok": true,
    "pending": 0
   },
   "NICE": {
    "count": 227,
-   "error": null,
+   "error": "400 Client Error: Bad Request for url: https://www.nicerating.com/disclosure/dayRatingNews.do?secuTyp=ABS&strDate=2026-12-10&endDate=2026-12-16&today=2026-12-17&cmpCd=&seriesNm=",
    "last_ok": "2026-12-16 18:00",
-   "last_try": "2026-12-16 18:00",
-   "ok": true,
+   "last_try": "2026-12-17 08:19",
+   "ok": false,
    "pending": 0
   },
   "NICE_SPC": {
@@ -423974,10 +423666,10 @@
   },
   "SCR": {
    "count": 5,
-   "error": null,
+   "error": "HTTPSConnectionPool(host='www.scri.co.kr', port=443): Max retries exceeded with url: /sub/Grade_Notice/Date.jsp (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.scri.co.kr', port=443) at 0x76",
    "last_ok": "2026-12-16 18:01",
-   "last_try": "2026-12-16 18:01",
-   "ok": true,
+   "last_try": "2026-12-17 08:19",
+   "ok": false,
    "pending": 0
   }
  },
@@ -424191,11 +423883,6 @@
   "글로리고덕제이차": {
    "kofia_asset": "대출채권",
    "kofia_div": "PF AB"
-  },
-  "글로리배방제일차": {
-   "kofia_asset": "대출채권",
-   "kofia_div": "PF AB",
-   "nice_asset": "PF대출채권"
   },
   "글로리세운제일차": {
    "kofia_asset": "대출채권",
