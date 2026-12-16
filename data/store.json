@@ -423688,32 +423688,32 @@
   "KIS": {
    "count": 60,
    "error": null,
-   "last_ok": "2026-12-17 08:41",
-   "last_try": "2026-12-17 08:41",
+   "last_ok": "2026-12-17 08:44",
+   "last_try": "2026-12-17 08:44",
    "ok": true,
    "pending": 0
   },
   "KOFIA": {
    "error": null,
    "filled": 0,
-   "last_ok": "2026-12-17 08:41",
-   "last_try": "2026-12-17 08:41",
+   "last_ok": "2026-12-17 08:44",
+   "last_try": "2026-12-17 08:44",
    "ok": true,
    "pending": 12
   },
   "KR": {
    "count": 79,
    "error": null,
-   "last_ok": "2026-12-17 08:41",
-   "last_try": "2026-12-17 08:41",
+   "last_ok": "2026-12-17 08:44",
+   "last_try": "2026-12-17 08:44",
    "ok": true,
    "pending": 0
   },
   "NICE": {
    "count": 222,
    "error": null,
-   "last_ok": "2026-12-17 08:41",
-   "last_try": "2026-12-17 08:41",
+   "last_ok": "2026-12-17 08:44",
+   "last_try": "2026-12-17 08:44",
    "ok": true,
    "pending": 0
   },
@@ -423725,8 +423725,8 @@
   "SCR": {
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-17 08:41",
-   "last_try": "2026-12-17 08:41",
+   "last_ok": "2026-12-17 08:44",
+   "last_try": "2026-12-17 08:44",
    "ok": true,
    "pending": 0
   }
