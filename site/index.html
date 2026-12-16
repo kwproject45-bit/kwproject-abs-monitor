@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유동화증권(ABSTB·ABCP) 등급공시 모니터</title>
+<link rel="stylesheet" href="vendor/tabulator_simple.min.css">
+<style>
+  /* 네이비 + 핑크 + 흰색. 흰 바탕에 표 머리글은 네이비, 강조와 경고는 핑크 */
+  :root { --navy: #17255a; --pink: #e5007d; --ink: #1c2333; --sub: #5b6478; --line: #dfe3ec;
+          --navy-tint: #f3f5fb; --pink-tint: #fdeaf4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); border-top: 6px solid var(--navy);
+         font: 13.5px/1.55 "다키 L", "Daki L", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main { max-width: 1480px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1 { font-size: 21px; font-weight: 700; color: var(--navy); margin: 0 0 8px; padding-left: 11px;
+       border-left: 5px solid var(--pink); line-height: 1.25; }
+  .sub { color: var(--sub); font-size: 12.5px; }
+  .status { margin: 4px 0 0; font-size: 12.5px; color: var(--sub); }
+  .status span + span::before { content: " · "; color: var(--line); }
+  .status .bad { color: var(--pink); }
+  .alert { margin: 10px 0 0; padding: 8px 12px; background: var(--pink-tint); border-left: 3px solid var(--pink); font-size: 12.5px; }
+  .alert b { font-weight: 400; color: var(--pink); }
+  details { margin: 14px 0 4px; font-size: 12.5px; color: var(--sub); }
+  details p { margin: 6px 0 0 14px; }
+  details b { font-weight: 400; color: var(--navy); }
+  summary { cursor: pointer; color: var(--navy); }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 16px 0 8px; }
+  .filters label { font-size: 12.5px; color: var(--sub); display: flex; align-items: center; gap: 6px; }
+  select, input[type=search] { font: inherit; color: var(--ink); background: #fff; border: 1px solid #c3c9d8;
+         border-radius: 3px; padding: 4px 6px; }
+  select:focus, input[type=search]:focus { outline: 2px solid var(--pink); outline-offset: 0; border-color: var(--pink); }
+  input[type=search] { width: 200px; }
+  #count { margin-left: auto; font-size: 12.5px; color: var(--navy); }
+  .unit { text-align: right; font-size: 12px; color: var(--sub); margin: 0 0 3px; }
+
+  .tabulator { font-size: 13px; background: #fff; color: var(--ink); border: 0; border-bottom: 2px solid var(--navy); }
+  .tabulator .tabulator-header { background: var(--navy); border-bottom: 2px solid var(--pink); font-weight: 400; }
+  .tabulator .tabulator-header .tabulator-col,
+  .tabulator .tabulator-header .tabulator-col.tabulator-frozen { background: var(--navy); border-right: 0; color: #fff; }
+  .tabulator .tabulator-header .tabulator-col .tabulator-col-content { padding: 8px 8px; }
+  .tabulator .tabulator-header .tabulator-col .tabulator-col-title { font-weight: 400; }
+  .tabulator .tabulator-header .tabulator-col.tabulator-sortable:hover { background: #22347a; }
+  .tabulator .tabulator-header .tabulator-col.tabulator-sortable[aria-sort="none"] .tabulator-col-content .tabulator-col-sorter .tabulator-arrow { border-bottom-color: rgba(255,255,255,.45); }
+  .tabulator .tabulator-header .tabulator-col.tabulator-sortable[aria-sort="ascending"] .tabulator-col-content .tabulator-col-sorter .tabulator-arrow { border-bottom-color: var(--pink); }
+  .tabulator .tabulator-header .tabulator-col.tabulator-sortable[aria-sort="descending"] .tabulator-col-content .tabulator-col-sorter .tabulator-arrow { border-top-color: var(--pink); }
+  .tabulator-row, .tabulator-row.tabulator-row-even { background: #fff; color: var(--ink); border-bottom: 1px solid var(--line); }
+  .tabulator-row.tabulator-selectable:hover { background: var(--pink-tint); }
+  .tabulator-row .tabulator-cell { border-right: 0; padding: 6px 8px; }
+  .tabulator-row .tabulator-cell.tabulator-frozen { color: var(--navy); border-right: 1px solid var(--line); }
+  .tabulator .tabulator-tableholder .tabulator-placeholder .tabulator-placeholder-contents { font-weight: 400; font-size: 13px; color: var(--sub); }
+  .tier { display: inline-block; width: 7px; height: 7px; margin-right: 6px; vertical-align: 1px; border-radius: 50%; }
+  .r-a1 { background: #17255a; } .r-a2p { background: #4a5fae; } .r-a2 { background: #7d8fd0; } .r-a2m { background: #b3bfe6; }
+  .r-a3p { background: #f7a8d2; } .r-a3 { background: #ee5aa9; } .r-a3m { background: #e5007d; }
+  .r-b { background: #8f004e; } .r-etc { background: #bfc4d0; }
+  .muted { color: #9aa1b2; }
+  .prev { color: var(--sub); font-size: 12px; }
+  .alt { color: var(--pink); }
+  .pf { color: var(--pink); }
+  footer { margin-top: 14px; font-size: 12px; color: var(--sub); }
+  footer p { margin: 4px 0; padding-left: 1.6em; text-indent: -1.6em; }
+  @media print { .filters, details { display: none; } .tabulator { font-size: 11px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>유동화증권(ABSTB·ABCP) 등급공시 모니터</h1>
+  <div class="sub" id="summary">데이터 불러오는 중…</div>
+  <div class="status" id="status">수집 현황 </div>
+  <div id="alert"></div>
+
+  <details>
+    <summary>KOFIA 금리는 어떻게 계산되나요?</summary>
+    <p>금융투자협회(KOFIA) 채권정보센터에 공시된 실제 거래 내역 중 발행 시점과 가장 가까운 거래의 금리입니다.
+       같은 SPC·발행일·만기일인 거래만 봅니다.</p>
+    <p><b>ABCP</b>는 발행일에 공시되는 “직접매입(할인)” 거래 중 최고금리,
+       <b>ABSTB</b>는 발행일부터 최대 2영업일 안에 처음 공시되는 “매출” 거래일의 최고금리를 씁니다.
+       그 기간에 해당 거래가 없으면 “-”로 표시합니다. ABCP에 “직접매입(할인)”이 없으면 발행일의 “매출”을 씁니다.</p>
+    <p>공시의 발행일이 휴일이면 다음 영업일, 만기일이 휴일이면 다음 또는 직전 영업일 거래와 맞춥니다. 금리 뒤의 <b>*</b>는 공시 만기와 다른 만기의 거래를 쓴 경우로,
+       그 회차의 거래가 전혀 없고 같은 SPC·발행일에 만기만 다른 거래가 한 종류뿐일 때에 한합니다(표의 만기·기간과 금리의 만기가 다릅니다).
+       칸에 마우스를 올리면 당일 거래의 범위·가중평균·최대 거래량 거래의 금리가 함께 보입니다.</p>
+    <p><b>구분(PF / Non-PF)</b>과 <b>기초자산</b>은 SPC 단위로 판단합니다. KOFIA 전자단기사채 거래의 “PF AB / AB” 구분을 먼저 쓰고,
+       없으면 NICE신용평가의 기초자산 항목, 그것도 없으면 평가의견서 문구를 씁니다. 칸에 마우스를 올리면 근거가 보입니다.</p>
+    <p>거래 금리일 뿐 인수수수료·부대비용은 반영되지 않으므로 발행사의 실제 조달금리와는 다릅니다.</p>
+  </details>
+
+  <div class="filters">
+    <label>기간
+      <select id="f-period">
+        <option value="20">최근 20일</option>
+        <option value="60" selected>최근 60일</option>
+        <option value="90">최근 90일</option>
+        <option value="0">전체</option>
+      </select></label>
+    <label>종류
+      <select id="f-type"><option value="">전체</option><option>ABSTB</option><option>ABCP</option></select></label>
+    <label>구분
+      <select id="f-pf"><option value="">전체</option><option>PF</option><option>Non-PF</option><option value="-">미분류</option></select></label>
+    <label>현재등급 <select id="f-rating"><option value="">전체</option></select></label>
+    <label>검색 <input type="search" id="f-q" placeholder="SPC·기초자산·신용보강·주관회사" title="영문과 한글 표기를 함께 찾습니다 (GS건설 = 지에스건설)"></label>
+    <span id="count"></span>
+  </div>
+  <div class="unit">(단위: 억원, %, 일)</div>
+  <div id="table"></div>
+
+  <footer>
+    <p>주1) 개인이 만든 비공식 모니터링 도구입니다. NICE신용평가·한국신용평가·한국기업평가·서울신용평가의 등급공시와
+       금융투자협회(KOFIA) 채권정보센터의 거래내역을 자동으로 모아 보여주며, 본평가로 새 등급을 받은 ABCP·ABSTB만 표시합니다.
+       신용보강 회사와 주관회사는 평가의견서 문장에서 자동으로 읽어낸 값이라 틀리거나 빠질 수 있습니다.</p>
+    <p>주2) 정확한 내용은 반드시 각 신용평가사와 금융투자협회에서 확인하세요. 투자 판단의 근거로 쓸 수 없습니다.</p>
+  </footer>
+</main>
+
+<script src="vendor/tabulator.min.js"></script>
+<script src="data.js"></script>
+<script>
+const DATA = window.ABS_DATA || [];
+const META = window.ABS_META || { sources: {} };
+const ORDER = ["A1", "A2+", "A2", "A2-", "A3+", "A3", "A3-", "B+", "B", "B-", "C", "D"];
+const base = r => (r || "").replace("(sf)", "").replace(/[↑↓\s]/g, "");
+const rank = r => { const i = ORDER.indexOf(base(r)); return i < 0 ? ORDER.length : i; };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const tier = r => {
+  const b = base(r);
+  if (b.startsWith("A1")) return "a1";
+  if (b.startsWith("A2")) return b.endsWith("+") ? "a2p" : b.endsWith("-") ? "a2m" : "a2";
+  if (b.startsWith("A3")) return b.endsWith("+") ? "a3p" : b.endsWith("-") ? "a3m" : "a3";
+  return b.startsWith("B") ? "b" : "etc";
+};
+// 검색용 표기 통일: 영문자를 한글 읽기로 바꿔 'GS건설'과 '지에스건설', 'SK'와 '에스케이'가 같은 것으로 잡히게 한다
+const KO = { a: "에이", b: "비", c: "씨", d: "디", e: "이", f: "에프", g: "지", h: "에이치", i: "아이", j: "제이", k: "케이",
+  l: "엘", m: "엠", n: "엔", o: "오", p: "피", q: "큐", r: "알", s: "에스", t: "티", u: "유", v: "브이", w: "더블유",
+  x: "엑스", y: "와이", z: "제트" };
+const skey = s => String(s ?? "").toLowerCase().replace(/㈜|\(주\)|\(유\)|주식회사|유한회사|\s/g, "")
+  .replace(/&/g, "앤").replace(/[a-z]/g, c => KO[c]);
+DATA.forEach(d => { d._hay = skey([d.spc_name, d.arranger, d.asset, ...(d.credit_supports || []).map(s => s.company)].join("|")); });
+const amount = v => v == null || v === "" ? NaN : Number(String(v).replace(/,/g, ""));
+
+// ── 상단 상태 표시: 출처별 마지막 수집 결과 ──
+(function renderStatus() {
+  const names = { NICE: "NICE신평", KIS: "한신평", KR: "한기평", SCR: "서신평", KOFIA: "KOFIA 금리" };
+  const box = document.getElementById("status"), failed = [];
+  for (const [code, label] of Object.entries(names)) {
+    const s = (META.sources || {})[code];
+    const el = document.createElement("span");
+    if (!s) { el.textContent = `${label} 수집 전`; }
+    else if (s.ok === false) {
+      el.className = "bad";
+      el.textContent = `${label} 실패` + (s.last_ok ? ` (마지막 성공 ${s.last_ok})` : "");
+      el.title = s.error || "";
+      failed.push(label);
+    } else { el.textContent = `${label} ${s.last_ok || ""}` + (code !== "KOFIA" && s.pending ? ` (의견서 대기 ${s.pending}건)` : ""); }
+    box.appendChild(el);
+  }
+  if (failed.length) {
+    const k = (META.sources || {}).KOFIA || {};
+    const pend = k.ok === false && k.pending ? ` 금리 조회를 기다리는 발행 건이 ${k.pending}건 있으며, 접속이 되는 회선에서 수집하면 한꺼번에 채워집니다.` : "";
+    document.getElementById("alert").innerHTML =
+      `<div class="alert">주) 최근 수집에서 <b>${esc(failed.join(", "))}</b> 출처를 가져오지 못했습니다. ` +
+      `해당 출처의 값은 마지막으로 성공한 시점 기준입니다.${pend}</div>`;
+  }
+})();
+
+// ── 필터 ──
+const fPf = document.getElementById("f-pf");
+const fPeriod = document.getElementById("f-period"), fType = document.getElementById("f-type"),
+      fRating = document.getElementById("f-rating"), fQ = document.getElementById("f-q");
+[...new Set(DATA.map(d => d.curr_rating).filter(Boolean))]
+  .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))
+  .forEach(r => fRating.add(new Option(r, r)));
+
+function cutoff(days) {
+  if (!days) return "";
+  const kst = new Date(Date.now() + 9 * 3600 * 1000 - days * 86400 * 1000);
+  return kst.toISOString().slice(0, 10).replace(/-/g, ".");
+}
+function passes(d) {
+  const from = cutoff(Number(fPeriod.value));
+  if (from && d.issue_date < from) return false;
+  if (fType.value && d.sec_type !== fType.value) return false;
+  if (fPf.value && (d.pf || "-") !== fPf.value) return false;
+  if (fRating.value && d.curr_rating !== fRating.value) return false;
+  const q = skey(fQ.value);
+  if (q && !d._hay.includes(q)) return false;
+  return true;
+}
+
+// ── 표 ──
+const dash = c => { const v = c.getValue(); return v == null || v === "" ? '<span class="muted">-</span>' : esc(v); };
+const table = new Tabulator("#table", {
+  data: DATA, layout: "fitDataStretch", height: "72vh", placeholder: "조건에 맞는 발행 건이 없습니다",
+  initialSort: [{ column: "issue_date", dir: "desc" }],
+  columns: [
+    { title: "SPC명", field: "spc_name", frozen: true, minWidth: 150 },
+    { title: "구분", field: "pf", hozAlign: "center",
+      formatter: c => { const v = c.getValue(); return !v ? '<span class="muted">미분류</span>' : v === "PF" ? '<span class="pf">PF</span>' : "Non-PF"; },
+      tooltip: (e, c) => { const d = c.getData(); return d.pf ? `판단 근거: ${d.pf_source}` : "KOFIA 거래와 NICE 기초자산 정보가 없어 가리지 못한 건"; } },
+    { title: "기초자산", field: "asset", minWidth: 100, formatter: dash,
+      tooltip: (e, c) => (c.getData().asset_notes || []).join("\n") },
+    { title: "신용보강 회사", field: "credit_supports", minWidth: 150, headerSort: false,
+      formatter: c => { const v = c.getValue() || []; return v.length ? esc(v.map(s => s.company).join(", ")) : '<span class="muted">미확인</span>'; },
+      tooltip: (e, c) => (c.getValue() || []).map(s => `[${s.company}] ${s.detail || ""}`).join("\n") },
+    { title: "현재등급", field: "curr_rating", hozAlign: "left",
+      sorter: (a, b) => rank(a) - rank(b),
+      formatter: c => { const d = c.getData(); if (!d.curr_rating) return "-";
+        const prev = d.prev_rating && d.prev_rating !== d.curr_rating ? ` <span class="prev">(전: ${esc(d.prev_rating)})</span>` : "";
+        return `<span class="tier r-${tier(d.curr_rating)}"></span>${esc(d.curr_rating)}${prev}`; },
+      tooltip: (e, c) => Object.entries(c.getData().ratings_by_agency || {}).map(([a, r]) => `${a}: ${r}`).join("\n") },
+    { title: "종류", field: "sec_type", hozAlign: "center" },
+    { title: "회차", field: "series", hozAlign: "center", headerSort: false },
+    { title: "발행일", field: "issue_date", hozAlign: "center" },
+    { title: "만기일", field: "maturity_date", hozAlign: "center", formatter: dash },
+    { title: "기간(일)", field: "holding_period_days", hozAlign: "right", sorter: "number", formatter: dash },
+    { title: "발행액(억원)", field: "issue_amount", hozAlign: "right", formatter: dash,
+      sorter: (a, b) => (amount(a) || 0) - (amount(b) || 0) },
+    { title: "KOFIA 금리", field: "kofia_rate", hozAlign: "right", sorter: "number",
+      formatter: c => { const d = c.getData(); if (d.kofia_rate == null) return '<span class="muted">-</span>';
+        const lag = d.kofia_rate_lag_days ? ` <span class="prev">+${d.kofia_rate_lag_days}일</span>` : "";
+        const alt = d.kofia_maturity ? '<span class="alt" title="">*</span>' : "";
+        return Number(d.kofia_rate).toFixed(2) + "%" + alt + lag; },
+      tooltip: (e, c) => { const d = c.getData(); if (d.kofia_rate == null) return "";
+        const x = d.kofia_rate_detail || {}, f = v => Number(v).toFixed(2) + "%";
+        const lines = [`${d.kofia_rate_source} 최고금리` + (d.kofia_rate_lag_days ? ` · 발행 후 ${d.kofia_rate_lag_days}영업일 거래` : " · 발행일 거래")];
+        if (x.n > 1) lines.push(`거래 ${x.n}건 · 범위 ${f(x.min)} ~ ${f(d.kofia_rate)}` + (x.wavg != null ? ` · 가중평균 ${f(x.wavg)}` : ""));
+        if (x.top != null && x.n > 1) lines.push(`거래량이 가장 큰 거래의 금리 ${f(x.top)}`);
+        if (d.kofia_maturity) lines.push(`* 공시 만기(${d.maturity_date})와 다른 만기 ${d.kofia_maturity} 거래의 금리`);
+        return lines.join("\n"); } },
+    { title: "주관회사", field: "arranger", minWidth: 110, formatter: dash },
+    { title: "평가기관", field: "agencies", headerSort: false, formatter: c => esc((c.getValue() || []).join(", ")) },
+  ],
+});
+function refresh() {
+  table.setFilter(passes);
+  const n = DATA.filter(passes).length;
+  document.getElementById("count").textContent = `${n.toLocaleString()}건 표시 중`;
+}
+table.on("tableBuilt", refresh);
+[fPeriod, fType, fPf, fRating].forEach(el => el.addEventListener("change", refresh));
+fQ.addEventListener("input", refresh);
+
+document.getElementById("summary").textContent =
+  `총 ${DATA.length.toLocaleString()}건 보관 (최근 ${META.retain_days || 180}일 발행분) · 마지막 갱신 ${META.generated_at || "-"} (KST)`;
+</script>
+</body>
+</html>
