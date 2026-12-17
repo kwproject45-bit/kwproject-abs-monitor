@@ -194,7 +194,9 @@ const table = new Tabulator("#table", {
     { title: "SPC명", field: "spc_name", frozen: true, minWidth: 150 },
     { title: "구분", field: "pf", hozAlign: "center",
       formatter: c => { const v = c.getValue(); return !v ? '<span class="muted">미분류</span>' : v === "PF" ? '<span class="pf">PF</span>' : "Non-PF"; },
-      tooltip: (e, c) => { const d = c.getData(); return d.pf ? `판단 근거: ${d.pf_source}` : "KOFIA 거래와 NICE 기초자산 정보가 없어 가리지 못한 건"; } },
+      tooltip: (e, c) => { const d = c.getData(); if (!d.pf) return "KOFIA 거래와 NICE 기초자산 정보가 없어 가리지 못한 건";
+        const mixed = (d.asset_notes || []).filter(n => n.startsWith("※"));
+        return [`판단 근거: ${d.pf_source}`, ...mixed].join("\n"); } },
     { title: "기초자산", field: "asset", minWidth: 100, formatter: dash,
       tooltip: (e, c) => (c.getData().asset_notes || []).join("\n") },
     { title: "신용보강 회사", field: "credit_supports", minWidth: 150, headerSort: false,

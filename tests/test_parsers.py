@@ -204,6 +204,22 @@ class OpinionTest(unittest.TestCase):
         self.assertEqual(op["arranger"], "DB증권")
         self.assertEqual([s["company"] for s in op["supports"]], ["글로벌세아", "세아상역"])
 
+    def test_tidy_supports(self):
+        from collector.opinion import clean_company, tidy_supports
+        got = tidy_supports([
+            {"company": "한화오션", "detail": "카드이용대금 지급의무를 부담하는 한화오션㈜의 신용도"},
+            {"company": "롯데카드", "detail": "하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"},
+            {"company": "카드", "detail": "카드㈜의 신용도 수준으로 통제"},          # '롯데 / 카드㈜'로 줄이 갈린 조각
+        ])
+        self.assertEqual([x["company"] for x in got], ["한화오션", "롯데카드"])
+        self.assertIn("카드㈜의 신용도 수준으로 통제", got[1]["detail"])
+        self.assertEqual(tidy_supports([{"company": "BNK투자증권이", "detail": "a"}])[0]["company"], "BNK투자증권")
+        self.assertEqual(tidy_supports([{"company": "우리은행과", "detail": "a"}])[0]["company"], "우리은행")
+        for keep in ("한화", "대동", "효성", "엘지디스플레이", "현대카드"):     # 온전한 이름은 건드리지 않는다
+            self.assertEqual(tidy_supports([{"company": keep, "detail": "a"}])[0]["company"], keep)
+        self.assertEqual(clean_company("(주)우리은행과의"), "우리은행")
+        self.assertEqual(clean_company("㈜BNK투자증권이"), "BNK투자증권")
+
     def test_normalizers(self):
         self.assertEqual(norm_series("제 6 - 1 회"), "6-1")
         self.assertEqual(norm_series("제1회차"), "1")
@@ -218,8 +234,17 @@ class AssetTest(unittest.TestCase):
         self.assertEqual(classify({"kofia_div": "PF AB", "kofia_asset": "대출채권"})["asset"], "PF대출채권")
         self.assertEqual(classify({"kofia_div": "PF AB", "kofia_asset": "대출채권"})["pf"], "PF")
         c = classify({"kofia_div": "AB", "kofia_asset": "매출채권", "nice_asset": "기업구매대금채권"})
-        self.assertEqual((c["pf"], c["pf_source"], c["asset"]), ("Non-PF", "KOFIA", "기업구매대금채권"))
+        self.assertEqual((c["pf"], c["pf_source"], c["asset"]), ("Non-PF", "KOFIA·NICE", "기업구매대금채권"))
         self.assertEqual(classify({"nice_asset": "PF대출채권"})["pf"], "PF")
+        # 근거가 엇갈리면(어느 하나라도 PF) PF로 분류하고, 표시 이름도 PF가 드러나는 쪽을 쓴다
+        c = classify({"kofia_div": "AB", "kofia_asset": "대출채권", "nice_asset": "PF대출채권"})
+        self.assertEqual((c["pf"], c["pf_source"], c["asset"]), ("PF", "NICE", "PF대출채권"))
+        self.assertTrue(any("엇갈려" in n for n in c["asset_notes"]))
+        c = classify({"kofia_div": "PF AB", "kofia_asset": "대출채권", "nice_asset": "대출채권"})
+        self.assertEqual((c["pf"], c["pf_source"], c["asset"]), ("PF", "KOFIA", "PF대출채권"))
+        c = classify({"kofia_div": "PF AB", "kofia_asset": "대출채권", "nice_asset": "PF대출채권"})
+        self.assertEqual((c["pf"], c["pf_source"]), ("PF", "KOFIA·NICE"))
+        self.assertFalse(any("엇갈려" in n for n in c["asset_notes"]))
         self.assertEqual(classify({"nice_asset": "정기예금(원화)"})["pf"], "Non-PF")
         self.assertEqual(classify({"op_asset": "정기예금", "op_pf": False})["pf_source"], "의견서")
         self.assertEqual(classify({})["pf"], None)

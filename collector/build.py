@@ -17,7 +17,7 @@ from . import kofia
 from .agencies import ALL, Kr, Nice
 from .common import (RateLimited, log, make_session, norm_name, now_kst_str, pdf_text, to_date,
                      today_kst, use_os_trust)
-from .opinion import parse_opinion
+from .opinion import parse_opinion, tidy_supports
 
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "data" / "store.json"
@@ -40,7 +40,9 @@ def load_store() -> dict:
 
 def save_json(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    # 들여쓰기 없이 한 항목에 한 줄씩: 파일 크기를 줄이면서 줄 단위 비교는 가능하게 한다
+    body = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    path.write_text(body, encoding="utf-8")
 
 
 def rating_rank(r: str | None) -> int:
@@ -160,22 +162,37 @@ PF_WORDS = re.compile(r"PF|프로젝트\s*(?:금융|파이낸싱)", re.I)
 
 
 def classify(spc: dict | None) -> dict:
-    """PF 여부와 기초자산 종류. 근거 우선순위: KOFIA의 AB구분 → NICE 기초자산 → 의견서 문구."""
+    """PF 여부와 기초자산 종류.
+
+    근거는 KOFIA의 AB구분, NICE 기초자산, 의견서 문구 세 가지다. 어느 하나라도 PF라고 하면 PF로 본다
+    (KOFIA는 'AB', NICE는 'PF대출채권'처럼 서로 엇갈리는 SPC가 있다). 엇갈린 경우는 근거에 함께 적는다.
+    """
     spc = spc or {}
     div, k_asset, n_asset, o_asset = spc.get("kofia_div"), spc.get("kofia_asset"), spc.get("nice_asset"), spc.get("op_asset")
-    if div:
-        pf, src = ("PF" if div.upper().startswith("PF") else "Non-PF"), "KOFIA"
-    elif n_asset:
-        pf, src = ("PF" if PF_WORDS.search(n_asset) else "Non-PF"), "NICE"
-    elif o_asset:
-        pf, src = ("PF" if spc.get("op_pf") or PF_WORDS.search(o_asset) else "Non-PF"), "의견서"
-    else:
-        pf, src = None, None
-    if k_asset and div and div.upper().startswith("PF") and "PF" not in k_asset.upper():
+    is_pf_div = bool(div) and div.upper().startswith("PF")
+    if k_asset and is_pf_div and "PF" not in k_asset.upper():
         k_asset = "PF" + k_asset                       # KOFIA는 'PF AB' + '대출채권'으로 나눠 적는다
+    votes = {}                                         # 근거별 판단: True=PF, False=PF 아님
+    if div:
+        votes["KOFIA"] = is_pf_div
+    if n_asset:
+        votes["NICE"] = bool(PF_WORDS.search(n_asset))
+    if o_asset:
+        votes["의견서"] = bool(spc.get("op_pf") or PF_WORDS.search(o_asset))
+    if not votes:
+        pf, src = None, None
+    elif any(votes.values()):
+        pf, src = "PF", "·".join(k for k, v in votes.items() if v)
+    else:
+        pf, src = "Non-PF", "·".join(votes)
+    labels = [a for a in (n_asset, k_asset, o_asset) if a]             # 표시 우선순위: NICE → KOFIA → 의견서
+    if pf == "PF":
+        labels.sort(key=lambda a: not PF_WORDS.search(a))              # PF로 판단했으면 PF가 드러나는 이름을 먼저
     notes = [f"{n}: {v}" for n, v in (("KOFIA", " · ".join(x for x in (div, spc.get("kofia_asset")) if x)),
                                       ("NICE", n_asset), ("의견서", o_asset)) if v]
-    return {"pf": pf, "pf_source": src, "asset": n_asset or k_asset or o_asset or None, "asset_notes": notes}
+    if len(set(votes.values())) > 1:
+        notes.append("※ 근거가 엇갈려 PF로 분류: " + ", ".join(f"{k} {'PF' if v else 'PF 아님'}" for k, v in votes.items()))
+    return {"pf": pf, "pf_source": src, "asset": labels[0] if labels else None, "asset_notes": notes}
 
 
 def collect_nice_assets(session, store: dict, force: bool = False) -> None:
@@ -312,7 +329,7 @@ def public_row(rec: dict, spc: dict | None = None) -> dict:
         "issue_date": rec.get("issue_date"), "maturity_date": rec.get("maturity_date"),
         "holding_period_days": (mat - issue).days if issue and mat else None,
         "issue_amount": rec.get("issue_amount"), "arranger": rec.get("arranger"),
-        "credit_supports": rec.get("credit_supports") or [], "detail_source": rec.get("detail_source"),
+        "credit_supports": tidy_supports(rec.get("credit_supports") or []), "detail_source": rec.get("detail_source"),
         "agencies": agencies, "kofia_rate": rec.get("kofia_rate"),
         "kofia_rate_source": rec.get("kofia_rate_source"),
         "kofia_rate_lag_days": rec.get("kofia_rate_lag_days"),

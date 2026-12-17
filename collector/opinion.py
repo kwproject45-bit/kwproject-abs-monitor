@@ -23,7 +23,12 @@ TYPE_WORDS = [("ABSTB", "ABSTB"), ("ABCP", "ABCP"), ("유동화전자단기사�
 _MARK = r"(?:㈜|\(주\)|\(유\))"
 _WORD = r"[가-힣A-Za-z0-9&·]+"
 COMPANY = re.compile(rf"{_WORD}{_MARK}|{_MARK}{_WORD}")
-_PARTICLES = ("에게", "으로", "이며", "의", "에", "을", "를", "은", "는", "와", "과", "가")
+_PARTICLES = ("과의", "와의", "에게", "으로", "이며", "의", "에", "을", "를", "은", "는", "와", "과", "가")
+# 회사 이름이 흔히 끝나는 말. '○○증권이', '○○은행과' 처럼 이 말 뒤에 붙은 한 글자 조사는 떼어도 안전하다.
+_CORP_END = re.compile(r"(증권|은행|카드|캐피탈|건설|보험|생명|화재|공사|금고|조합|산업|개발|물산|전자|화학|에너지|에너지스|중공업|"
+                       r"엔지니어링|이앤씨|디앤씨|홀딩스|자산운용|신탁|리츠|투자|금융|지주|해운|항공|제철|제강|통신|텔레콤|"
+                       r"모터스|오션|솔루션|디스플레이|이노베이션|글로벌|상사|상역|알미늄|백화점|쇼핑|리테일|렌터카|렌탈)$")
+_LOOSE_PARTICLES = ("이", "가", "과", "와", "은", "는", "을", "를", "의", "에", "로")
 _AGENCIES = {"한국신용평가", "NICE신용평가", "나이스신용평가", "한국기업평가", "서울신용평가"}
 
 # '항목명  값' 꼴로 신용보강 주체가 적히는 표 항목
@@ -82,13 +87,47 @@ def parse_tranches(text: str) -> list[dict]:
     return out
 
 
+def strip_particle(name: str) -> str:
+    """'BNK투자증권이' → 'BNK투자증권', '우리은행과' → '우리은행'. 회사다운 끝말이 남을 때만 뗀다."""
+    for p in _LOOSE_PARTICLES:
+        if name.endswith(p) and _CORP_END.search(name[: -len(p)]):
+            return name[: -len(p)]
+    return name
+
+
 def clean_company(s: str) -> str:
     s = re.sub(_MARK, "", s).strip()
-    for p in _PARTICLES:
-        if s.endswith(p) and len(s) - len(p) >= 2:
-            s = s[: -len(p)]
+    for _ in range(2):                      # '○○은행과의' 처럼 조사가 겹친 경우까지
+        for p in _PARTICLES:
+            if s.endswith(p) and len(s) - len(p) >= 2:
+                s = s[: -len(p)]
+                break
+        else:
             break
-    return s.strip(" ,.")
+    return strip_particle(s.strip(" ,."))
+
+
+def tidy_supports(supports: list[dict]) -> list[dict]:
+    """신용보강 회사 목록 다듬기: 조사 떼기, 같은 회사 합치기, 줄바꿈으로 잘린 조각 이름 합치기.
+
+    의견서 표에서 '롯데 / 카드㈜'처럼 회사 이름이 두 줄에 걸치면 뒤 조각('카드')만 따로 잡힌다.
+    같은 건에 그 조각으로 끝나는 온전한 이름('롯데카드')이 있으면 조각은 그 회사로 합친다.
+    """
+    merged: dict[str, list[str]] = {}
+    for sp in supports or []:
+        name = strip_particle((sp.get("company") or "").strip())
+        if not name:
+            continue
+        merged.setdefault(name, [])
+        for d in (sp.get("detail") or "").split(" / "):
+            if d and d not in merged[name]:
+                merged[name].append(d)
+    for frag in [n for n in merged if any(o != n and o.endswith(n) for o in merged)]:
+        whole = max((o for o in merged if o != frag and o.endswith(frag)), key=len)
+        for d in merged.pop(frag):
+            if d not in merged[whole]:
+                merged[whole].append(d)
+    return [{"company": c, "detail": " / ".join(d)} for c, d in merged.items()]
 
 
 def find_companies(text: str, exclude: set[str]) -> list[str]:
@@ -187,7 +226,7 @@ def parse_supports(text: str, spc_name: str) -> list[dict]:
                 found = [value]            # '예금기관 Qatar National Bank' 처럼 법인 표기가 없는 경우
             for c in found:
                 add(c, f"{label} {value}")
-    return [{"company": c, "detail": " / ".join(d)} for c, d in by_company.items()]
+    return tidy_supports([{"company": c, "detail": " / ".join(d)} for c, d in by_company.items()])
 
 
 PF_WORDS = re.compile(r"PF|프로젝트\s*(?:금융|파이낸싱)", re.I)
