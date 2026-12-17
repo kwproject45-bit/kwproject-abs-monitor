@@ -1,8 +1,8 @@
-window.ABS_META = {"generated_at": "2026-12-17 08:47", "retain_days": 180, "sources": {"KIS": {"count": 60, "error": null, "last_ok": "2026-12-17 08:47", "last_try": "2026-12-17 08:47", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2026-12-17 08:47", "last_try": "2026-12-17 08:47", "ok": true, "pending": 12}, "KR": {"count": 79, "error": null, "last_ok": "2026-12-17 08:47", "last_try": "2026-12-17 08:47", "ok": true, "pending": 0}, "NICE": {"count": 222, "error": null, "last_ok": "2026-12-17 08:47", "last_try": "2026-12-17 08:47", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1407, "total": 2612}, "SCR": {"count": 5, "error": null, "last_ok": "2026-12-17 08:47", "last_try": "2026-12-17 08:47", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-17 09:03", "retain_days": 180, "sources": {"KIS": {"count": 60, "error": null, "last_ok": "2026-12-17 09:02", "last_try": "2026-12-17 09:02", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2026-12-17 09:03", "last_try": "2026-12-17 09:03", "ok": true, "pending": 12}, "KR": {"count": 79, "error": null, "last_ok": "2026-12-17 09:03", "last_try": "2026-12-17 09:02", "ok": true, "pending": 0}, "NICE": {"count": 222, "error": null, "last_ok": "2026-12-17 09:02", "last_try": "2026-12-17 09:02", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1407, "total": 2612}, "SCR": {"count": 5, "error": null, "last_ok": "2026-12-17 09:03", "last_try": "2026-12-17 09:03", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -39,7 +39,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -116,7 +116,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -153,7 +153,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -201,7 +201,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -245,7 +245,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -287,7 +287,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -330,7 +330,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -416,7 +416,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -460,7 +460,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -502,7 +502,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -544,7 +544,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -586,7 +586,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -630,7 +630,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -672,7 +672,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -714,7 +714,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -756,7 +756,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -882,7 +882,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -926,7 +926,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -963,7 +963,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1005,7 +1005,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1047,7 +1047,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1089,7 +1089,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1132,12 +1132,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "에이치칠성제일차",
 "sec_type": "ABSTB",
@@ -1170,7 +1171,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -1191,7 +1192,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -1212,7 +1213,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1252,7 +1253,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1294,7 +1295,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1336,7 +1337,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1380,7 +1381,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1422,7 +1423,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1464,7 +1465,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1506,7 +1507,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -1550,7 +1551,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·의견서",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -1594,7 +1595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -1631,7 +1632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -1750,7 +1751,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·의견서",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -1794,7 +1795,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·의견서",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -1838,7 +1839,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·의견서",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -1881,12 +1882,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "뉴스타한양퍼스트제이차",
 "sec_type": "ABSTB",
@@ -1928,7 +1930,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -1973,7 +1975,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·의견서",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -2021,7 +2023,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2064,7 +2066,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2107,7 +2109,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2152,7 +2154,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2197,7 +2199,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -2234,7 +2236,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -2276,7 +2278,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -2303,11 +2305,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -2328,7 +2326,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -2370,7 +2368,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2413,7 +2411,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2458,7 +2456,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -2802,7 +2800,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -2829,11 +2827,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -2897,7 +2891,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -2934,7 +2928,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -3229,7 +3223,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -3255,11 +3249,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -3279,7 +3269,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -3306,11 +3296,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -3548,7 +3534,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -3585,7 +3571,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -3672,7 +3658,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -3714,7 +3700,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -3758,7 +3744,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -3802,7 +3788,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -3893,7 +3879,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -4271,7 +4257,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -4554,7 +4540,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -4675,7 +4661,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5090,7 +5076,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -5132,7 +5118,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -5298,7 +5284,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -5342,7 +5328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -5384,7 +5370,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -5426,7 +5412,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5545,7 +5531,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -5582,7 +5568,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -5624,7 +5610,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5666,7 +5652,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5710,7 +5696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5754,7 +5740,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5798,7 +5784,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5840,7 +5826,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -5966,7 +5952,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6080,7 +6066,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6165,7 +6151,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6202,7 +6188,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -6530,7 +6516,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6567,7 +6553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6609,7 +6595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6694,7 +6680,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -6860,7 +6846,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -6944,7 +6930,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -6986,7 +6972,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -7013,11 +6999,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -7033,7 +7015,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -7059,11 +7041,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -7083,7 +7061,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -7110,11 +7088,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -7135,7 +7109,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -7172,7 +7146,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -7261,7 +7235,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -7303,7 +7277,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -7345,7 +7319,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -7637,7 +7611,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -7728,7 +7702,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -7770,7 +7744,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -8078,7 +8052,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -8104,11 +8078,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -8128,7 +8098,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -8155,11 +8125,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -8180,7 +8146,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -8470,7 +8436,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -8512,7 +8478,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -8564,7 +8530,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -8614,7 +8580,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -8656,7 +8622,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -8698,7 +8664,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -8941,7 +8907,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -8980,7 +8946,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -9320,7 +9286,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -9362,7 +9328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -9399,7 +9365,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -9441,7 +9407,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -9468,11 +9434,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -9493,7 +9455,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -9530,7 +9492,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -9567,7 +9529,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -9594,11 +9556,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -9662,7 +9620,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -9742,7 +9700,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -9785,10 +9743,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이에이치엘제이십팔차",
 "sec_type": "ABSTB",
@@ -9828,7 +9787,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -10161,7 +10120,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -10492,7 +10451,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -10529,7 +10488,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -10855,7 +10814,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -10893,10 +10852,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이더블유투금제사십차",
 "sec_type": "ABSTB",
@@ -10977,7 +10937,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11021,7 +10981,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11063,7 +11023,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11105,7 +11065,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11147,7 +11107,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11189,7 +11149,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -11231,7 +11191,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -11287,15 +11247,11 @@ window.ABS_DATA = [
 "credit_supports": [
 {
 "company": "하나은행",
-"detail": "㈜하나은행의 ABCP 매입보장 및 신용공여(제2회 ABCP 신용공여 제외)"
+"detail": "㈜하나은행의 ABCP 매입보장 및 신용공여(제2회 ABCP 신용공여 제외) / ㈜하나은행과의 유동성공여약정 및 이자율스왑계약"
 },
 {
 "company": "서울보증보험",
 "detail": "서울보증보험㈜의 제2회 ABCP에 대한 보증보험"
-},
-{
-"company": "하나은행과",
-"detail": "㈜하나은행과의 유동성공여약정 및 이자율스왑계약"
 }
 ],
 "detail_source": "KR",
@@ -11778,7 +11734,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -11940,7 +11896,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -11989,10 +11945,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "플로리스리테일제사차",
 "sec_type": "ABSTB",
@@ -12073,7 +12030,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -12115,7 +12072,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -12160,10 +12117,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "와이케이포레제일차",
 "sec_type": "ABCP",
@@ -12202,10 +12160,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "와이케이포레제일차",
 "sec_type": "ABSTB",
@@ -12245,7 +12204,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -12282,7 +12241,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -12371,7 +12330,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -12413,7 +12372,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -12941,12 +12900,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "럭키계백제일차",
 "sec_type": "ABSTB",
@@ -12979,7 +12939,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -13314,7 +13274,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -13357,10 +13317,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "기은센동대문제이차",
 "sec_type": "ABSTB",
@@ -13441,7 +13402,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -13485,7 +13446,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -14096,7 +14057,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -14304,7 +14265,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -14389,7 +14350,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -14474,7 +14435,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -14518,7 +14479,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -14560,7 +14521,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -14602,7 +14563,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -14644,7 +14605,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -14686,7 +14647,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -14723,7 +14684,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -14769,7 +14730,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -14806,7 +14767,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15012,7 +14973,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -15220,7 +15181,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15262,7 +15223,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -15505,7 +15466,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15590,7 +15551,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -15634,7 +15595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15723,7 +15684,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15767,7 +15728,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -15803,12 +15764,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센트럴엘",
 "sec_type": "ABSTB",
@@ -15845,12 +15807,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센트럴엘",
 "sec_type": "ABSTB",
@@ -16176,12 +16139,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "뉴스타한양퍼스트제이차",
 "sec_type": "ABSTB",
@@ -16344,7 +16308,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -16381,7 +16345,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -16418,7 +16382,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -16537,7 +16501,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -16706,7 +16670,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -16748,7 +16712,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -16966,7 +16930,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -17098,7 +17062,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -17135,7 +17099,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -17258,7 +17222,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -17300,7 +17264,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -17425,12 +17389,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "장성엔에이치제이차",
 "sec_type": "ABSTB",
@@ -17468,7 +17433,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -17546,7 +17511,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -17588,7 +17553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -17828,7 +17793,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -17905,12 +17870,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "엑시트제일차",
 "sec_type": "ABSTB",
@@ -17943,7 +17909,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18023,7 +17989,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18067,7 +18033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -18109,7 +18075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18182,7 +18148,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18230,7 +18196,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18257,11 +18223,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -18282,7 +18244,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18308,11 +18270,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -18332,7 +18290,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18378,7 +18336,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18424,7 +18382,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18513,7 +18471,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18539,11 +18497,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -18563,7 +18517,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18646,7 +18600,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18724,7 +18678,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -18766,7 +18720,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -18808,7 +18762,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -18850,7 +18804,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -18894,7 +18848,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -18921,11 +18875,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -18993,7 +18943,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19030,7 +18980,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19072,7 +19022,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19163,7 +19113,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19205,7 +19155,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -19247,7 +19197,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19407,7 +19357,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19449,7 +19399,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -19476,11 +19426,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -19501,7 +19447,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -19545,7 +19491,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -19640,7 +19586,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -19684,7 +19630,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -19726,7 +19672,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19768,7 +19714,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19805,7 +19751,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19847,7 +19793,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19889,7 +19835,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19931,7 +19877,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -19968,7 +19914,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20005,7 +19951,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20047,7 +19993,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20205,12 +20151,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -20243,7 +20190,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -20293,7 +20240,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -20319,11 +20266,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -20386,7 +20329,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20428,7 +20371,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20470,7 +20413,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -20642,7 +20585,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20808,12 +20751,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉하젤",
 "sec_type": "ABSTB",
@@ -20845,12 +20789,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉부르트",
 "sec_type": "ABSTB",
@@ -20882,12 +20827,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉리시안",
 "sec_type": "ABSTB",
@@ -20920,7 +20866,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20957,7 +20903,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -20994,7 +20940,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21072,7 +21018,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -21109,7 +21055,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -21151,7 +21097,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -21193,7 +21139,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -21232,7 +21178,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -21321,7 +21267,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -21363,7 +21309,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -21445,7 +21391,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21484,7 +21430,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21653,7 +21599,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21690,7 +21636,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21732,7 +21678,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -21817,7 +21763,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -22062,7 +22008,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -22089,11 +22035,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -22114,7 +22056,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -22282,10 +22224,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "센트라이즈",
 "sec_type": "ABSTB",
@@ -22318,7 +22261,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -22448,7 +22391,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -22492,7 +22435,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -22519,11 +22462,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -22544,7 +22483,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -22624,7 +22563,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -22745,7 +22684,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -22787,7 +22726,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -22874,7 +22813,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -22926,7 +22865,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -22953,11 +22892,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -22978,7 +22913,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -23100,7 +23035,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -23148,7 +23083,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -23444,7 +23379,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -23695,7 +23630,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -23819,7 +23754,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -23861,7 +23796,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -23888,11 +23823,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -23913,7 +23844,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -23939,11 +23870,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -23963,7 +23890,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -23989,11 +23916,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -24013,7 +23936,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -24050,7 +23973,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -24328,7 +24251,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -24731,7 +24654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -24757,11 +24680,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -24776,7 +24695,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -24904,7 +24823,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -24991,7 +24910,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -25028,7 +24947,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -25156,7 +25075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -25940,7 +25859,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -25982,7 +25901,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -26024,7 +25943,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -26066,7 +25985,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26112,7 +26031,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26237,7 +26156,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26264,11 +26183,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -26289,7 +26204,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26316,11 +26231,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -26341,7 +26252,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -26559,7 +26470,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -26601,7 +26512,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26627,11 +26538,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -26646,7 +26553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26673,11 +26580,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -26693,7 +26596,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -26866,7 +26769,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -27031,7 +26934,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -27199,7 +27102,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -27236,7 +27139,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -27316,7 +27219,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -27360,7 +27263,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -27443,7 +27346,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -27470,11 +27373,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -27495,7 +27394,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -27521,11 +27420,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -27545,7 +27440,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -27791,7 +27686,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -27874,7 +27769,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -27901,11 +27796,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -28135,7 +28026,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -28179,7 +28070,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -28635,7 +28526,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -28677,7 +28568,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -28721,7 +28612,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -28763,7 +28654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -28805,7 +28696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29015,7 +28906,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29059,7 +28950,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -29101,7 +28992,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29143,7 +29034,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29186,10 +29077,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "위드지엠제삼십칠차",
 "sec_type": "ABSTB",
@@ -29227,7 +29119,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29271,7 +29163,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29313,7 +29205,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29355,7 +29247,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29397,7 +29289,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29439,7 +29331,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -29649,7 +29541,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -29686,7 +29578,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29728,7 +29620,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -29771,12 +29663,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "어센트문래제일차",
 "sec_type": "ABSTB",
@@ -29814,7 +29707,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29858,7 +29751,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -29902,7 +29795,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -30280,7 +30173,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -30322,7 +30215,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -30366,7 +30259,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -30576,7 +30469,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -30618,7 +30511,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -30662,7 +30555,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -30704,7 +30597,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -30746,7 +30639,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -30788,7 +30681,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -30832,7 +30725,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -30880,7 +30773,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -30961,7 +30854,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -31005,7 +30898,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -31047,7 +30940,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31084,7 +30977,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31126,7 +31019,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31168,7 +31061,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -31216,7 +31109,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -31262,7 +31155,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -31308,7 +31201,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -31390,7 +31283,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31432,7 +31325,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -31471,7 +31364,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31513,7 +31406,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -31540,11 +31433,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -31612,7 +31501,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -31649,7 +31538,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31734,7 +31623,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -31821,7 +31710,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -31862,12 +31751,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "루시드제일차",
 "sec_type": "ABSTB",
@@ -31997,7 +31887,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -32024,11 +31914,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -32049,7 +31935,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -32101,7 +31987,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -32127,11 +32013,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -32151,7 +32033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -32195,7 +32077,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32239,7 +32121,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32322,7 +32204,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -32364,7 +32246,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -32613,7 +32495,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32657,7 +32539,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32699,7 +32581,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32741,7 +32623,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -32949,7 +32831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -32993,7 +32875,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33035,7 +32917,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33079,7 +32961,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33121,7 +33003,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33330,7 +33212,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33367,7 +33249,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -33404,7 +33286,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33446,7 +33328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -33473,11 +33355,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -33664,7 +33542,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33909,7 +33787,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -33953,7 +33831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -33990,7 +33868,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34034,7 +33912,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34076,7 +33954,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34118,7 +33996,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34160,7 +34038,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34202,7 +34080,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34328,7 +34206,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -34419,7 +34297,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -34446,11 +34324,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -34471,7 +34345,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -34498,11 +34372,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -34564,7 +34434,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -34606,7 +34476,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -34648,7 +34518,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -34675,15 +34545,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -34704,7 +34570,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -34730,15 +34596,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -34842,7 +34704,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34886,7 +34748,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34928,7 +34790,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -34970,7 +34832,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -35012,7 +34874,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -35054,7 +34916,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -35098,7 +34960,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35125,11 +34987,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -35232,7 +35090,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35259,11 +35117,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -35284,7 +35138,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35330,7 +35184,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35376,7 +35230,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35403,11 +35257,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -35428,7 +35278,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -35455,11 +35305,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -35978,7 +35824,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -36145,7 +35991,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -36187,7 +36033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -36229,7 +36075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -36273,7 +36119,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -37575,7 +37421,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -37617,7 +37463,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -37659,7 +37505,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -37748,7 +37594,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -38313,12 +38159,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "에이치칠성제일차",
 "sec_type": "ABSTB",
@@ -38397,7 +38244,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -38445,7 +38292,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -38489,7 +38336,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -38510,7 +38357,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -38687,7 +38534,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -38714,11 +38561,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -38739,7 +38582,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -38781,7 +38624,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -38823,7 +38666,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -38871,7 +38714,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -38897,11 +38740,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -39086,12 +38925,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "뉴스타한양퍼스트제이차",
 "sec_type": "ABSTB",
@@ -39135,7 +38975,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -39178,7 +39018,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -39220,7 +39060,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -39264,7 +39104,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -39301,7 +39141,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -39425,7 +39265,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -39451,11 +39291,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -39511,7 +39347,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -39717,7 +39553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -39759,7 +39595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -39796,7 +39632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -39838,7 +39674,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -39864,11 +39700,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -39888,7 +39720,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -39914,11 +39746,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -39938,7 +39766,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -39980,7 +39808,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -40063,7 +39891,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -40103,7 +39931,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -40145,7 +39973,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -40171,11 +39999,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -40190,7 +40014,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -40216,11 +40040,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -40235,7 +40055,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -40277,7 +40097,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40319,7 +40139,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40361,7 +40181,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40526,7 +40346,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -40732,7 +40552,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40772,7 +40592,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40814,7 +40634,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -40856,7 +40676,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -41062,7 +40882,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41088,11 +40908,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -41112,7 +40928,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "공사대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41236,7 +41052,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -41437,7 +41253,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -41638,7 +41454,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -41675,7 +41491,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41721,7 +41537,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41747,11 +41563,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -41771,7 +41583,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41797,11 +41609,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -41821,7 +41629,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -41863,7 +41671,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41889,11 +41697,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -41913,7 +41717,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -41939,11 +41743,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -41963,7 +41763,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -42005,7 +41805,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -42047,7 +41847,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -42093,7 +41893,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -42139,7 +41939,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -42433,7 +42233,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42459,11 +42259,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -42478,7 +42274,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42504,11 +42300,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -42523,7 +42315,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42549,11 +42341,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -42573,7 +42361,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -42615,7 +42403,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -42657,7 +42445,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42707,7 +42495,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42757,7 +42545,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -42783,15 +42571,11 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -42811,7 +42595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -42837,15 +42621,11 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "하여 하자담보책임을 부담하는 신한카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -42865,7 +42645,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -42907,7 +42687,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -42933,11 +42713,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -43283,7 +43059,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43325,7 +43101,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -43351,11 +43127,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -43375,7 +43147,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -43412,7 +43184,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -43458,7 +43230,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -43545,7 +43317,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43587,7 +43359,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43629,7 +43401,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43669,7 +43441,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43711,7 +43483,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43789,7 +43561,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -43913,7 +43685,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -43955,7 +43727,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -43992,7 +43764,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -44196,7 +43968,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -44242,7 +44014,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -44288,7 +44060,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -44330,7 +44102,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -44372,7 +44144,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -44414,7 +44186,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -44456,7 +44228,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -44498,7 +44270,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -44540,7 +44312,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -44735,7 +44507,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -44781,7 +44553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -44823,7 +44595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -44865,7 +44637,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -44907,7 +44679,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -44949,7 +44721,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -44991,7 +44763,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -45033,7 +44805,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -45116,7 +44888,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -45142,11 +44914,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -45166,7 +44934,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -45244,7 +45012,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -45286,7 +45054,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -45328,7 +45096,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -45370,7 +45138,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -45412,7 +45180,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -45454,7 +45222,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -45537,7 +45305,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -45584,10 +45352,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이더블유투금제사십차",
 "sec_type": "ABSTB",
@@ -45789,7 +45558,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -45871,7 +45640,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -46805,7 +46574,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -47051,7 +46820,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -47421,7 +47190,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -47663,7 +47432,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47705,7 +47474,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47745,7 +47514,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47787,7 +47556,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47829,7 +47598,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47871,7 +47640,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -47913,7 +47682,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -47955,7 +47724,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -47997,7 +47766,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -48039,7 +47808,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -48327,7 +48096,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -48573,7 +48342,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -48615,7 +48384,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -48944,7 +48713,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -48982,10 +48751,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "유토피아레드",
 "sec_type": "ABSTB",
@@ -49023,7 +48793,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49105,7 +48875,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49148,10 +48918,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "에스온스타",
 "sec_type": "ABSTB",
@@ -49348,7 +49119,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49385,7 +49156,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -49411,11 +49182,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -49435,7 +49202,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -49477,7 +49244,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -49503,11 +49270,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -49527,7 +49290,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -49569,7 +49332,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49611,7 +49374,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49653,7 +49416,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49731,7 +49494,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -49772,12 +49535,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "피제이선유제일차",
 "sec_type": "ABSTB",
@@ -49810,7 +49574,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -49852,7 +49616,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -49889,7 +49653,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -49931,7 +49695,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -50014,7 +49778,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50056,7 +49820,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -50098,7 +49862,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50140,7 +49904,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50180,7 +49944,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50222,7 +49986,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50305,7 +50069,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50342,7 +50106,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -50384,7 +50148,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -50426,7 +50190,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -50467,12 +50231,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "엑시트제일차",
 "sec_type": "ABSTB",
@@ -50505,7 +50270,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -50583,7 +50348,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -50629,7 +50394,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -50716,7 +50481,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -50762,7 +50527,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -50804,7 +50569,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -50846,7 +50611,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -50888,7 +50653,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -50914,11 +50679,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -50938,7 +50699,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -50965,11 +50726,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -50990,7 +50747,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51032,7 +50789,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -51203,7 +50960,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51240,7 +50997,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -51359,7 +51116,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -51405,7 +51162,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -51451,7 +51208,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -51493,7 +51250,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51530,7 +51287,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51567,7 +51324,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51763,7 +51520,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -51807,7 +51564,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -51833,11 +51590,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -51852,7 +51605,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -51904,7 +51657,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -51930,11 +51683,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -51954,7 +51703,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -51996,7 +51745,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -52074,7 +51823,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52116,7 +51865,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52158,7 +51907,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52200,7 +51949,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52242,7 +51991,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -52283,12 +52032,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉하젤",
 "sec_type": "ABSTB",
@@ -52325,12 +52075,13 @@ window.ABS_DATA = [
 "kofia_maturity": "2026.11.26"
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉부르트",
 "sec_type": "ABSTB",
@@ -52362,12 +52113,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉리시안",
 "sec_type": "ABSTB",
@@ -52564,7 +52316,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -52647,7 +52399,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52689,7 +52441,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52731,7 +52483,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52773,7 +52525,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52815,7 +52567,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52857,7 +52609,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -52899,7 +52651,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -53316,7 +53068,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -53358,7 +53110,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -53384,11 +53136,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -53408,7 +53156,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -53445,7 +53193,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -53487,7 +53235,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -53601,12 +53349,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -53682,7 +53431,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -53732,7 +53481,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -54232,7 +53981,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -54610,7 +54359,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -54652,7 +54401,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -54730,7 +54479,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -54772,7 +54521,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -54814,7 +54563,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -54856,7 +54605,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -54898,7 +54647,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -54940,7 +54689,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -54986,7 +54735,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -55073,7 +54822,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -55156,7 +54905,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -55355,7 +55104,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -55395,7 +55144,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -55437,7 +55186,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -55479,7 +55228,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -55521,7 +55270,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -55563,7 +55312,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -55605,7 +55354,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -55631,11 +55380,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -56024,7 +55769,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -56184,7 +55929,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -56226,7 +55971,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -56268,7 +56013,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -56310,7 +56055,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -56352,7 +56097,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -56394,7 +56139,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -56436,7 +56181,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -56482,7 +56227,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -56528,7 +56273,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -56554,11 +56299,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -56702,10 +56443,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "센트라이즈",
 "sec_type": "ABSTB",
@@ -56738,7 +56480,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -57058,7 +56800,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57100,7 +56842,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57142,7 +56884,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57302,7 +57044,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57348,7 +57090,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57394,7 +57136,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57436,7 +57178,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57518,7 +57260,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57555,7 +57297,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57597,7 +57339,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -57684,7 +57426,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -57726,7 +57468,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -57768,7 +57510,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -57810,7 +57552,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -57852,7 +57594,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -57894,7 +57636,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58018,7 +57760,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58060,7 +57802,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -58086,11 +57828,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -58105,7 +57843,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -58147,7 +57885,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -58189,7 +57927,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58354,7 +58092,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58400,7 +58138,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58442,7 +58180,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58648,7 +58386,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58690,7 +58428,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58732,7 +58470,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -58817,7 +58555,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -58900,7 +58638,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -58926,11 +58664,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -58950,7 +58684,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -58976,11 +58710,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -59000,7 +58730,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -59288,7 +59018,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -59330,7 +59060,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -59372,7 +59102,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -59414,7 +59144,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -59511,7 +59241,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -59537,11 +59267,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -59556,7 +59282,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -59582,11 +59308,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -59601,7 +59323,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -59627,11 +59349,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -59646,7 +59364,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -60464,7 +60182,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -60506,7 +60224,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -60671,7 +60389,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -60708,7 +60426,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -60748,7 +60466,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -60790,7 +60508,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -60830,7 +60548,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -61032,7 +60750,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -61074,7 +60792,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -61116,7 +60834,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -61143,15 +60861,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -61208,7 +60922,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -61291,7 +61005,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -61328,7 +61042,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -61369,12 +61083,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "어센트문래제일차",
 "sec_type": "ABSTB",
@@ -61412,7 +61127,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -61622,7 +61337,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -61664,7 +61379,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -61706,7 +61421,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -61748,7 +61463,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -61790,7 +61505,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -61871,7 +61586,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -61913,7 +61628,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -61955,7 +61670,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -61997,7 +61712,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62039,7 +61754,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62081,7 +61796,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62123,7 +61838,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62165,7 +61880,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62207,7 +61922,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62249,7 +61964,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -62537,7 +62252,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -62583,7 +62298,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -62629,7 +62344,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -62710,7 +62425,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -62747,7 +62462,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -62773,11 +62488,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -62833,7 +62544,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -62859,15 +62570,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -62912,11 +62619,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -62936,7 +62639,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -62962,11 +62665,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -62986,7 +62685,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63012,11 +62711,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -63036,7 +62731,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63082,7 +62777,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63128,7 +62823,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -63165,7 +62860,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63191,11 +62886,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -63214,12 +62905,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "알파매트릭스제일차",
 "sec_type": "ABSTB",
@@ -63257,7 +62949,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -63299,7 +62991,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -63386,7 +63078,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -63423,7 +63115,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -63460,7 +63152,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -63547,7 +63239,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63573,11 +63265,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -63592,7 +63280,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63618,11 +63306,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -63637,7 +63321,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63689,7 +63373,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63739,7 +63423,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -63783,7 +63467,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -63825,7 +63509,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63851,11 +63535,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -63875,7 +63555,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -63921,7 +63601,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -64133,7 +63813,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -64175,7 +63855,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64299,7 +63979,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -64345,7 +64025,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -64371,11 +64051,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -64395,7 +64071,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64437,7 +64113,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64474,7 +64150,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -64500,15 +64176,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -64528,7 +64200,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -64554,15 +64226,11 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 },
 {
 "company": "롯데카드",
 "detail": "관하여 하자담보책임을 부담하는 현대카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜ 및 롯데카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -64623,7 +64291,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -64649,11 +64317,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -64673,7 +64337,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64715,7 +64379,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64757,7 +64421,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64799,7 +64463,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -64825,11 +64489,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -64885,7 +64545,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -64922,7 +64582,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -64964,7 +64624,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -65006,7 +64666,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -65033,11 +64693,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -65058,7 +64714,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65225,7 +64881,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -65262,7 +64918,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -65343,7 +64999,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65424,7 +65080,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65468,7 +65124,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -65586,12 +65242,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "에이치칠성제일차",
 "sec_type": "ABSTB",
@@ -65629,7 +65286,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -65650,7 +65307,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -65716,7 +65373,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -65764,7 +65421,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65845,7 +65502,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65887,7 +65544,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -65929,7 +65586,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -65971,7 +65628,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -66454,7 +66111,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -66662,7 +66319,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -66703,7 +66360,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -67156,7 +66813,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -67182,11 +66839,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -67206,7 +66859,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -67248,7 +66901,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -67290,7 +66943,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -67334,7 +66987,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -67360,11 +67013,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -67384,7 +67033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -67430,7 +67079,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -67599,7 +67248,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -68059,7 +67708,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -68175,7 +67824,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -68709,7 +68358,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -68751,7 +68400,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -68793,7 +68442,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -68917,7 +68566,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -68988,7 +68637,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -69153,7 +68802,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -69234,7 +68883,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -69261,11 +68910,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -69286,7 +68931,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -69312,11 +68957,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -69377,7 +69018,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -69419,7 +69060,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -69525,11 +69166,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -69549,7 +69186,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -69601,7 +69238,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -69733,7 +69370,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -69775,7 +69412,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -70149,7 +69786,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -70191,7 +69828,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -70276,7 +69913,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -70302,11 +69939,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -70408,7 +70041,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -70491,7 +70124,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -70695,7 +70328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -70737,7 +70370,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -70779,7 +70412,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -70806,11 +70439,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -70913,7 +70542,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -70955,7 +70584,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -70981,11 +70610,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -71005,7 +70630,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -71047,7 +70672,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -71093,7 +70718,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -71119,11 +70744,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -71143,7 +70764,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -71226,7 +70847,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -71263,7 +70884,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -71305,7 +70926,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -71347,7 +70968,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -71384,7 +71005,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -71421,7 +71042,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -71463,7 +71084,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -71509,7 +71130,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -71924,7 +71545,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -72043,7 +71664,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -72069,11 +71690,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -72093,7 +71710,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -72119,11 +71736,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -72143,7 +71756,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -72169,11 +71782,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -72193,7 +71802,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -72219,11 +71828,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -72646,7 +72251,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -72688,7 +72293,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -72980,7 +72585,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -73024,7 +72629,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73051,11 +72656,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -73076,7 +72677,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73102,11 +72703,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -73415,7 +73012,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73441,11 +73038,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -73460,7 +73053,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73486,11 +73079,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -73505,7 +73094,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73531,11 +73120,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -73555,7 +73140,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -73601,7 +73186,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -73643,7 +73228,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -73685,7 +73270,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -74010,7 +73595,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -74037,11 +73622,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -74101,7 +73682,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -74185,7 +73766,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -74225,7 +73806,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -74267,7 +73848,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -74309,7 +73890,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -74335,11 +73916,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -74359,7 +73936,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -74405,7 +73982,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -74447,7 +74024,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -74810,10 +74387,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이더블유투금제사십차",
 "sec_type": "ABSTB",
@@ -74851,7 +74429,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -74893,7 +74471,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -75095,7 +74673,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -75137,7 +74715,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -75179,7 +74757,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -75311,7 +74889,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -75353,7 +74931,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -75727,7 +75305,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -75908,7 +75486,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -75950,7 +75528,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -75992,7 +75570,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -76034,7 +75612,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -76076,7 +75654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -76278,7 +75856,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -76320,7 +75898,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -76567,7 +76145,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -76604,7 +76182,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -76646,7 +76224,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -76847,7 +76425,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -76889,7 +76467,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -76915,11 +76493,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -76959,11 +76533,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -76983,7 +76553,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -77061,7 +76631,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -77392,7 +76962,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -77434,7 +77004,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -77476,7 +77046,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -77518,7 +77088,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -78093,7 +77663,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -78135,7 +77705,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -78177,7 +77747,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -78717,7 +78287,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -78839,7 +78409,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -78876,7 +78446,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79004,7 +78574,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79046,7 +78616,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79088,7 +78658,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79130,7 +78700,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79172,7 +78742,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79214,7 +78784,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79256,7 +78826,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79298,7 +78868,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79335,7 +78905,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -79381,7 +78951,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -79427,7 +78997,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -79469,7 +79039,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79511,7 +79081,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79553,7 +79123,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -79597,7 +79167,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79639,7 +79209,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79681,7 +79251,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79803,7 +79373,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -79840,7 +79410,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79882,7 +79452,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -79991,7 +79561,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -80018,11 +79588,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -80043,7 +79609,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -80130,7 +79696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80172,7 +79738,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80214,7 +79780,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80256,7 +79822,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80293,7 +79859,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80441,7 +80007,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -80467,11 +80033,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -80491,7 +80053,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -80528,7 +80090,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -80554,11 +80116,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -80613,12 +80171,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉하젤",
 "sec_type": "ABSTB",
@@ -80655,12 +80214,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉부르트",
 "sec_type": "ABSTB",
@@ -80697,12 +80257,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉리시안",
 "sec_type": "ABSTB",
@@ -80740,7 +80301,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -80859,7 +80420,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -80905,7 +80466,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -80988,7 +80549,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -81032,7 +80593,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -81074,7 +80635,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -81157,7 +80718,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -81199,7 +80760,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -81225,11 +80786,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -81249,7 +80806,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -81275,11 +80832,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -81299,7 +80852,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -81341,7 +80894,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -81426,7 +80979,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -81452,11 +81005,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -81476,7 +81025,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -81601,12 +81150,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -81682,7 +81232,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -81762,7 +81312,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -81886,7 +81436,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -81928,7 +81478,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -81976,7 +81526,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82018,7 +81568,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82060,7 +81610,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82102,7 +81652,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -82180,7 +81730,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82222,7 +81772,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -82264,7 +81814,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82306,7 +81856,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -82461,7 +82011,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82498,7 +82048,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82535,7 +82085,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82572,7 +82122,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82609,7 +82159,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -82695,12 +82245,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센티넬지엠제이십일차",
 "sec_type": "ABSTB",
@@ -82734,10 +82285,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "센트라이즈",
 "sec_type": "ABSTB",
@@ -82770,7 +82322,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82812,7 +82364,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -82854,7 +82406,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83019,7 +82571,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -83045,11 +82597,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -83064,7 +82612,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -83106,7 +82654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -83148,7 +82696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -83260,11 +82808,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -83309,11 +82853,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -83333,7 +82873,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83370,7 +82910,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83407,7 +82947,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -83490,7 +83030,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83527,7 +83067,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83564,7 +83104,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83606,7 +83146,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -83725,7 +83265,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83803,7 +83343,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -83840,7 +83380,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83882,7 +83422,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -83924,7 +83464,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -83997,7 +83537,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -84324,7 +83864,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -84366,7 +83906,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -84408,7 +83948,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -84451,10 +83991,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이에이치엘제이십팔차",
 "sec_type": "ABSTB",
@@ -84572,7 +84113,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -84735,7 +84276,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -84820,7 +84361,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -84846,11 +84387,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -84870,7 +84407,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -84916,7 +84453,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -84953,7 +84490,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -85159,7 +84696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -85185,11 +84722,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -85209,7 +84742,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -85251,7 +84784,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -85277,11 +84810,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -85296,7 +84825,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -85322,11 +84851,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -85366,11 +84891,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -85554,7 +85075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -85596,7 +85117,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -85674,7 +85195,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -85716,7 +85237,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -85881,7 +85402,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -85964,7 +85485,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -86006,7 +85527,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -86173,7 +85694,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -86214,12 +85735,13 @@ window.ABS_DATA = [
 "kofia_maturity": "2026.10.22"
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "엑시트제일차",
 "sec_type": "ABSTB",
@@ -86252,7 +85774,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -86298,7 +85820,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -86388,7 +85910,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -86430,7 +85952,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -86476,7 +85998,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -86502,11 +86024,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -86521,7 +86039,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -86850,7 +86368,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87220,7 +86738,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87262,7 +86780,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87304,7 +86822,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -87350,7 +86868,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87392,7 +86910,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -87434,7 +86952,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87477,10 +86995,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "위드지엠제삼십칠차",
 "sec_type": "ABSTB",
@@ -87518,7 +87037,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -87560,7 +87079,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -87602,7 +87121,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87639,7 +87158,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87681,7 +87200,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -87718,7 +87237,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -87763,12 +87282,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "어센트문래제일차",
 "sec_type": "ABSTB",
@@ -87806,7 +87326,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -87971,7 +87491,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -87997,11 +87517,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -88021,7 +87537,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -88063,7 +87579,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88105,7 +87621,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88147,7 +87663,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88189,7 +87705,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88230,12 +87746,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "루시드제일차",
 "sec_type": "ABSTB",
@@ -88318,7 +87835,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -88344,11 +87861,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -88643,7 +88156,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88680,7 +88193,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -88722,7 +88235,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88759,7 +88272,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88798,7 +88311,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -88835,7 +88348,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -89108,7 +88621,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89190,7 +88703,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89216,11 +88729,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -89281,7 +88790,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -89323,7 +88832,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -89410,7 +88919,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -89450,7 +88959,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -89578,7 +89087,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89604,11 +89113,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -89664,7 +89169,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89690,11 +89195,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -89714,7 +89215,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89740,11 +89241,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -89809,7 +89306,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89836,11 +89333,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -89861,7 +89354,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -89903,7 +89396,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -89929,11 +89422,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -90033,7 +89522,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -90072,7 +89561,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -90235,7 +89724,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -90279,7 +89768,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -90651,7 +90140,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -90814,7 +90303,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -90840,11 +90329,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -91233,7 +90718,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -91400,7 +90885,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -91421,7 +90906,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -91809,7 +91294,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -91851,7 +91336,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -92225,7 +91710,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -92267,7 +91752,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -92473,7 +91958,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -92519,7 +92004,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -92565,7 +92050,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -92607,7 +92092,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -92772,7 +92257,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -92798,11 +92283,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -92822,7 +92303,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -92848,11 +92329,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -92872,7 +92349,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -92909,7 +92386,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -92946,7 +92423,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -92988,7 +92465,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -93014,11 +92491,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -93154,7 +92627,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -93241,7 +92714,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -93358,7 +92831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -93395,7 +92868,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -93421,11 +92894,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -93523,7 +92992,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -93571,7 +93040,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -93613,7 +93082,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -93737,7 +93206,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -93779,7 +93248,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -93825,7 +93294,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94236,7 +93705,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94317,7 +93786,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94359,7 +93828,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94401,7 +93870,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94443,7 +93912,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94485,7 +93954,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94522,7 +93991,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94562,7 +94031,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94604,7 +94073,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94646,7 +94115,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94692,7 +94161,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94734,7 +94203,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94817,7 +94286,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -94859,7 +94328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -94885,11 +94354,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -94909,7 +94374,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94951,7 +94416,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -94993,7 +94458,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -95035,7 +94500,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -95077,7 +94542,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -95127,7 +94592,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -95300,7 +94765,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95326,11 +94791,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -95350,7 +94811,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95376,11 +94837,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -95400,7 +94857,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95426,11 +94883,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -95450,7 +94903,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95476,11 +94929,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -95495,7 +94944,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95521,11 +94970,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -95545,7 +94990,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95595,7 +95040,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -95971,7 +95416,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -95997,11 +95442,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -96021,7 +95462,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96062,7 +95503,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96103,7 +95544,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96145,7 +95586,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96191,7 +95632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96233,7 +95674,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -96275,7 +95716,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96319,7 +95760,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96363,7 +95804,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96407,7 +95848,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96433,11 +95874,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -96496,7 +95933,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96542,7 +95979,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -96584,7 +96021,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96626,7 +96063,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96704,7 +96141,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -96752,7 +96189,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -96876,7 +96313,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -96920,7 +96357,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -97077,7 +96514,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -97120,10 +96557,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이더블유투금제사십차",
 "sec_type": "ABSTB",
@@ -97573,7 +97011,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -97650,10 +97088,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "플로리스리테일제사차",
 "sec_type": "ABSTB",
@@ -97691,7 +97130,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -97737,7 +97176,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -97779,7 +97218,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -97987,7 +97426,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -98104,7 +97543,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -98233,12 +97672,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "럭키계백제일차",
 "sec_type": "ABSTB",
@@ -98349,10 +97789,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "기은센동대문제이차",
 "sec_type": "ABSTB",
@@ -98390,7 +97831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -98432,7 +97873,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -98551,7 +97992,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -98577,11 +98018,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -98724,7 +98161,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -98766,7 +98203,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -98808,7 +98245,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -98850,7 +98287,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -98933,7 +98370,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99057,7 +98494,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -99263,7 +98700,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99303,7 +98740,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99345,7 +98782,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99387,7 +98824,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -99429,7 +98866,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -99637,7 +99074,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -99679,7 +99116,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99721,7 +99158,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99763,7 +99200,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -99805,7 +99242,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -99847,7 +99284,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -100010,7 +99447,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -100052,7 +99489,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -100094,7 +99531,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -100136,7 +99573,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -100162,11 +99599,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -100252,11 +99685,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -100360,7 +99789,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -100402,7 +99831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -100563,7 +99992,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -100600,7 +100029,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -100687,7 +100116,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -100729,7 +100158,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -100771,7 +100200,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -100813,7 +100242,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -100855,7 +100284,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -100897,7 +100326,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -100933,12 +100362,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "엑시트제일차",
 "sec_type": "ABSTB",
@@ -100976,7 +100406,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101022,7 +100452,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101048,11 +100478,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101072,7 +100498,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101118,7 +100544,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101201,7 +100627,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101239,10 +100665,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "에스온스타",
 "sec_type": "ABSTB",
@@ -101275,7 +100702,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101312,7 +100739,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -101354,7 +100781,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101380,11 +100807,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101404,7 +100827,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101430,11 +100853,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101454,7 +100873,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101496,7 +100915,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101574,7 +100993,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101611,7 +101030,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101653,7 +101072,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101699,7 +101118,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -101736,7 +101155,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101762,11 +101181,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101786,7 +101201,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101812,11 +101227,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101836,7 +101247,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -101862,11 +101273,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -101886,7 +101293,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -101928,7 +101335,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -101970,7 +101377,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102012,7 +101419,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102049,7 +101456,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102091,7 +101498,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102128,7 +101535,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102287,12 +101694,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -102325,7 +101733,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -102351,11 +101759,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -102416,7 +101820,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102458,7 +101862,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102500,7 +101904,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -102696,7 +102100,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102733,7 +102137,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102770,7 +102174,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -102812,7 +102216,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -102856,7 +102260,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -102898,7 +102302,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -103142,7 +102546,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -103188,7 +102592,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -103234,7 +102638,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -103271,7 +102675,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -103317,7 +102721,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -103357,7 +102761,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -103399,7 +102803,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -103441,7 +102845,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -103483,7 +102887,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -103730,7 +103134,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -103776,7 +103180,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -103818,7 +103222,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -103935,7 +103339,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -103961,11 +103365,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -104067,7 +103467,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -104093,11 +103493,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -104156,7 +103552,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104200,7 +103596,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104242,7 +103638,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104284,7 +103680,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104326,7 +103722,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104368,7 +103764,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104451,7 +103847,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -104561,11 +103957,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -104667,7 +104059,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104704,7 +104096,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -104741,7 +104133,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -104910,7 +104302,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -104952,7 +104344,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -105118,10 +104510,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "센트라이즈",
 "sec_type": "ABSTB",
@@ -105279,7 +104672,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -105305,11 +104698,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -105329,7 +104718,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -105355,11 +104744,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -105502,7 +104887,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -105792,7 +105177,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -105842,7 +105227,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -105884,7 +105269,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -105921,7 +105306,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106122,7 +105507,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -106162,7 +105547,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -106204,7 +105589,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -106246,7 +105631,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106288,7 +105673,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106330,7 +105715,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106372,7 +105757,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -106532,7 +105917,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106574,7 +105959,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -106618,7 +106003,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -106867,7 +106252,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -106893,11 +106278,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -106917,7 +106298,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -106959,7 +106340,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -107000,12 +106381,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센티넬지엠제이십일차",
 "sec_type": "ABSTB",
@@ -107168,7 +106550,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -107194,11 +106576,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -107254,7 +106632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -107336,12 +106714,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉하젤",
 "sec_type": "ABSTB",
@@ -107378,12 +106757,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉부르트",
 "sec_type": "ABSTB",
@@ -107420,12 +106800,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "고양창릉리시안",
 "sec_type": "ABSTB",
@@ -107588,7 +106969,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -107630,7 +107011,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -107672,7 +107053,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -107714,7 +107095,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -107756,7 +107137,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -107798,7 +107179,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -107844,7 +107225,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -107886,7 +107267,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -107932,7 +107313,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -107958,11 +107339,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -108002,11 +107379,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -108026,7 +107399,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -108072,7 +107445,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -108150,7 +107523,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -108274,7 +107647,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -108311,7 +107684,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -108348,7 +107721,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -108374,11 +107747,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -108398,7 +107767,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -108440,7 +107809,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -108466,11 +107835,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -108567,7 +107932,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -108814,7 +108179,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -109065,7 +108430,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -109225,7 +108590,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -109267,7 +108632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -109309,7 +108674,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -109351,7 +108716,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -109438,7 +108803,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -109464,11 +108829,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -109483,7 +108844,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -109609,7 +108970,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -109651,7 +109012,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -109904,7 +109265,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -109946,7 +109307,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -109992,7 +109353,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -110038,7 +109399,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -110084,7 +109445,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -110126,7 +109487,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110168,7 +109529,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110210,7 +109571,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권, 정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -110260,7 +109621,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권, 정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -110310,7 +109671,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -110352,7 +109713,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -110394,7 +109755,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110436,7 +109797,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110478,7 +109839,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -110524,7 +109885,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110566,7 +109927,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110608,7 +109969,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -110650,7 +110011,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -110692,7 +110053,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -110980,7 +110341,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -111006,11 +110367,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -111194,7 +110551,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -111231,7 +110588,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -111257,11 +110614,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -111281,7 +110634,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -111307,11 +110660,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -111413,7 +110762,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -111496,7 +110845,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -111740,7 +111089,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -111786,7 +111135,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -111832,7 +111181,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -111878,7 +111227,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -111904,11 +111253,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -111965,7 +111310,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -112007,7 +111352,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -112049,7 +111394,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -112075,11 +111420,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112094,7 +111435,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112120,11 +111461,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112144,7 +111481,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112170,11 +111507,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112194,7 +111527,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112240,7 +111573,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112286,7 +111619,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112312,11 +111645,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112336,7 +111665,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112362,11 +111691,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112386,7 +111711,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -112428,7 +111753,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112474,7 +111799,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -112516,7 +111841,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -112537,7 +111862,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -112594,7 +111919,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112620,11 +111945,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112644,7 +111965,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112692,7 +112013,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112738,7 +112059,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -112764,11 +112085,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -112868,7 +112185,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -112910,7 +112227,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -112952,7 +112269,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -112994,7 +112311,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -113243,7 +112560,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -113287,7 +112604,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -113329,7 +112646,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -113410,7 +112727,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -113452,7 +112769,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -113478,11 +112795,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -113502,7 +112815,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -113544,7 +112857,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -113586,7 +112899,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -113612,11 +112925,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -113631,7 +112940,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -113657,11 +112966,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -113676,7 +112981,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "공사대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -113918,7 +113223,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -113962,7 +113267,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -114004,7 +113309,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -114046,7 +113351,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -114088,7 +113393,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114114,11 +113419,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114138,7 +113439,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -114219,7 +113520,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114245,11 +113546,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114310,7 +113607,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114336,11 +113633,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114483,7 +113776,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114509,11 +113802,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114533,7 +113822,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114559,11 +113848,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114665,7 +113950,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -114748,7 +114033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114828,7 +114113,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -114870,7 +114155,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -114946,7 +114231,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -114972,11 +114257,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -114996,7 +114277,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115022,11 +114303,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115085,7 +114362,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115111,11 +114388,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115135,7 +114408,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -115179,7 +114452,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -115221,7 +114494,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -115263,7 +114536,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -115397,7 +114670,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115423,11 +114696,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115447,7 +114716,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115493,7 +114762,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115519,11 +114788,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115620,7 +114885,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115670,7 +114935,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -115696,11 +114961,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115720,7 +114981,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -115762,7 +115023,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -115788,11 +115049,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -115812,7 +115069,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -115893,7 +115150,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -115978,7 +115235,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116020,7 +115277,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116066,7 +115323,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -116108,7 +115365,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -116314,7 +115571,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116340,11 +115597,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -116364,7 +115617,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -116401,7 +115654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -116525,7 +115778,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116551,11 +115804,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -116575,7 +115824,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -116612,7 +115861,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -116731,7 +115980,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116757,11 +116006,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -116781,7 +116026,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116827,7 +116072,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -116873,7 +116118,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -116917,7 +116162,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -117084,7 +116329,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -117128,7 +116373,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -117170,7 +116415,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -117294,7 +116539,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -117336,7 +116581,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -117378,7 +116623,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -117512,7 +116757,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -117579,11 +116824,7 @@ window.ABS_DATA = [
 },
 {
 "company": "우리은행",
-"detail": "(주)우리은행의 정기예금 원리금 지급의무"
-},
-{
-"company": "우리은행과",
-"detail": "(주)우리은행과의 외환스왑계약"
+"detail": "(주)우리은행의 정기예금 원리금 지급의무 / (주)우리은행과의 외환스왑계약"
 }
 ],
 "detail_source": "KIS",
@@ -117732,7 +116973,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -117774,7 +117015,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -117816,7 +117057,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -117903,7 +117144,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -117950,10 +117191,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이더블유투금제사십차",
 "sec_type": "ABSTB",
@@ -117991,7 +117233,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -118037,7 +117279,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -118146,11 +117388,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -118170,7 +117408,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -118289,7 +117527,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -118315,11 +117553,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -118339,7 +117573,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -118672,7 +117906,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -118714,7 +117948,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -118880,7 +118114,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -119004,7 +118238,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -119046,7 +118280,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -119128,12 +118362,13 @@ window.ABS_DATA = [
 "kofia_maturity": "2026.08.31"
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "피제이선유제일차",
 "sec_type": "ABSTB",
@@ -119203,7 +118438,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -119450,7 +118685,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -119492,7 +118727,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -119534,7 +118769,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -119658,7 +118893,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -119705,10 +118940,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "에스온스타",
 "sec_type": "ABSTB",
@@ -119787,7 +119023,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -119911,7 +119147,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -119954,10 +119190,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "센트라이즈",
 "sec_type": "ABSTB",
@@ -119995,7 +119232,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -120037,7 +119274,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -120063,11 +119300,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -120087,7 +119320,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -120170,7 +119403,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -120196,11 +119429,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -120384,7 +119613,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -120508,7 +119737,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -120595,7 +119824,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -120637,7 +119866,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -120679,7 +119908,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -120721,7 +119950,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -120802,7 +120031,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -120846,7 +120075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -120888,7 +120117,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -121094,7 +120323,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121136,7 +120365,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -121182,7 +120411,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121219,7 +120448,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121256,7 +120485,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -121282,11 +120511,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -121306,7 +120531,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -121332,11 +120557,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -121651,7 +120872,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -121693,7 +120914,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121735,7 +120956,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121777,7 +120998,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121819,7 +121040,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121861,7 +121082,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121903,7 +121124,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -121945,7 +121166,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -121987,7 +121208,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -122013,11 +121234,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -122150,7 +121367,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -122176,11 +121393,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -122280,7 +121493,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -122306,11 +121519,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -122330,7 +121539,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -122356,11 +121565,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -122380,7 +121585,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -122499,7 +121704,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -122543,7 +121748,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -122752,12 +121957,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -122826,7 +122032,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -123075,7 +122281,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123278,7 +122484,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -123320,7 +122526,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE",
+"pf_source": "NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "NICE: 정기예금(원화)",
@@ -123362,7 +122568,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123404,7 +122610,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123509,11 +122715,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -123533,7 +122735,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -123577,7 +122779,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -123614,7 +122816,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -123813,7 +123015,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123855,7 +123057,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123897,7 +123099,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -123939,7 +123141,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -123985,7 +123187,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -124031,7 +123233,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -124057,11 +123259,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -124081,7 +123279,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -124107,11 +123305,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -124212,12 +123406,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센티넬지엠제이십일차",
 "sec_type": "ABSTB",
@@ -124250,7 +123445,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -124415,7 +123610,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -124584,7 +123779,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124626,7 +123821,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124668,7 +123863,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124710,7 +123905,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124752,7 +123947,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124794,7 +123989,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -124831,7 +124026,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -124955,7 +124150,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -124981,11 +124176,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125005,7 +124196,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -125047,7 +124238,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -125073,11 +124264,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125092,7 +124279,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -125118,11 +124305,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125137,7 +124320,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -125163,11 +124346,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125207,11 +124386,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125231,7 +124406,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -125273,7 +124448,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -125315,7 +124490,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -125478,7 +124653,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -125504,11 +124679,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125528,7 +124699,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -125572,7 +124743,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -125614,7 +124785,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -125692,7 +124863,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "CDS",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -125742,7 +124913,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -125768,11 +124939,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -125792,7 +124959,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -125834,7 +125001,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -125877,7 +125044,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -126004,7 +125171,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -126047,7 +125214,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -126090,7 +125257,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -126174,7 +125341,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -126216,7 +125383,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · NPL",
@@ -126341,10 +125508,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "위드지엠제삼십칠차",
 "sec_type": "ABSTB",
@@ -126382,7 +125550,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -126424,7 +125592,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -126507,7 +125675,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -126870,7 +126038,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -126910,7 +126078,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -127075,7 +126243,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -127117,7 +126285,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -127159,7 +126327,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -127283,7 +126451,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -127403,7 +126571,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -127449,7 +126617,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -127495,7 +126663,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127541,7 +126709,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127567,11 +126735,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -127632,7 +126796,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -127658,11 +126822,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -127682,7 +126842,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -127724,7 +126884,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127750,11 +126910,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -127774,7 +126930,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127800,11 +126956,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -127824,7 +126976,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127870,7 +127022,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -127916,7 +127068,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -127957,12 +127109,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "알파매트릭스제일차",
 "sec_type": "ABSTB",
@@ -128000,7 +127153,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -128037,7 +127190,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -128079,7 +127232,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -128105,11 +127258,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128129,7 +127278,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -128171,7 +127320,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -128197,11 +127346,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128221,7 +127366,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -128263,7 +127408,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -128289,11 +127434,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128308,7 +127449,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -128334,11 +127475,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128353,7 +127490,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -128379,11 +127516,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128403,7 +127536,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -128440,7 +127573,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -128482,7 +127615,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -128508,11 +127641,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -128532,7 +127661,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -128699,7 +127828,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -128743,7 +127872,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -128785,7 +127914,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -128806,7 +127935,7 @@ window.ABS_DATA = [
 "arranger": "BNK투자증권",
 "credit_supports": [
 {
-"company": "BNK투자증권이",
+"company": "BNK투자증권",
 "detail": "㈜BNK투자증권이 부담하는 사모사채 인수의무로 통제"
 }
 ],
@@ -128909,7 +128038,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -128951,7 +128080,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -128993,7 +128122,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -129025,7 +128154,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129051,11 +128180,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -129075,7 +128200,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129121,7 +128246,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -129245,7 +128370,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -129271,11 +128396,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -129295,7 +128416,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -129321,11 +128442,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -129345,7 +128462,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -129387,7 +128504,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -129431,7 +128548,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -129473,7 +128590,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -129515,7 +128632,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129561,7 +128678,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129607,7 +128724,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129633,11 +128750,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -129652,7 +128765,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -129694,7 +128807,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -129720,11 +128833,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -129867,7 +128976,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -130036,7 +129145,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -130080,7 +129189,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -130122,7 +129231,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -130164,7 +129273,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -130288,7 +129397,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -130330,7 +129439,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -130372,7 +129481,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -130863,7 +129972,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -130987,7 +130096,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131029,7 +130138,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131075,7 +130184,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131121,7 +130230,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131147,11 +130256,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131171,7 +130276,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131197,11 +130302,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131221,7 +130322,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131247,11 +130348,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131271,7 +130368,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131297,11 +130394,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131321,7 +130414,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131358,7 +130451,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131384,11 +130477,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131408,7 +130497,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -131458,7 +130547,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131484,11 +130573,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131508,7 +130593,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131534,11 +130619,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131558,7 +130639,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131584,11 +130665,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131608,7 +130685,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131634,11 +130711,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131653,7 +130726,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -131679,11 +130752,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -131703,7 +130772,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131745,7 +130814,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131787,7 +130856,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -131915,7 +130984,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131952,7 +131021,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -131994,7 +131063,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -132038,7 +131107,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -132080,7 +131149,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -132122,7 +131191,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -132164,7 +131233,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -132206,7 +131275,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -132248,7 +131317,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -132274,11 +131343,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -132339,7 +131404,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -132365,11 +131430,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "상자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -132551,7 +131612,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -132593,7 +131654,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -132635,7 +131696,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -132677,7 +131738,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -132719,7 +131780,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -132761,7 +131822,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -132805,7 +131866,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -132847,7 +131908,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -133138,12 +132199,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "디앤디제일차",
 "sec_type": "ABSTB",
@@ -133181,7 +132243,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -133223,7 +132285,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -133347,7 +132409,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -133598,7 +132660,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -133640,7 +132702,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -133682,7 +132744,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -133708,11 +132770,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -133727,7 +132785,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -133769,7 +132827,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -133811,7 +132869,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -133935,7 +132993,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -133975,7 +133033,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134017,7 +133075,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -134131,7 +133189,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134177,7 +133235,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134219,7 +133277,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134260,7 +133318,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134343,7 +133401,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134389,7 +133447,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -134431,7 +133489,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -134468,7 +133526,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134494,11 +133552,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -134518,7 +133572,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134544,11 +133598,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -134609,7 +133659,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134635,11 +133685,7 @@ window.ABS_DATA = [
 },
 {
 "company": "삼성카드",
-"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -134659,7 +133705,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134701,7 +133747,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -134743,7 +133789,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134785,7 +133831,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -134811,11 +133857,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -134860,11 +133902,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -134920,7 +133958,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -134962,7 +134000,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135004,7 +134042,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -135030,11 +134068,7 @@ window.ABS_DATA = [
 },
 {
 "company": "신한카드",
-"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -135091,7 +134125,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135133,7 +134167,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135175,7 +134209,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -135217,7 +134251,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 회사채",
@@ -135259,7 +134293,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -135285,11 +134319,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "자산에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -135309,7 +134339,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135351,7 +134381,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135393,7 +134423,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -135419,11 +134449,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -135443,7 +134469,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -135485,7 +134511,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -135568,7 +134594,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135605,7 +134631,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "신종자본증권",
 "asset_notes": [
 "KOFIA: AB · 기타",
@@ -135683,7 +134709,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 신용카드채권",
@@ -135729,7 +134755,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -135771,7 +134797,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135854,7 +134880,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135896,7 +134922,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -135939,10 +134965,11 @@ window.ABS_DATA = [
 {
 "pf": "PF",
 "pf_source": "KOFIA",
-"asset": "대출채권",
+"asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
-"NICE: 대출채권"
+"NICE: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님"
 ],
 "spc_name": "케이에이치엘제이십팔차",
 "sec_type": "ABSTB",
@@ -135980,7 +135007,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136022,7 +135049,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136059,7 +135086,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136101,7 +135128,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136143,7 +135170,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136185,7 +135212,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136268,7 +135295,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "Straight bond",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -136392,7 +135419,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136474,12 +135501,13 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf": "PF",
+"pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
-"NICE: PF대출채권"
+"NICE: PF대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
 ],
 "spc_name": "센티넬지엠제이십일차",
 "sec_type": "ABSTB",
@@ -136517,7 +135545,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136559,7 +135587,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136601,7 +135629,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136643,7 +135671,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -136846,7 +135874,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -136912,11 +135940,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -136936,7 +135960,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -136978,7 +136002,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137020,7 +136044,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137057,7 +136081,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137099,7 +136123,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137141,7 +136165,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137183,7 +136207,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137225,7 +136249,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -137267,7 +136291,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137391,7 +136415,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -137478,7 +136502,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -137504,11 +136528,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -137569,7 +136589,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -137595,11 +136615,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -137614,7 +136630,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -137640,11 +136656,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -137727,11 +136739,7 @@ window.ABS_DATA = [
 },
 {
 "company": "롯데카드",
-"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하여 하자담보책임을 부담하는 롯데카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -137776,11 +136784,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -137800,7 +136804,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기타, 주식",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -137842,7 +136846,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -137925,7 +136929,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -137951,11 +136955,7 @@ window.ABS_DATA = [
 },
 {
 "company": "현대카드",
-"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
-},
-{
-"company": "카드",
-"detail": "카드㈜의 신용도 수준으로 통제"
+"detail": "에 관하여 하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
 }
 ],
 "detail_source": "NICE",
@@ -138093,7 +137093,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -138135,7 +137135,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -138179,7 +137179,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -138221,7 +137221,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -138302,7 +137302,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -138508,7 +137508,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -138550,7 +137550,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
@@ -138592,7 +137592,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "주식",
 "asset_notes": [
 "KOFIA: AB · 주식",
@@ -138675,7 +137675,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "수익증권",
 "asset_notes": [
 "KOFIA: AB · 수익증권(증서)",
@@ -138756,7 +137756,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -138800,7 +137800,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "정기예금(원화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
@@ -138955,7 +137955,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "기업구매대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
@@ -139042,7 +138042,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -139166,7 +138166,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -139208,7 +138208,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
 "KOFIA: PF AB · 대출채권",
@@ -139328,7 +138328,7 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
+"pf_source": "KOFIA·NICE",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
