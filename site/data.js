@@ -1,4 +1,4 @@
-window.ABS_META = {"generated_at": "2026-12-17 10:08", "retain_days": 180, "sources": {"KIS": {"count": 1098, "error": null, "last_ok": "2026-12-17 09:17", "last_try": "2026-12-17 09:08", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 574, "last_ok": "2026-12-17 10:08", "last_try": "2026-12-17 10:05", "ok": true, "pending": 13}, "KR": {"count": 1741, "error": null, "last_ok": "2026-12-17 10:05", "last_try": "2026-12-17 09:17", "ok": true, "pending": 0}, "NICE": {"count": 6800, "error": null, "last_ok": "2026-12-17 09:08", "last_try": "2026-12-17 09:08", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1405, "total": 2612}, "SCR": {"count": 13, "error": null, "last_ok": "2026-12-17 10:05", "last_try": "2026-12-17 10:05", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-17 12:03", "retain_days": 180, "sources": {"KIS": {"count": 60, "error": null, "last_ok": "2026-12-17 12:00", "last_try": "2026-12-17 12:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2026-12-17 12:03", "last_try": "2026-12-17 12:03", "ok": true, "pending": 16}, "KR": {"count": 84, "error": null, "last_ok": "2026-12-17 12:00", "last_try": "2026-12-17 12:00", "ok": true, "pending": 0}, "NICE": {"count": 239, "error": null, "last_ok": "2026-12-17 12:00", "last_try": "2026-12-17 12:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1405, "total": 2612}, "SCR": {"count": 13, "error": "HTTPSConnectionPool(host='www.scri.co.kr', port=443): Max retries exceeded with url: /sub/Grade_Notice/Date.jsp (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.scri.co.kr', port=443): Read ", "last_ok": "2026-12-17 10:05", "last_try": "2026-12-17 12:00", "ok": false, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "PF",
@@ -30,6 +30,46 @@ window.ABS_DATA = [
 "detail_source": "NICE",
 "agencies": [
 "NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "대출채권(자산유동화대출)",
+"asset_notes": [
+"의견서: 대출채권(자산유동화대출)"
+],
+"spc_name": "와이케이에너지제삼차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.17",
+"maturity_date": "2027.03.17",
+"holding_period_days": 90,
+"issue_amount": "400",
+"arranger": "유안타증권",
+"credit_supports": [
+{
+"company": "유안타증권",
+"detail": "유안타증권㈜의 사모사채 인수확약"
+},
+{
+"company": "에스지씨에너지",
+"detail": "에스지씨에너지㈜의 자금보충(미이행시 유동화자산에 대한 중첩적 채무인수)"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
 ],
 "kofia_rate": null,
 "kofia_rate_source": null,
@@ -118,6 +158,42 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "1) 대출채권 (차주 : 흥국생명보험(코람코어반호텔일반",
+"asset_notes": [
+"의견서: 1) 대출채권 (차주 : 흥국생명보험(코람코어반호텔일반"
+],
+"spc_name": "신한글래드제일차",
+"sec_type": "ABSTB",
+"series": "2-1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.17",
+"maturity_date": "2027.01.08",
+"holding_period_days": 22,
+"issue_amount": "101",
+"arranger": "신한투자증권",
+"credit_supports": [
+{
+"company": "신한투자증권",
+"detail": "신한투자증권㈜의 대출채권 매입확약 및 자금보충의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
 "pf_source": "KOFIA·NICE·의견서",
 "asset": "대출채권",
 "asset_notes": [
@@ -147,6 +223,43 @@ window.ABS_DATA = [
 "detail_source": "NICE",
 "agencies": [
 "NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "매출채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"의견서: 금전채권신탁 제1종 수익권"
+],
+"spc_name": "뉴스타트디엠제칠차",
+"sec_type": "ABSTB",
+"series": "29회차",
+"curr_rating": "B+(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "B+(sf)"
+},
+"issue_date": "2026.12.17",
+"maturity_date": "2027.03.16",
+"holding_period_days": 89,
+"issue_amount": "249",
+"arranger": "카카오페이증권",
+"credit_supports": [
+{
+"company": "두산건설",
+"detail": "두산건설(주)의 ABSTB 연대보증 / 두산건설(주)의 자금보충의무"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
 ],
 "kofia_rate": null,
 "kofia_rate_source": null,
@@ -1143,7 +1256,7 @@ window.ABS_DATA = [
 "pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권",
 "의견서: 자산유형 금전채권신탁계약상 제1종 수익권",
 "※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF, 의견서 PF 아님"
@@ -1986,9 +2099,9 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA·의견서",
-"asset": "수익증권(증서)",
+"asset": "기타",
 "asset_notes": [
-"KOFIA: AB · 수익증권(증서)",
+"KOFIA: AB · 기타",
 "의견서: 특정금전채권신탁(MMT) 수익권"
 ],
 "spc_name": "김포한강파크제이차",
@@ -19631,12 +19744,11 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "NICE",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: AB · 대출채권",
-"NICE: PF대출채권",
-"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권"
 ],
 "spc_name": "센트럴드림제이차",
 "sec_type": "ABSTB",
@@ -38737,7 +38849,7 @@ window.ABS_DATA = [
 "pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권",
 "의견서: 자산유형 금전채권신탁계약상 제1종 수익권",
 "※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF, 의견서 PF 아님"
@@ -39019,9 +39131,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -39763,9 +39875,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.45,
-"wavg": 5.5,
+"n": 3,
 "top": 5.45,
-"n": 3
+"wavg": 5.5
 },
 "kofia_maturity": null
 },
@@ -39890,9 +40002,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.81,
+"n": 11,
 "top": 4.91,
-"n": 11
+"wavg": 4.81
 },
 "kofia_maturity": null
 },
@@ -40107,9 +40219,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.02,
+"n": 2,
 "top": 4.0,
-"n": 2
+"wavg": 4.02
 },
 "kofia_maturity": null
 },
@@ -40487,9 +40599,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.5,
-"wavg": 5.11,
+"n": 3,
 "top": 5.3,
-"n": 3
+"wavg": 5.11
 },
 "kofia_maturity": null
 },
@@ -40528,9 +40640,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.11,
-"wavg": 4.11,
+"n": 4,
 "top": 4.11,
-"n": 4
+"wavg": 4.11
 },
 "kofia_maturity": null
 },
@@ -40709,9 +40821,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.85,
-"wavg": 4.85,
+"n": 1,
 "top": 4.85,
-"n": 1
+"wavg": 4.85
 },
 "kofia_maturity": null
 },
@@ -41104,9 +41216,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.7,
-"wavg": 5.7,
+"n": 1,
 "top": 5.7,
-"n": 1
+"wavg": 5.7
 },
 "kofia_maturity": null
 },
@@ -41146,9 +41258,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 2,
 "top": 3.95,
-"n": 2
+"wavg": 3.95
 },
 "kofia_maturity": null
 },
@@ -41187,9 +41299,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -41228,9 +41340,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.99,
-"wavg": 3.99,
+"n": 48,
 "top": 3.99,
-"n": 48
+"wavg": 3.99
 },
 "kofia_maturity": null
 },
@@ -41530,9 +41642,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.25,
-"wavg": 3.25,
+"n": 1,
 "top": 3.25,
-"n": 1
+"wavg": 3.25
 },
 "kofia_maturity": null
 },
@@ -41571,9 +41683,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.99,
-"wavg": 3.99,
+"n": 22,
 "top": 3.99,
-"n": 22
+"wavg": 3.99
 },
 "kofia_maturity": null
 },
@@ -42002,9 +42114,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -42651,9 +42763,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.8,
-"wavg": 5.8,
+"n": 4,
 "top": 5.8,
-"n": 4
+"wavg": 5.8
 },
 "kofia_maturity": null
 },
@@ -42693,9 +42805,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -42735,9 +42847,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -42903,9 +43015,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -42982,9 +43094,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -43027,9 +43139,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 4,
 "top": 3.86,
-"n": 4
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -43193,9 +43305,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 2,
 "top": 4.01,
-"n": 2
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -43234,9 +43346,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -43275,9 +43387,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.89,
-"wavg": 3.89,
+"n": 48,
 "top": 3.89,
-"n": 48
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -43457,9 +43569,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -43779,9 +43891,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -44131,9 +44243,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.01,
+"n": 3,
 "top": 4.0,
-"n": 3
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -44393,9 +44505,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 8,
 "top": 4.0,
-"n": 8
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -44871,9 +44983,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.1,
-"wavg": 5.1,
+"n": 11,
 "top": 5.1,
-"n": 11
+"wavg": 5.1
 },
 "kofia_maturity": null
 },
@@ -44913,9 +45025,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -44955,9 +45067,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -45249,9 +45361,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.04,
-"wavg": 4.04,
+"n": 32,
 "top": 4.04,
-"n": 32
+"wavg": 4.04
 },
 "kofia_maturity": null
 },
@@ -45291,9 +45403,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.99,
-"wavg": 3.99,
+"n": 17,
 "top": 3.99,
-"n": 17
+"wavg": 3.99
 },
 "kofia_maturity": null
 },
@@ -45566,9 +45678,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -45610,9 +45722,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.07,
-"wavg": 4.07,
+"n": 24,
 "top": 4.07,
-"n": 24
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -46081,9 +46193,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.18,
-"wavg": 4.18,
+"n": 1,
 "top": 4.18,
-"n": 1
+"wavg": 4.18
 },
 "kofia_maturity": "2027.02.03"
 },
@@ -46512,9 +46624,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -46554,9 +46666,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": "2027.01.11"
 },
@@ -46807,9 +46919,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 8,
 "top": 4.2,
-"n": 8
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -46850,9 +46962,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 8,
 "top": 4.2,
-"n": 8
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -47230,9 +47342,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -47271,9 +47383,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 17,
 "top": 4.01,
-"n": 17
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -47312,9 +47424,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 21,
 "top": 4.0,
-"n": 21
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -47454,9 +47566,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.27,
-"wavg": 4.27,
+"n": 5,
 "top": 4.27,
-"n": 5
+"wavg": 4.27
 },
 "kofia_maturity": null
 },
@@ -47578,9 +47690,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.08,
-"wavg": 4.08,
+"n": 32,
 "top": 4.08,
-"n": 32
+"wavg": 4.08
 },
 "kofia_maturity": null
 },
@@ -47972,9 +48084,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -48053,9 +48165,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 4.6,
+"n": 1,
 "top": 4.6,
-"n": 1
+"wavg": 4.6
 },
 "kofia_maturity": null
 },
@@ -48094,9 +48206,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.02,
-"wavg": 4.02,
+"n": 48,
 "top": 4.02,
-"n": 48
+"wavg": 4.02
 },
 "kofia_maturity": null
 },
@@ -48439,9 +48551,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.5,
-"wavg": 4.5,
+"n": 1,
 "top": 4.5,
-"n": 1
+"wavg": 4.5
 },
 "kofia_maturity": null
 },
@@ -48480,9 +48592,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.08,
-"wavg": 4.08,
+"n": 14,
 "top": 4.08,
-"n": 14
+"wavg": 4.08
 },
 "kofia_maturity": null
 },
@@ -48560,9 +48672,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.91,
-"wavg": 3.91,
+"n": 12,
 "top": 3.91,
-"n": 12
+"wavg": 3.91
 },
 "kofia_maturity": null
 },
@@ -48738,9 +48850,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 5,
 "top": 3.1,
-"n": 5
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -48782,9 +48894,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.07,
-"wavg": 4.07,
+"n": 48,
 "top": 4.07,
-"n": 48
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -49756,9 +49868,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -49798,9 +49910,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -49840,9 +49952,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -49882,9 +49994,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -49923,9 +50035,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -49964,9 +50076,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 17,
 "top": 3.9,
-"n": 17
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -50049,9 +50161,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 8,
 "top": 4.2,
-"n": 8
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -50141,9 +50253,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.8,
-"wavg": 5.8,
+"n": 4,
 "top": 5.8,
-"n": 4
+"wavg": 5.8
 },
 "kofia_maturity": null
 },
@@ -50352,9 +50464,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -50393,9 +50505,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 34,
 "top": 4.0,
-"n": 34
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -50653,9 +50765,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 6.5,
-"wavg": 6.5,
+"n": 15,
 "top": 6.5,
-"n": 15
+"wavg": 6.5
 },
 "kofia_maturity": null
 },
@@ -50910,9 +51022,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -50952,9 +51064,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.91,
-"wavg": 3.91,
+"n": 24,
 "top": 3.91,
-"n": 24
+"wavg": 3.91
 },
 "kofia_maturity": null
 },
@@ -50996,9 +51108,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.04,
-"wavg": 4.04,
+"n": 30,
 "top": 4.04,
-"n": 30
+"wavg": 4.04
 },
 "kofia_maturity": null
 },
@@ -51124,9 +51236,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -51166,9 +51278,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -51207,9 +51319,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.09,
-"wavg": 4.09,
+"n": 20,
 "top": 4.09,
-"n": 20
+"wavg": 4.09
 },
 "kofia_maturity": null
 },
@@ -51248,9 +51360,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 2,
 "top": 4.03,
-"n": 2
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -51794,9 +51906,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -51835,9 +51947,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 48,
 "top": 4.03,
-"n": 48
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -52902,9 +53014,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.08,
-"wavg": 4.08,
+"n": 16,
 "top": 4.08,
-"n": 16
+"wavg": 4.08
 },
 "kofia_maturity": null
 },
@@ -52943,9 +53055,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 33,
 "top": 4.03,
-"n": 33
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -53115,9 +53227,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.04,
-"wavg": 4.04,
+"n": 4,
 "top": 4.04,
-"n": 4
+"wavg": 4.04
 },
 "kofia_maturity": null
 },
@@ -53157,9 +53269,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 8,
 "top": 4.03,
-"n": 8
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -53199,9 +53311,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -53241,9 +53353,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 48,
 "top": 4.0,
-"n": 48
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -53283,9 +53395,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 1,
 "top": 3.1,
-"n": 1
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -53494,9 +53606,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -53535,9 +53647,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 22,
 "top": 4.01,
-"n": 22
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -53615,9 +53727,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -53658,9 +53770,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -53747,9 +53859,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 49,
 "top": 4.03,
-"n": 49
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -53877,9 +53989,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.15,
-"wavg": 5.4,
+"n": 3,
 "top": 5.4,
-"n": 3
+"wavg": 5.4
 },
 "kofia_maturity": null
 },
@@ -54299,9 +54411,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.3,
+"n": 1,
 "top": 4.3,
-"n": 1
+"wavg": 4.3
 },
 "kofia_maturity": null
 },
@@ -54340,9 +54452,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 10,
 "top": 3.86,
-"n": 10
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -54382,9 +54494,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.2,
-"wavg": 5.21,
+"n": 16,
 "top": 5.2,
-"n": 16
+"wavg": 5.21
 },
 "kofia_maturity": null
 },
@@ -54602,9 +54714,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 8,
 "top": 4.1,
-"n": 8
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -54644,9 +54756,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 25,
 "top": 4.03,
-"n": 25
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -54686,9 +54798,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 2,
 "top": 3.1,
-"n": 2
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -54806,9 +54918,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 1,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -55147,9 +55259,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.9,
-"wavg": 5.44,
+"n": 3,
 "top": 5.4,
-"n": 3
+"wavg": 5.44
 },
 "kofia_maturity": null
 },
@@ -55189,9 +55301,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 3,
 "top": 3.95,
-"n": 3
+"wavg": 3.95
 },
 "kofia_maturity": "2027.01.15"
 },
@@ -55317,9 +55429,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.99,
-"wavg": 4.37,
+"n": 10,
 "top": 4.38,
-"n": 10
+"wavg": 4.37
 },
 "kofia_maturity": null
 },
@@ -55360,9 +55472,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -55403,9 +55515,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 6.3,
-"wavg": 6.3,
+"n": 1,
 "top": 6.3,
-"n": 1
+"wavg": 6.3
 },
 "kofia_maturity": null
 },
@@ -55530,9 +55642,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 3,
 "top": 3.8,
-"n": 3
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -55742,9 +55854,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 8,
 "top": 3.95,
-"n": 8
+"wavg": 3.95
 },
 "kofia_maturity": null
 },
@@ -55911,9 +56023,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 2,
 "top": 4.05,
-"n": 2
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -55953,9 +56065,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.78,
+"n": 6,
 "top": 3.79,
-"n": 6
+"wavg": 3.78
 },
 "kofia_maturity": null
 },
@@ -56165,9 +56277,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 4.14,
+"n": 2,
 "top": 4.15,
-"n": 2
+"wavg": 4.14
 },
 "kofia_maturity": null
 },
@@ -56302,9 +56414,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 6.5,
-"wavg": 6.5,
+"n": 49,
 "top": 6.5,
-"n": 49
+"wavg": 6.5
 },
 "kofia_maturity": null
 },
@@ -57144,9 +57256,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -57608,9 +57720,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.25,
+"n": 6,
 "top": 4.25,
-"n": 6
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -57750,9 +57862,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.71,
+"n": 2,
 "top": 3.72,
-"n": 2
+"wavg": 3.71
 },
 "kofia_maturity": null
 },
@@ -57961,9 +58073,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.32,
-"wavg": 4.32,
+"n": 5,
 "top": 4.32,
-"n": 5
+"wavg": 4.32
 },
 "kofia_maturity": null
 },
@@ -58003,9 +58115,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 1,
 "top": 4.4,
-"n": 1
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -58045,9 +58157,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 28,
 "top": 3.9,
-"n": 28
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -58428,9 +58540,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -58469,9 +58581,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 10,
 "top": 3.9,
-"n": 10
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -58686,9 +58798,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.5,
+"n": 7,
 "top": 5.5,
-"n": 7
+"wavg": 5.5
 },
 "kofia_maturity": null
 },
@@ -58817,9 +58929,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.83,
-"wavg": 3.83,
+"n": 3,
 "top": 3.83,
-"n": 3
+"wavg": 3.83
 },
 "kofia_maturity": null
 },
@@ -59827,9 +59939,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 18,
 "top": 3.9,
-"n": 18
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -59909,9 +60021,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 14,
 "top": 3.86,
-"n": 14
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -60854,9 +60966,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -60895,9 +61007,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 48,
 "top": 4.01,
-"n": 48
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -61153,9 +61265,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.9,
-"wavg": 4.9,
+"n": 13,
 "top": 4.9,
-"n": 13
+"wavg": 4.9
 },
 "kofia_maturity": null
 },
@@ -61195,9 +61307,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.9,
-"wavg": 4.9,
+"n": 13,
 "top": 4.9,
-"n": 13
+"wavg": 4.9
 },
 "kofia_maturity": null
 },
@@ -61965,9 +62077,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 14,
 "top": 4.4,
-"n": 14
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -62138,9 +62250,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.7,
+"n": 1,
 "top": 4.7,
-"n": 1
+"wavg": 4.7
 },
 "kofia_maturity": null
 },
@@ -62179,9 +62291,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.72,
-"wavg": 4.72,
+"n": 25,
 "top": 4.72,
-"n": 25
+"wavg": 4.72
 },
 "kofia_maturity": null
 },
@@ -62222,9 +62334,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.1,
-"wavg": 2.1,
+"n": 1,
 "top": 2.1,
-"n": 1
+"wavg": 2.1
 },
 "kofia_maturity": null
 },
@@ -62394,9 +62506,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 6.7,
-"wavg": 6.7,
+"n": 4,
 "top": 6.7,
-"n": 4
+"wavg": 6.7
 },
 "kofia_maturity": null
 },
@@ -62438,9 +62550,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.34,
-"wavg": 5.39,
+"n": 26,
 "top": 5.34,
-"n": 26
+"wavg": 5.39
 },
 "kofia_maturity": null
 },
@@ -62485,9 +62597,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.65,
-"wavg": 4.65,
+"n": 10,
 "top": 4.65,
-"n": 10
+"wavg": 4.65
 },
 "kofia_maturity": null
 },
@@ -63121,9 +63233,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 28,
 "top": 3.86,
-"n": 28
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -63400,6 +63512,45 @@ window.ABS_DATA = [
 "※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
 ],
 "spc_name": "에이치엠시화제일차",
+"sec_type": "ABCP",
+"series": "3회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KIS": "A1(sf)"
+},
+"issue_date": "2026.10.27",
+"maturity_date": "2027.01.27",
+"holding_period_days": 92,
+"issue_amount": "1,630",
+"arranger": "현대차증권",
+"credit_supports": [
+{
+"company": "현대엔지니어링",
+"detail": "기초자산에 대한 현대엔지니어링(주)의 연대보증"
+}
+],
+"detail_source": "KIS",
+"agencies": [
+"KIS"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "KOFIA·NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권",
+"의견서: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
+],
+"spc_name": "에이치엠시화제일차",
 "sec_type": "ABSTB",
 "series": "3회차",
 "curr_rating": "A1(sf)",
@@ -63431,45 +63582,6 @@ window.ABS_DATA = [
 "top": 4.2,
 "wavg": 4.2
 },
-"kofia_maturity": null
-},
-{
-"pf": "PF",
-"pf_source": "KOFIA·NICE",
-"asset": "PF대출채권",
-"asset_notes": [
-"KOFIA: PF AB · 대출채권",
-"NICE: PF대출채권",
-"의견서: 대출채권",
-"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
-],
-"spc_name": "에이치엠시화제일차",
-"sec_type": "ABCP",
-"series": "3회차",
-"curr_rating": "A1(sf)",
-"prev_rating": null,
-"ratings_by_agency": {
-"KIS": "A1(sf)"
-},
-"issue_date": "2026.10.27",
-"maturity_date": "2027.01.27",
-"holding_period_days": 92,
-"issue_amount": "1,630",
-"arranger": "현대차증권",
-"credit_supports": [
-{
-"company": "현대엔지니어링",
-"detail": "기초자산에 대한 현대엔지니어링(주)의 연대보증"
-}
-],
-"detail_source": "KIS",
-"agencies": [
-"KIS"
-],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
 "kofia_maturity": null
 },
 {
@@ -63555,9 +63667,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.44,
+"n": 2,
 "top": 4.4,
-"n": 2
+"wavg": 4.44
 },
 "kofia_maturity": null
 },
@@ -63863,9 +63975,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.93,
+"n": 3,
 "top": 3.9,
-"n": 3
+"wavg": 3.93
 },
 "kofia_maturity": null
 },
@@ -64234,9 +64346,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -64275,9 +64387,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.02,
-"wavg": 4.02,
+"n": 48,
 "top": 4.02,
-"n": 48
+"wavg": 4.02
 },
 "kofia_maturity": null
 },
@@ -64317,9 +64429,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -64359,9 +64471,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 2,
 "top": 3.7,
-"n": 2
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -64403,9 +64515,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.14,
+"n": 11,
 "top": 4.13,
-"n": 11
+"wavg": 4.14
 },
 "kofia_maturity": null
 },
@@ -64747,9 +64859,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.07,
-"wavg": 4.15,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -65049,9 +65161,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 1,
 "top": 3.95,
-"n": 1
+"wavg": 3.95
 },
 "kofia_maturity": null
 },
@@ -65438,9 +65550,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.73,
+"n": 4,
 "top": 3.75,
-"n": 4
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -65525,9 +65637,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": "2026.11.06"
 },
@@ -65698,9 +65810,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 4.0,
+"n": 3,
 "top": 4.05,
-"n": 3
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -65740,9 +65852,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.73,
+"n": 5,
 "top": 3.75,
-"n": 5
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -65911,9 +66023,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.05,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -66516,9 +66628,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.94,
-"wavg": 4.97,
+"n": 20,
 "top": 4.94,
-"n": 20
+"wavg": 4.97
 },
 "kofia_maturity": null
 },
@@ -66687,9 +66799,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 2,
 "top": 3.7,
-"n": 2
+"wavg": 3.7
 },
 "kofia_maturity": "2026.11.23"
 },
@@ -66772,9 +66884,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 5.06,
+"n": 4,
 "top": 5.3,
-"n": 4
+"wavg": 5.06
 },
 "kofia_maturity": null
 },
@@ -66961,9 +67073,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.3,
+"n": 3,
 "top": 4.3,
-"n": 3
+"wavg": 4.3
 },
 "kofia_maturity": null
 },
@@ -67436,9 +67548,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.12,
+"n": 2,
 "top": 4.1,
-"n": 2
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -68869,9 +68981,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -69557,9 +69669,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.07,
-"wavg": 4.07,
+"n": 4,
 "top": 4.07,
-"n": 4
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -70200,9 +70312,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 14,
 "top": 4.01,
-"n": 14
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -70892,9 +71004,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 10,
 "top": 4.01,
-"n": 10
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -70976,9 +71088,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.07,
-"wavg": 4.07,
+"n": 11,
 "top": 4.07,
-"n": 11
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -71196,9 +71308,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.35,
-"wavg": 4.35,
+"n": 40,
 "top": 4.35,
-"n": 40
+"wavg": 4.35
 },
 "kofia_maturity": null
 },
@@ -71412,9 +71524,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.0,
+"n": 1,
 "top": 5.0,
-"n": 1
+"wavg": 5.0
 },
 "kofia_maturity": null
 },
@@ -72833,9 +72945,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 2,
 "top": 3.1,
-"n": 2
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -72917,9 +73029,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 14,
 "top": 4.01,
-"n": 14
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -73057,9 +73169,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -73099,9 +73211,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -74168,9 +74280,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.88,
-"wavg": 3.88,
+"n": 16,
 "top": 3.88,
-"n": 16
+"wavg": 3.88
 },
 "kofia_maturity": null
 },
@@ -74255,9 +74367,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.89,
-"wavg": 3.89,
+"n": 30,
 "top": 3.89,
-"n": 30
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -74479,7 +74591,7 @@ window.ABS_DATA = [
 "pf_source": "NICE",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 대출채권",
 "NICE: PF대출채권",
 "의견서: 자산유형 금전채권신탁계약상 제1종 수익권",
 "※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF, 의견서 PF 아님"
@@ -74598,9 +74710,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -75025,9 +75137,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 29,
 "top": 3.9,
-"n": 29
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -75476,9 +75588,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.88,
-"wavg": 3.88,
+"n": 24,
 "top": 3.88,
-"n": 24
+"wavg": 3.88
 },
 "kofia_maturity": null
 },
@@ -75512,9 +75624,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 13,
 "top": 3.9,
-"n": 13
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -75814,9 +75926,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 4.03,
+"n": 5,
 "top": 4.05,
-"n": 5
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -77164,9 +77276,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.11,
-"wavg": 4.11,
+"n": 1,
 "top": 4.11,
-"n": 1
+"wavg": 4.11
 },
 "kofia_maturity": null
 },
@@ -77824,9 +77936,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.87,
-"wavg": 3.87,
+"n": 14,
 "top": 3.87,
-"n": 14
+"wavg": 3.87
 },
 "kofia_maturity": null
 },
@@ -78416,9 +78528,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 20,
 "top": 3.86,
-"n": 20
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -78892,9 +79004,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 3,
 "top": 3.15,
-"n": 3
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -79064,9 +79176,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.89,
-"wavg": 3.89,
+"n": 23,
 "top": 3.89,
-"n": 23
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -79891,9 +80003,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 32,
 "top": 3.86,
-"n": 32
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -80112,9 +80224,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -80154,9 +80266,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -80284,9 +80396,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -80492,9 +80604,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 14,
 "top": 3.75,
-"n": 14
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -81046,9 +81158,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -81228,9 +81340,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -81688,9 +81800,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.82,
-"wavg": 3.82,
+"n": 10,
 "top": 3.82,
-"n": 10
+"wavg": 3.82
 },
 "kofia_maturity": null
 },
@@ -81770,9 +81882,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 10,
 "top": 3.8,
-"n": 10
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -82811,9 +82923,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 10,
 "top": 3.86,
-"n": 10
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -82853,9 +82965,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.82,
+"n": 2,
 "top": 3.8,
-"n": 2
+"wavg": 3.82
 },
 "kofia_maturity": null
 },
@@ -83225,9 +83337,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 10,
 "top": 3.86,
-"n": 10
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -84104,9 +84216,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 22,
 "top": 3.8,
-"n": 22
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -84186,9 +84298,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.89,
-"wavg": 3.89,
+"n": 48,
 "top": 3.89,
-"n": 48
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -84694,9 +84806,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -84865,9 +84977,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 6,
 "top": 3.81,
-"n": 6
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -84955,9 +85067,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.71,
+"n": 3,
 "top": 3.73,
-"n": 3
+"wavg": 3.71
 },
 "kofia_maturity": null
 },
@@ -85209,9 +85321,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 27,
 "top": 3.81,
-"n": 27
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -85910,9 +86022,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.89,
-"wavg": 3.89,
+"n": 4,
 "top": 3.89,
-"n": 4
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -86645,9 +86757,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -86820,9 +86932,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -86862,9 +86974,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -87244,9 +87356,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.51,
-"wavg": 3.51,
+"n": 48,
 "top": 3.51,
-"n": 48
+"wavg": 3.51
 },
 "kofia_maturity": null
 },
@@ -87326,9 +87438,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.83,
-"wavg": 3.83,
+"n": 28,
 "top": 3.83,
-"n": 28
+"wavg": 3.83
 },
 "kofia_maturity": null
 },
@@ -87672,9 +87784,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.91,
-"wavg": 3.91,
+"n": 19,
 "top": 3.91,
-"n": 19
+"wavg": 3.91
 },
 "kofia_maturity": null
 },
@@ -87880,9 +87992,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 6.5,
-"wavg": 6.83,
+"n": 6,
 "top": 6.5,
-"n": 6
+"wavg": 6.83
 },
 "kofia_maturity": null
 },
@@ -88776,9 +88888,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": "2026.11.02"
 },
@@ -88904,9 +89016,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -88947,9 +89059,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.45,
-"wavg": 4.45,
+"n": 1,
 "top": 4.45,
-"n": 1
+"wavg": 4.45
 },
 "kofia_maturity": null
 },
@@ -88989,9 +89101,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -89031,9 +89143,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -89542,9 +89654,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.91,
-"wavg": 3.91,
+"n": 8,
 "top": 3.91,
-"n": 8
+"wavg": 3.91
 },
 "kofia_maturity": null
 },
@@ -89584,9 +89696,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 4,
 "top": 3.1,
-"n": 4
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -89761,9 +89873,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.9,
+"n": 9,
 "top": 4.8,
-"n": 9
+"wavg": 4.9
 },
 "kofia_maturity": null
 },
@@ -89803,9 +89915,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -90270,9 +90382,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -90398,9 +90510,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.33,
+"n": 2,
 "top": 3.35,
-"n": 2
+"wavg": 3.33
 },
 "kofia_maturity": null
 },
@@ -90604,9 +90716,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.8,
-"wavg": 4.95,
+"n": 2,
 "top": 4.8,
-"n": 2
+"wavg": 4.95
 },
 "kofia_maturity": null
 },
@@ -90775,9 +90887,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.45,
-"wavg": 4.45,
+"n": 1,
 "top": 4.45,
-"n": 1
+"wavg": 4.45
 },
 "kofia_maturity": null
 },
@@ -90897,9 +91009,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 4,
 "top": 3.81,
-"n": 4
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -90940,9 +91052,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.77,
-"wavg": 3.77,
+"n": 1,
 "top": 3.77,
-"n": 1
+"wavg": 3.77
 },
 "kofia_maturity": null
 },
@@ -90982,9 +91094,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.8,
-"wavg": 4.8,
+"n": 1,
 "top": 4.8,
-"n": 1
+"wavg": 4.8
 },
 "kofia_maturity": null
 },
@@ -91109,9 +91221,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -91240,9 +91352,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.97,
+"n": 4,
 "top": 3.95,
-"n": 4
+"wavg": 3.97
 },
 "kofia_maturity": null
 },
@@ -91809,9 +91921,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -92271,9 +92383,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.85,
+"n": 1,
 "top": 3.85,
-"n": 1
+"wavg": 3.85
 },
 "kofia_maturity": "2026.11.30"
 },
@@ -92314,9 +92426,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 2,
 "top": 3.8,
-"n": 2
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -92642,9 +92754,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.97,
+"n": 4,
 "top": 3.95,
-"n": 4
+"wavg": 3.97
 },
 "kofia_maturity": null
 },
@@ -92722,9 +92834,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.02,
+"n": 3,
 "top": 5.0,
-"n": 3
+"wavg": 5.02
 },
 "kofia_maturity": null
 },
@@ -92813,9 +92925,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -92981,9 +93093,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -93278,9 +93390,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -93407,9 +93519,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 19,
 "top": 3.8,
-"n": 19
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -93449,9 +93561,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.77,
-"wavg": 3.77,
+"n": 1,
 "top": 3.77,
-"n": 1
+"wavg": 3.77
 },
 "kofia_maturity": null
 },
@@ -93491,9 +93603,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -93533,9 +93645,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -93575,9 +93687,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -93833,9 +93945,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.82,
-"wavg": 3.82,
+"n": 1,
 "top": 3.82,
-"n": 1
+"wavg": 3.82
 },
 "kofia_maturity": null
 },
@@ -94480,9 +94592,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 3,
 "top": 3.8,
-"n": 3
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -94916,9 +95028,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -95040,9 +95152,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.66,
-"wavg": 3.66,
+"n": 10,
 "top": 3.66,
-"n": 10
+"wavg": 3.66
 },
 "kofia_maturity": null
 },
@@ -95698,9 +95810,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.88,
+"n": 9,
 "top": 3.85,
-"n": 9
+"wavg": 3.88
 },
 "kofia_maturity": null
 },
@@ -95871,9 +95983,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.12,
+"n": 2,
 "top": 4.15,
-"n": 2
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -96722,9 +96834,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.89,
+"n": 5,
 "top": 3.9,
-"n": 5
+"wavg": 3.89
 },
 "kofia_maturity": null
 },
@@ -96965,9 +97077,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -97206,9 +97318,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 12,
 "top": 3.81,
-"n": 12
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -97769,9 +97881,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.71,
+"n": 7,
 "top": 3.7,
-"n": 7
+"wavg": 3.71
 },
 "kofia_maturity": null
 },
@@ -98031,9 +98143,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.71,
-"wavg": 3.71,
+"n": 21,
 "top": 3.71,
-"n": 21
+"wavg": 3.71
 },
 "kofia_maturity": null
 },
@@ -98116,9 +98228,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.6,
+"n": 3,
 "top": 4.8,
-"n": 3
+"wavg": 4.6
 },
 "kofia_maturity": null
 },
@@ -98297,9 +98409,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -98689,9 +98801,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.76,
-"wavg": 4.83,
+"n": 23,
 "top": 4.96,
-"n": 23
+"wavg": 4.83
 },
 "kofia_maturity": null
 },
@@ -98732,9 +98844,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.83,
+"n": 3,
 "top": 3.95,
-"n": 3
+"wavg": 3.83
 },
 "kofia_maturity": null
 },
@@ -99203,9 +99315,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.51,
-"wavg": 3.51,
+"n": 20,
 "top": 3.51,
-"n": 20
+"wavg": 3.51
 },
 "kofia_maturity": null
 },
@@ -99371,9 +99483,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.51,
-"wavg": 3.51,
+"n": 24,
 "top": 3.51,
-"n": 24
+"wavg": 3.51
 },
 "kofia_maturity": null
 },
@@ -99412,9 +99524,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.72,
+"n": 3,
 "top": 3.7,
-"n": 3
+"wavg": 3.72
 },
 "kofia_maturity": null
 },
@@ -99453,9 +99565,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.75,
+"n": 5,
 "top": 3.7,
-"n": 5
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -99666,9 +99778,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 2,
 "kofia_rate_detail": {
 "min": 5.85,
-"wavg": 5.85,
+"n": 2,
 "top": 5.85,
-"n": 2
+"wavg": 5.85
 },
 "kofia_maturity": null
 },
@@ -99747,9 +99859,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.77,
-"wavg": 3.77,
+"n": 4,
 "top": 3.77,
-"n": 4
+"wavg": 3.77
 },
 "kofia_maturity": null
 },
@@ -100043,9 +100155,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.72,
-"wavg": 3.72,
+"n": 2,
 "top": 3.72,
-"n": 2
+"wavg": 3.72
 },
 "kofia_maturity": null
 },
@@ -100084,9 +100196,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.71,
+"n": 5,
 "top": 3.72,
-"n": 5
+"wavg": 3.71
 },
 "kofia_maturity": null
 },
@@ -100222,9 +100334,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.74,
-"wavg": 3.74,
+"n": 1,
 "top": 3.74,
-"n": 1
+"wavg": 3.74
 },
 "kofia_maturity": null
 },
@@ -100447,9 +100559,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 1,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -101175,9 +101287,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.88,
-"wavg": 3.88,
+"n": 10,
 "top": 3.88,
-"n": 10
+"wavg": 3.88
 },
 "kofia_maturity": null
 },
@@ -101483,9 +101595,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 19,
 "top": 4.05,
-"n": 19
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -102092,9 +102204,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -102134,9 +102246,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -102227,9 +102339,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.72,
-"wavg": 3.72,
+"n": 4,
 "top": 3.72,
-"n": 4
+"wavg": 3.72
 },
 "kofia_maturity": null
 },
@@ -102651,9 +102763,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.66,
-"wavg": 3.66,
+"n": 6,
 "top": 3.66,
-"n": 6
+"wavg": 3.66
 },
 "kofia_maturity": null
 },
@@ -102947,9 +103059,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 26,
 "top": 3.81,
-"n": 26
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -103592,9 +103704,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -103683,9 +103795,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.07,
+"n": 2,
 "top": 4.0,
-"n": 2
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -103769,9 +103881,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 17,
 "top": 4.4,
-"n": 17
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -103810,9 +103922,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.67,
-"wavg": 3.67,
+"n": 6,
 "top": 3.67,
-"n": 6
+"wavg": 3.67
 },
 "kofia_maturity": null
 },
@@ -104217,9 +104329,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 1,
 "top": 3.75,
-"n": 1
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -104259,9 +104371,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -104340,9 +104452,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -104871,9 +104983,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.46,
-"wavg": 3.46,
+"n": 2,
 "top": 3.46,
-"n": 2
+"wavg": 3.46
 },
 "kofia_maturity": null
 },
@@ -104955,9 +105067,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.51,
-"wavg": 3.51,
+"n": 48,
 "top": 3.51,
-"n": 48
+"wavg": 3.51
 },
 "kofia_maturity": null
 },
@@ -105174,9 +105286,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.06,
-"wavg": 4.36,
+"n": 12,
 "top": 4.45,
-"n": 12
+"wavg": 4.36
 },
 "kofia_maturity": null
 },
@@ -105344,9 +105456,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 2,
 "top": 3.75,
-"n": 2
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -105426,9 +105538,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 48,
 "top": 3.86,
-"n": 48
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -105671,9 +105783,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 2,
 "top": 3.7,
-"n": 2
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -105713,9 +105825,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -105845,9 +105957,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -105927,9 +106039,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.87,
-"wavg": 3.87,
+"n": 42,
 "top": 3.87,
-"n": 42
+"wavg": 3.87
 },
 "kofia_maturity": null
 },
@@ -106277,9 +106389,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -106446,9 +106558,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 3.86,
+"n": 48,
 "top": 3.86,
-"n": 48
+"wavg": 3.86
 },
 "kofia_maturity": null
 },
@@ -106528,9 +106640,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.73,
-"wavg": 3.73,
+"n": 14,
 "top": 3.73,
-"n": 14
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -106570,9 +106682,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -106612,9 +106724,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -106704,9 +106816,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -106746,9 +106858,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.2,
-"wavg": 3.2,
+"n": 1,
 "top": 3.2,
-"n": 1
+"wavg": 3.2
 },
 "kofia_maturity": null
 },
@@ -106830,9 +106942,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.83,
-"wavg": 3.83,
+"n": 22,
 "top": 3.83,
-"n": 22
+"wavg": 3.83
 },
 "kofia_maturity": null
 },
@@ -106956,9 +107068,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -107982,9 +108094,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.76,
-"wavg": 3.76,
+"n": 2,
 "top": 3.76,
-"n": 2
+"wavg": 3.76
 },
 "kofia_maturity": null
 },
@@ -108024,9 +108136,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -108194,9 +108306,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -108334,9 +108446,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -108863,9 +108975,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.12,
+"n": 25,
 "top": 5.0,
-"n": 25
+"wavg": 5.12
 },
 "kofia_maturity": null
 },
@@ -108945,9 +109057,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.73,
-"wavg": 3.73,
+"n": 48,
 "top": 3.73,
-"n": 48
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -109065,9 +109177,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.46,
-"wavg": 3.46,
+"n": 13,
 "top": 3.46,
-"n": 13
+"wavg": 3.46
 },
 "kofia_maturity": null
 },
@@ -109107,9 +109219,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 6,
 "top": 3.15,
-"n": 6
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -109198,9 +109310,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 1,
 "top": 3.1,
-"n": 1
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -109569,9 +109681,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.62,
-"wavg": 3.62,
+"n": 8,
 "top": 3.62,
-"n": 8
+"wavg": 3.62
 },
 "kofia_maturity": null
 },
@@ -109611,9 +109723,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -109653,9 +109765,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -109824,9 +109936,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -109866,9 +109978,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -110128,9 +110240,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 9,
 "top": 3.7,
-"n": 9
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -110681,9 +110793,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.39,
-"wavg": 4.39,
+"n": 28,
 "top": 4.39,
-"n": 28
+"wavg": 4.39
 },
 "kofia_maturity": null
 },
@@ -110766,9 +110878,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -111294,9 +111406,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -111471,9 +111583,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -111513,9 +111625,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -111644,9 +111756,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.62,
+"n": 2,
 "top": 3.65,
-"n": 2
+"wavg": 3.62
 },
 "kofia_maturity": null
 },
@@ -112004,9 +112116,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -112188,9 +112300,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.57,
+"n": 4,
 "top": 3.55,
-"n": 4
+"wavg": 3.57
 },
 "kofia_maturity": null
 },
@@ -112544,9 +112656,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.52,
+"n": 2,
 "top": 3.5,
-"n": 2
+"wavg": 3.52
 },
 "kofia_maturity": null
 },
@@ -112632,9 +112744,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": "2026.10.12"
 },
@@ -113329,9 +113441,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.73,
+"n": 9,
 "top": 3.7,
-"n": 9
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -113411,9 +113523,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.74,
-"wavg": 3.74,
+"n": 48,
 "top": 3.74,
-"n": 48
+"wavg": 3.74
 },
 "kofia_maturity": null
 },
@@ -114054,9 +114166,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.43,
-"wavg": 3.43,
+"n": 8,
 "top": 3.43,
-"n": 8
+"wavg": 3.43
 },
 "kofia_maturity": null
 },
@@ -114096,9 +114208,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -114180,9 +114292,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -114222,9 +114334,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -114478,9 +114590,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -114891,9 +115003,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.43,
-"wavg": 3.43,
+"n": 48,
 "top": 3.43,
-"n": 48
+"wavg": 3.43
 },
 "kofia_maturity": null
 },
@@ -115027,9 +115139,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 10,
 "top": 3.75,
-"n": 10
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -115404,9 +115516,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.43,
-"wavg": 3.43,
+"n": 12,
 "top": 3.43,
-"n": 12
+"wavg": 3.43
 },
 "kofia_maturity": null
 },
@@ -115488,9 +115600,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.66,
-"wavg": 3.66,
+"n": 10,
 "top": 3.66,
-"n": 10
+"wavg": 3.66
 },
 "kofia_maturity": null
 },
@@ -115621,9 +115733,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.75,
+"n": 34,
 "top": 3.75,
-"n": 34
+"wavg": 3.75
 },
 "kofia_maturity": null
 },
@@ -115827,9 +115939,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.73,
-"wavg": 3.73,
+"n": 28,
 "top": 3.73,
-"n": 28
+"wavg": 3.73
 },
 "kofia_maturity": null
 },
@@ -116040,9 +116152,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.66,
-"wavg": 3.66,
+"n": 18,
 "top": 3.66,
-"n": 18
+"wavg": 3.66
 },
 "kofia_maturity": null
 },
@@ -116082,9 +116194,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 2,
 "top": 3.15,
-"n": 2
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -116523,9 +116635,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -116651,9 +116763,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -116733,9 +116845,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 14,
 "top": 3.41,
-"n": 14
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -116817,9 +116929,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 20,
 "top": 3.41,
-"n": 20
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -116905,9 +117017,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -116947,9 +117059,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -116988,9 +117100,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.47,
-"wavg": 3.47,
+"n": 38,
 "top": 3.47,
-"n": 38
+"wavg": 3.47
 },
 "kofia_maturity": null
 },
@@ -117589,9 +117701,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -117985,9 +118097,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 34,
 "top": 3.41,
-"n": 34
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -118069,9 +118181,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 30,
 "top": 3.41,
-"n": 30
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -118111,9 +118223,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 2,
 "top": 3.15,
-"n": 2
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -118197,9 +118309,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.21,
-"wavg": 4.24,
+"n": 2,
 "top": 4.25,
-"n": 2
+"wavg": 4.24
 },
 "kofia_maturity": null
 },
@@ -118420,9 +118532,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -118510,9 +118622,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -118765,9 +118877,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.57,
-"wavg": 3.57,
+"n": 10,
 "top": 3.57,
-"n": 10
+"wavg": 3.57
 },
 "kofia_maturity": null
 },
@@ -118976,9 +119088,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": "2026.09.30"
 },
@@ -119098,9 +119210,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 1,
 "top": 4.1,
-"n": 1
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -119396,9 +119508,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.9,
+"n": 2,
 "top": 4.7,
-"n": 2
+"wavg": 4.9
 },
 "kofia_maturity": null
 },
@@ -119439,9 +119551,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.62,
+"n": 9,
 "top": 3.6,
-"n": 9
+"wavg": 3.62
 },
 "kofia_maturity": null
 },
@@ -119755,9 +119867,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.69,
+"n": 12,
 "top": 3.65,
-"n": 12
+"wavg": 3.69
 },
 "kofia_maturity": null
 },
@@ -120055,9 +120167,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.75,
-"wavg": 4.75,
+"n": 2,
 "top": 4.75,
-"n": 2
+"wavg": 4.75
 },
 "kofia_maturity": null
 },
@@ -120225,9 +120337,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.92,
+"n": 5,
 "top": 3.95,
-"n": 5
+"wavg": 3.92
 },
 "kofia_maturity": null
 },
@@ -120270,12 +120382,11 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "NICE",
+"pf_source": "KOFIA·NICE",
 "asset": "PF대출채권",
 "asset_notes": [
-"KOFIA: AB · 대출채권",
-"NICE: PF대출채권",
-"※ 근거가 엇갈려 PF로 분류: KOFIA PF 아님, NICE PF"
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권"
 ],
 "spc_name": "센트럴드림제이차",
 "sec_type": "ABSTB",
@@ -120575,9 +120686,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 1,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -120661,9 +120772,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 1,
 "top": 4.1,
-"n": 1
+"wavg": 4.1
 },
 "kofia_maturity": "2026.10.28"
 },
@@ -120952,9 +121063,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 2,
 "top": 3.6,
-"n": 2
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -120995,9 +121106,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -121541,9 +121652,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -121583,9 +121694,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -121946,9 +122057,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 40,
 "top": 3.41,
-"n": 40
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -122294,9 +122405,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -122605,9 +122716,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.67,
+"n": 3,
 "top": 3.65,
-"n": 3
+"wavg": 3.67
 },
 "kofia_maturity": null
 },
@@ -122861,9 +122972,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -123464,9 +123575,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.96,
-"wavg": 4.09,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.09
 },
 "kofia_maturity": null
 },
@@ -123727,9 +123838,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.96,
-"wavg": 5.02,
+"n": 8,
 "top": 4.96,
-"n": 8
+"wavg": 5.02
 },
 "kofia_maturity": null
 },
@@ -123986,9 +124097,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.57,
-"wavg": 3.6,
+"n": 5,
 "top": 3.6,
-"n": 5
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -124155,9 +124266,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 4.24,
+"n": 35,
 "top": 4.25,
-"n": 35
+"wavg": 4.24
 },
 "kofia_maturity": null
 },
@@ -124283,9 +124394,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 14,
 "top": 3.41,
-"n": 14
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -124371,9 +124482,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -124414,9 +124525,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -124542,9 +124653,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 5,
 "top": 3.7,
-"n": 5
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -124670,9 +124781,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -124713,9 +124824,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.86,
-"wavg": 4.13,
+"n": 16,
 "top": 4.2,
-"n": 16
+"wavg": 4.13
 },
 "kofia_maturity": null
 },
@@ -124836,9 +124947,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.67,
+"n": 11,
 "top": 3.65,
-"n": 11
+"wavg": 3.67
 },
 "kofia_maturity": null
 },
@@ -125275,9 +125386,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 6,
 "top": 3.65,
-"n": 6
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -125785,9 +125896,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.33,
-"wavg": 3.33,
+"n": 20,
 "top": 3.33,
-"n": 20
+"wavg": 3.33
 },
 "kofia_maturity": null
 },
@@ -125955,9 +126066,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.41,
-"wavg": 3.41,
+"n": 48,
 "top": 3.41,
-"n": 48
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -125997,9 +126108,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.05,
-"wavg": 3.05,
+"n": 2,
 "top": 3.05,
-"n": 2
+"wavg": 3.05
 },
 "kofia_maturity": null
 },
@@ -126810,9 +126921,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.55,
+"n": 1,
 "top": 3.55,
-"n": 1
+"wavg": 3.55
 },
 "kofia_maturity": null
 },
@@ -127196,9 +127307,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -127404,9 +127515,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 48,
 "top": 3.3,
-"n": 48
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -127446,9 +127557,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.8,
-"wavg": 2.8,
+"n": 2,
 "top": 2.8,
-"n": 2
+"wavg": 2.8
 },
 "kofia_maturity": null
 },
@@ -128113,9 +128224,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -128156,9 +128267,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.07,
+"n": 3,
 "top": 4.05,
-"n": 3
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -128382,9 +128493,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.6,
-"wavg": 5.6,
+"n": 1,
 "top": 5.6,
-"n": 1
+"wavg": 5.6
 },
 "kofia_maturity": null
 },
@@ -128597,9 +128708,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.2,
-"wavg": 3.2,
+"n": 16,
 "top": 3.2,
-"n": 16
+"wavg": 3.2
 },
 "kofia_maturity": null
 },
@@ -128908,9 +129019,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.87,
+"n": 2,
 "top": 3.7,
-"n": 2
+"wavg": 3.87
 },
 "kofia_maturity": null
 },
@@ -128988,9 +129099,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.55,
+"n": 2,
 "top": 3.55,
-"n": 2
+"wavg": 3.55
 },
 "kofia_maturity": null
 },
@@ -129495,9 +129606,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": "2026.09.21"
 },
@@ -129620,9 +129731,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.54,
-"wavg": 3.54,
+"n": 12,
 "top": 3.54,
-"n": 12
+"wavg": 3.54
 },
 "kofia_maturity": null
 },
@@ -129704,9 +129815,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.2,
-"wavg": 3.2,
+"n": 48,
 "top": 3.2,
-"n": 48
+"wavg": 3.2
 },
 "kofia_maturity": null
 },
@@ -129746,9 +129857,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.85,
-"wavg": 2.85,
+"n": 2,
 "top": 2.85,
-"n": 2
+"wavg": 2.85
 },
 "kofia_maturity": null
 },
@@ -129869,9 +129980,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.5,
-"wavg": 5.55,
+"n": 2,
 "top": 5.5,
-"n": 2
+"wavg": 5.55
 },
 "kofia_maturity": null
 },
@@ -129998,9 +130109,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 1,
 "top": 3.4,
-"n": 1
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -130209,9 +130320,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 1,
 "top": 3.4,
-"n": 1
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -130923,9 +131034,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 3,
 "top": 3.6,
-"n": 3
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -131105,9 +131216,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 5,
 "top": 3.4,
-"n": 5
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -131189,9 +131300,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 2,
 "top": 3.4,
-"n": 2
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -131423,9 +131534,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 1,
 "top": 3.3,
-"n": 1
+"wavg": 3.3
 },
 "kofia_maturity": null
 },
@@ -131508,9 +131619,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.55,
+"n": 6,
 "top": 3.55,
-"n": 6
+"wavg": 3.55
 },
 "kofia_maturity": null
 },
@@ -131994,9 +132105,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.26,
-"wavg": 3.26,
+"n": 12,
 "top": 3.26,
-"n": 12
+"wavg": 3.26
 },
 "kofia_maturity": null
 },
@@ -132206,9 +132317,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -132939,9 +133050,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.26,
-"wavg": 3.26,
+"n": 28,
 "top": 3.26,
-"n": 28
+"wavg": 3.26
 },
 "kofia_maturity": null
 },
@@ -132981,9 +133092,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.85,
-"wavg": 2.85,
+"n": 2,
 "top": 2.85,
-"n": 2
+"wavg": 2.85
 },
 "kofia_maturity": null
 },
@@ -133380,9 +133491,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 44,
 "top": 4.2,
-"n": 44
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -133556,9 +133667,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.29,
-"wavg": 3.41,
+"n": 10,
 "top": 3.4,
-"n": 10
+"wavg": 3.41
 },
 "kofia_maturity": null
 },
@@ -133648,9 +133759,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.42,
+"n": 2,
 "top": 3.4,
-"n": 2
+"wavg": 3.42
 },
 "kofia_maturity": null
 },
@@ -134054,9 +134165,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.97,
+"n": 5,
 "top": 3.85,
-"n": 5
+"wavg": 3.97
 },
 "kofia_maturity": null
 },
@@ -134096,9 +134207,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.8,
-"wavg": 5.45,
+"n": 15,
 "top": 5.41,
-"n": 15
+"wavg": 5.45
 },
 "kofia_maturity": null
 },
@@ -134536,9 +134647,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.72,
+"n": 11,
 "top": 3.75,
-"n": 11
+"wavg": 3.72
 },
 "kofia_maturity": null
 },
@@ -134800,9 +134911,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.41,
+"n": 8,
 "top": 4.5,
-"n": 8
+"wavg": 4.41
 },
 "kofia_maturity": null
 },
@@ -135187,9 +135298,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.5,
-"wavg": 5.23,
+"n": 3,
 "top": 5.5,
-"n": 3
+"wavg": 5.23
 },
 "kofia_maturity": null
 },
@@ -135580,9 +135691,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.5,
-"wavg": 5.5,
+"n": 1,
 "top": 5.5,
-"n": 1
+"wavg": 5.5
 },
 "kofia_maturity": null
 },
@@ -136085,9 +136196,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -136379,9 +136490,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.26,
-"wavg": 3.26,
+"n": 20,
 "top": 3.26,
-"n": 20
+"wavg": 3.26
 },
 "kofia_maturity": null
 },
@@ -136515,9 +136626,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.01,
+"n": 7,
 "top": 4.0,
-"n": 7
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -136992,9 +137103,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.38,
-"wavg": 3.38,
+"n": 48,
 "top": 3.38,
-"n": 48
+"wavg": 3.38
 },
 "kofia_maturity": null
 },
@@ -137329,9 +137440,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.28,
-"wavg": 4.28,
+"n": 36,
 "top": 4.28,
-"n": 36
+"wavg": 4.28
 },
 "kofia_maturity": null
 },
@@ -137512,9 +137623,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 4.97,
+"n": 5,
 "top": 5.0,
-"n": 5
+"wavg": 4.97
 },
 "kofia_maturity": null
 },
@@ -137820,9 +137931,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.25,
-"wavg": 3.26,
+"n": 2,
 "top": 3.25,
-"n": 2
+"wavg": 3.26
 },
 "kofia_maturity": null
 },
@@ -138226,9 +138337,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.8,
-"wavg": 4.93,
+"n": 54,
 "top": 4.8,
-"n": 54
+"wavg": 4.93
 },
 "kofia_maturity": null
 },
@@ -138350,9 +138461,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.21,
-"wavg": 3.21,
+"n": 48,
 "top": 3.21,
-"n": 48
+"wavg": 3.21
 },
 "kofia_maturity": null
 },
@@ -138826,9 +138937,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.45,
-"wavg": 5.17,
+"n": 54,
 "top": 5.32,
-"n": 54
+"wavg": 5.17
 },
 "kofia_maturity": null
 },
@@ -139087,9 +139198,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.3,
-"wavg": 3.3,
+"n": 3,
 "top": 3.3,
-"n": 3
+"wavg": 3.3
 },
 "kofia_maturity": "2026.08.27"
 },
@@ -139392,9 +139503,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 2,
 "top": 3.4,
-"n": 2
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -139482,9 +139593,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 8,
 "top": 3.9,
-"n": 8
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -139525,9 +139636,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 6,
 "top": 3.95,
-"n": 6
+"wavg": 3.95
 },
 "kofia_maturity": null
 },
@@ -140406,9 +140517,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 0.8,
-"wavg": 0.8,
+"n": 1,
 "top": 0.8,
-"n": 1
+"wavg": 0.8
 },
 "kofia_maturity": null
 },
@@ -140589,9 +140700,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 4.6,
+"n": 1,
 "top": 4.6,
-"n": 1
+"wavg": 4.6
 },
 "kofia_maturity": null
 },
@@ -140941,9 +141052,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.4,
-"wavg": 5.4,
+"n": 1,
 "top": 5.4,
-"n": 1
+"wavg": 5.4
 },
 "kofia_maturity": null
 },
@@ -141119,9 +141230,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.45,
-"wavg": 3.45,
+"n": 1,
 "top": 3.45,
-"n": 1
+"wavg": 3.45
 },
 "kofia_maturity": null
 },
@@ -141213,9 +141324,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.85,
+"n": 2,
 "top": 3.8,
-"n": 2
+"wavg": 3.85
 },
 "kofia_maturity": null
 },
@@ -141505,9 +141616,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.2,
-"wavg": 5.2,
+"n": 1,
 "top": 5.2,
-"n": 1
+"wavg": 5.2
 },
 "kofia_maturity": null
 },
@@ -141642,9 +141753,9 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA·의견서",
-"asset": "기타",
+"asset": "회사채",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 회사채",
 "의견서: 채권형 신종자본증권"
 ],
 "spc_name": "더블에스이노제일차",
@@ -141675,9 +141786,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.27,
-"wavg": 3.51,
+"n": 3,
 "top": 3.55,
-"n": 3
+"wavg": 3.51
 },
 "kofia_maturity": null
 },
@@ -141804,9 +141915,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 1,
 "top": 4.1,
-"n": 1
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -141847,9 +141958,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.07,
+"n": 3,
 "top": 4.05,
-"n": 3
+"wavg": 4.07
 },
 "kofia_maturity": null
 },
@@ -143120,9 +143231,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -143163,9 +143274,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -143694,9 +143805,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 2,
 "top": 3.5,
-"n": 2
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -143736,9 +143847,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -143823,9 +143934,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 4.65,
+"n": 20,
 "top": 4.6,
-"n": 20
+"wavg": 4.65
 },
 "kofia_maturity": null
 },
@@ -144305,9 +144416,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.18,
-"wavg": 4.26,
+"n": 4,
 "top": 4.18,
-"n": 4
+"wavg": 4.26
 },
 "kofia_maturity": null
 },
@@ -144348,9 +144459,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -144604,9 +144715,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 48,
 "top": 3.15,
-"n": 48
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -144992,9 +145103,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.77,
+"n": 15,
 "top": 4.75,
-"n": 15
+"wavg": 4.77
 },
 "kofia_maturity": null
 },
@@ -146173,9 +146284,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.85,
+"n": 2,
 "top": 3.85,
-"n": 2
+"wavg": 3.85
 },
 "kofia_maturity": null
 },
@@ -146257,9 +146368,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.35,
-"wavg": 3.35,
+"n": 12,
 "top": 3.35,
-"n": 12
+"wavg": 3.35
 },
 "kofia_maturity": null
 },
@@ -146300,9 +146411,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.6,
-"wavg": 4.84,
+"n": 7,
 "top": 4.75,
-"n": 7
+"wavg": 4.84
 },
 "kofia_maturity": null
 },
@@ -146481,9 +146592,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.02,
-"wavg": 4.02,
+"n": 2,
 "top": 4.02,
-"n": 2
+"wavg": 4.02
 },
 "kofia_maturity": null
 },
@@ -146865,9 +146976,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -146947,9 +147058,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 1,
 "top": 3.4,
-"n": 1
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -147117,9 +147228,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.35,
-"wavg": 3.35,
+"n": 48,
 "top": 3.35,
-"n": 48
+"wavg": 3.35
 },
 "kofia_maturity": null
 },
@@ -147159,9 +147270,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.8,
-"wavg": 2.8,
+"n": 3,
 "top": 2.8,
-"n": 3
+"wavg": 2.8
 },
 "kofia_maturity": null
 },
@@ -147241,9 +147352,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 12,
 "top": 3.15,
-"n": 12
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -147411,9 +147522,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.05,
-"wavg": 3.05,
+"n": 20,
 "top": 3.05,
-"n": 20
+"wavg": 3.05
 },
 "kofia_maturity": null
 },
@@ -148119,9 +148230,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.15,
-"wavg": 3.15,
+"n": 48,
 "top": 3.15,
-"n": 48
+"wavg": 3.15
 },
 "kofia_maturity": null
 },
@@ -148161,9 +148272,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.8,
-"wavg": 2.8,
+"n": 6,
 "top": 2.8,
-"n": 6
+"wavg": 2.8
 },
 "kofia_maturity": null
 },
@@ -148329,9 +148440,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.16,
-"wavg": 3.16,
+"n": 48,
 "top": 3.16,
-"n": 48
+"wavg": 3.16
 },
 "kofia_maturity": null
 },
@@ -148414,9 +148525,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 4.05,
+"n": 15,
 "top": 4.1,
-"n": 15
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -148584,9 +148695,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.56,
-"wavg": 3.56,
+"n": 12,
 "top": 3.56,
-"n": 12
+"wavg": 3.56
 },
 "kofia_maturity": null
 },
@@ -148723,9 +148834,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.45,
-"wavg": 3.45,
+"n": 2,
 "top": 3.45,
-"n": 2
+"wavg": 3.45
 },
 "kofia_maturity": null
 },
@@ -148951,9 +149062,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.48,
-"wavg": 4.02,
+"n": 17,
 "top": 4.07,
-"n": 17
+"wavg": 4.02
 },
 "kofia_maturity": null
 },
@@ -149078,9 +149189,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.82,
-"wavg": 3.82,
+"n": 1,
 "top": 3.82,
-"n": 1
+"wavg": 3.82
 },
 "kofia_maturity": null
 },
@@ -149646,9 +149757,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 1,
 "top": 4.1,
-"n": 1
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -149687,9 +149798,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.55,
+"n": 8,
 "top": 3.55,
-"n": 8
+"wavg": 3.55
 },
 "kofia_maturity": null
 },
@@ -149897,9 +150008,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 1,
 "top": 3.95,
-"n": 1
+"wavg": 3.95
 },
 "kofia_maturity": "2026.10.23"
 },
@@ -149989,9 +150100,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -150075,9 +150186,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.36,
-"wavg": 3.36,
+"n": 8,
 "top": 3.36,
-"n": 8
+"wavg": 3.36
 },
 "kofia_maturity": null
 },
@@ -150379,9 +150490,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.12,
+"n": 6,
 "top": 4.0,
-"n": 6
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -150466,9 +150577,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -150548,9 +150659,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.36,
-"wavg": 3.36,
+"n": 30,
 "top": 3.36,
-"n": 30
+"wavg": 3.36
 },
 "kofia_maturity": null
 },
@@ -150748,9 +150859,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.78,
-"wavg": 4.78,
+"n": 1,
 "top": 4.78,
-"n": 1
+"wavg": 4.78
 },
 "kofia_maturity": null
 },
@@ -150790,9 +150901,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.64,
-"wavg": 4.66,
+"n": 15,
 "top": 4.64,
-"n": 15
+"wavg": 4.66
 },
 "kofia_maturity": null
 },
@@ -150923,9 +151034,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 2,
 "top": 3.65,
-"n": 2
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -151091,9 +151202,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 2,
 "top": 3.7,
-"n": 2
+"wavg": 3.7
 },
 "kofia_maturity": null
 },
@@ -151175,9 +151286,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.69,
+"n": 3,
 "top": 3.8,
-"n": 3
+"wavg": 3.69
 },
 "kofia_maturity": null
 },
@@ -151218,9 +151329,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -151491,9 +151602,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -151800,9 +151911,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.91,
+"n": 10,
 "top": 3.9,
-"n": 10
+"wavg": 3.91
 },
 "kofia_maturity": null
 },
@@ -151963,9 +152074,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.4,
-"wavg": 5.4,
+"n": 2,
 "top": 5.4,
-"n": 2
+"wavg": 5.4
 },
 "kofia_maturity": null
 },
@@ -152262,9 +152373,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.17,
-"wavg": 3.17,
+"n": 48,
 "top": 3.17,
-"n": 48
+"wavg": 3.17
 },
 "kofia_maturity": null
 },
@@ -152340,9 +152451,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.57,
-"wavg": 3.57,
+"n": 6,
 "top": 3.57,
-"n": 6
+"wavg": 3.57
 },
 "kofia_maturity": null
 },
@@ -152721,9 +152832,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 1,
 "top": 3.9,
-"n": 1
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -153197,9 +153308,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.52,
+"n": 3,
 "top": 3.54,
-"n": 3
+"wavg": 3.52
 },
 "kofia_maturity": null
 },
@@ -153325,9 +153436,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.04,
-"wavg": 3.04,
+"n": 48,
 "top": 3.04,
-"n": 48
+"wavg": 3.04
 },
 "kofia_maturity": null
 },
@@ -153407,9 +153518,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.96,
-"wavg": 2.96,
+"n": 48,
 "top": 2.96,
-"n": 48
+"wavg": 2.96
 },
 "kofia_maturity": null
 },
@@ -153594,9 +153705,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 2,
 "top": 3.4,
-"n": 2
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -153776,9 +153887,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.48,
+"n": 4,
 "top": 3.4,
-"n": 4
+"wavg": 3.48
 },
 "kofia_maturity": null
 },
@@ -154135,9 +154246,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.55,
-"wavg": 3.59,
+"n": 2,
 "top": 3.55,
-"n": 2
+"wavg": 3.59
 },
 "kofia_maturity": null
 },
@@ -154349,9 +154460,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -155039,9 +155150,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.4,
-"wavg": 5.4,
+"n": 1,
 "top": 5.4,
-"n": 1
+"wavg": 5.4
 },
 "kofia_maturity": null
 },
@@ -155082,9 +155193,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 4.01,
+"n": 12,
 "top": 4.05,
-"n": 12
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -155556,9 +155667,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 1,
 "top": 3.8,
-"n": 1
+"wavg": 3.8
 },
 "kofia_maturity": null
 },
@@ -155640,9 +155751,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.17,
-"wavg": 3.17,
+"n": 12,
 "top": 3.17,
-"n": 12
+"wavg": 3.17
 },
 "kofia_maturity": null
 },
@@ -156429,9 +156540,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 4.24,
+"n": 32,
 "top": 4.35,
-"n": 32
+"wavg": 4.24
 },
 "kofia_maturity": null
 },
@@ -156557,9 +156668,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.94,
+"n": 7,
 "top": 3.95,
-"n": 7
+"wavg": 3.94
 },
 "kofia_maturity": null
 },
@@ -157121,9 +157232,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.65,
+"n": 1,
 "top": 3.65,
-"n": 1
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -157250,9 +157361,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.48,
-"wavg": 3.77,
+"n": 9,
 "top": 3.8,
-"n": 9
+"wavg": 3.77
 },
 "kofia_maturity": null
 },
@@ -157984,9 +158095,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.8,
-"wavg": 4.84,
+"n": 5,
 "top": 4.8,
-"n": 5
+"wavg": 4.84
 },
 "kofia_maturity": null
 },
@@ -158027,9 +158138,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.95,
+"n": 3,
 "top": 4.9,
-"n": 3
+"wavg": 4.95
 },
 "kofia_maturity": null
 },
@@ -158165,9 +158276,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -158206,9 +158317,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.58,
-"wavg": 3.58,
+"n": 10,
 "top": 3.58,
-"n": 10
+"wavg": 3.58
 },
 "kofia_maturity": null
 },
@@ -158382,9 +158493,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.62,
-"wavg": 3.62,
+"n": 6,
 "top": 3.62,
-"n": 6
+"wavg": 3.62
 },
 "kofia_maturity": null
 },
@@ -158423,9 +158534,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.62,
-"wavg": 3.62,
+"n": 4,
 "top": 3.62,
-"n": 4
+"wavg": 3.62
 },
 "kofia_maturity": null
 },
@@ -158648,9 +158759,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 1,
 "top": 3.6,
-"n": 1
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -159063,9 +159174,9 @@ window.ABS_DATA = [
 {
 "pf": "Non-PF",
 "pf_source": "KOFIA·의견서",
-"asset": "수익증권(증서)",
+"asset": "기타",
 "asset_notes": [
-"KOFIA: AB · 수익증권(증서)",
+"KOFIA: AB · 기타",
 "의견서: 특정금전채권신탁(MMT) 수익권"
 ],
 "spc_name": "김포한강파크제이차",
@@ -159100,9 +159211,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.7,
-"wavg": 3.7,
+"n": 1,
 "top": 3.7,
-"n": 1
+"wavg": 3.7
 },
 "kofia_maturity": "2026.10.08"
 },
@@ -159612,9 +159723,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.0,
+"n": 1,
 "top": 5.0,
-"n": 1
+"wavg": 5.0
 },
 "kofia_maturity": null
 },
@@ -159703,9 +159814,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.6,
+"n": 2,
 "top": 3.6,
-"n": 2
+"wavg": 3.6
 },
 "kofia_maturity": null
 },
@@ -159785,9 +159896,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.21,
-"wavg": 4.21,
+"n": 46,
 "top": 4.21,
-"n": 46
+"wavg": 4.21
 },
 "kofia_maturity": null
 },
@@ -159871,9 +159982,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.9,
+"n": 5,
 "top": 3.85,
-"n": 5
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -159913,9 +160024,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.93,
+"n": 5,
 "top": 3.85,
-"n": 5
+"wavg": 3.93
 },
 "kofia_maturity": null
 },
@@ -160633,9 +160744,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 1,
 "top": 3.4,
-"n": 1
+"wavg": 3.4
 },
 "kofia_maturity": "2026.07.24"
 },
@@ -160890,9 +161001,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.81,
+"n": 3,
 "top": 3.8,
-"n": 3
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -161139,9 +161250,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 1,
 "top": 3.1,
-"n": 1
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -161181,9 +161292,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.1,
-"wavg": 3.1,
+"n": 1,
 "top": 3.1,
-"n": 1
+"wavg": 3.1
 },
 "kofia_maturity": null
 },
@@ -161223,9 +161334,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.32,
-"wavg": 5.32,
+"n": 2,
 "top": 5.32,
-"n": 2
+"wavg": 5.32
 },
 "kofia_maturity": null
 },
@@ -161391,9 +161502,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.26,
-"wavg": 3.26,
+"n": 48,
 "top": 3.26,
-"n": 48
+"wavg": 3.26
 },
 "kofia_maturity": null
 },
@@ -161519,9 +161630,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.54,
-"wavg": 3.54,
+"n": 10,
 "top": 3.54,
-"n": 10
+"wavg": 3.54
 },
 "kofia_maturity": null
 },
@@ -161647,9 +161758,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -161690,9 +161801,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.24,
+"n": 6,
 "top": 4.1,
-"n": 6
+"wavg": 4.24
 },
 "kofia_maturity": null
 },
@@ -161904,9 +162015,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.9,
-"wavg": 2.9,
+"n": 1,
 "top": 2.9,
-"n": 1
+"wavg": 2.9
 },
 "kofia_maturity": null
 },
@@ -161946,9 +162057,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 2.9,
-"wavg": 2.9,
+"n": 1,
 "top": 2.9,
-"n": 1
+"wavg": 2.9
 },
 "kofia_maturity": null
 },
@@ -162118,9 +162229,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.9,
-"wavg": 3.9,
+"n": 2,
 "top": 3.9,
-"n": 2
+"wavg": 3.9
 },
 "kofia_maturity": null
 },
@@ -162206,9 +162317,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 1,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.3,
+"n": 1,
 "top": 4.3,
-"n": 1
+"wavg": 4.3
 },
 "kofia_maturity": null
 },
@@ -162296,9 +162407,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 11,
 "top": 3.81,
-"n": 11
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -162586,9 +162697,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 3,
 "top": 4.1,
-"n": 3
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -162714,9 +162825,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -162755,9 +162866,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -162962,9 +163073,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.17,
+"n": 3,
 "top": 4.15,
-"n": 3
+"wavg": 4.17
 },
 "kofia_maturity": null
 },
@@ -163003,9 +163114,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 1,
 "top": 4.1,
-"n": 1
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -163082,9 +163193,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.79,
-"wavg": 4.12,
+"n": 32,
 "top": 4.15,
-"n": 32
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -163123,9 +163234,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 2,
 "top": 4.15,
-"n": 2
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -163215,9 +163326,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.16,
+"n": 3,
 "top": 4.15,
-"n": 3
+"wavg": 4.16
 },
 "kofia_maturity": null
 },
@@ -163257,9 +163368,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 2,
 "top": 4.4,
-"n": 2
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -163472,9 +163583,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.12,
+"n": 2,
 "top": 4.1,
-"n": 2
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -163606,9 +163717,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.81,
-"wavg": 3.81,
+"n": 1,
 "top": 3.81,
-"n": 1
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -163738,9 +163849,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.11,
+"n": 5,
 "top": 4.1,
-"n": 5
+"wavg": 4.11
 },
 "kofia_maturity": null
 },
@@ -163780,9 +163891,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.06,
-"wavg": 4.11,
+"n": 2,
 "top": 4.06,
-"n": 2
+"wavg": 4.11
 },
 "kofia_maturity": null
 },
@@ -163865,9 +163976,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.33,
+"n": 2,
 "top": 4.35,
-"n": 2
+"wavg": 4.33
 },
 "kofia_maturity": "2026.07.07"
 },
@@ -163907,9 +164018,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.79,
+"n": 3,
 "top": 4.8,
-"n": 3
+"wavg": 4.79
 },
 "kofia_maturity": null
 },
@@ -163950,9 +164061,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 2,
 "kofia_rate_detail": {
 "min": 3.0,
-"wavg": 3.0,
+"n": 3,
 "top": 3.0,
-"n": 3
+"wavg": 3.0
 },
 "kofia_maturity": null
 },
@@ -163993,9 +164104,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -164036,9 +164147,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -164130,9 +164241,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.65,
-"wavg": 3.81,
+"n": 17,
 "top": 3.8,
-"n": 17
+"wavg": 3.81
 },
 "kofia_maturity": null
 },
@@ -164368,9 +164479,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 2,
 "top": 4.1,
-"n": 2
+"wavg": 4.1
 },
 "kofia_maturity": "2026.07.29"
 },
@@ -164545,9 +164656,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.28,
+"n": 7,
 "top": 4.3,
-"n": 7
+"wavg": 4.28
 },
 "kofia_maturity": "2026.07.31"
 },
@@ -164587,9 +164698,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.9,
-"wavg": 4.9,
+"n": 2,
 "top": 4.9,
-"n": 2
+"wavg": 4.9
 },
 "kofia_maturity": null
 },
@@ -164630,9 +164741,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -164837,9 +164948,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": "2026.07.29"
 },
@@ -164999,9 +165110,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -165178,9 +165289,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -165267,9 +165378,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.1,
+"n": 2,
 "top": 4.1,
-"n": 2
+"wavg": 4.1
 },
 "kofia_maturity": null
 },
@@ -165444,9 +165555,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 2,
 "top": 4.05,
-"n": 2
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -165523,9 +165634,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.6,
-"wavg": 3.65,
+"n": 6,
 "top": 3.7,
-"n": 6
+"wavg": 3.65
 },
 "kofia_maturity": null
 },
@@ -165775,9 +165886,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.7,
+"n": 1,
 "top": 4.7,
-"n": 1
+"wavg": 4.7
 },
 "kofia_maturity": null
 },
@@ -165989,9 +166100,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.05,
+"n": 1,
 "top": 4.05,
-"n": 1
+"wavg": 4.05
 },
 "kofia_maturity": null
 },
@@ -166197,9 +166308,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.0,
-"wavg": 3.0,
+"n": 5,
 "top": 3.0,
-"n": 5
+"wavg": 3.0
 },
 "kofia_maturity": null
 },
@@ -166240,9 +166351,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.96,
-"wavg": 4.53,
+"n": 11,
 "top": 4.7,
-"n": 11
+"wavg": 4.53
 },
 "kofia_maturity": null
 },
@@ -166281,9 +166392,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 5,
 "top": 4.25,
-"n": 5
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -166508,9 +166619,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.0,
+"n": 1,
 "top": 5.0,
-"n": 1
+"wavg": 5.0
 },
 "kofia_maturity": null
 },
@@ -166551,9 +166662,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.0,
+"n": 1,
 "top": 5.0,
-"n": 1
+"wavg": 5.0
 },
 "kofia_maturity": null
 },
@@ -167860,9 +167971,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.8,
+"n": 2,
 "top": 3.8,
-"n": 2
+"wavg": 3.8
 },
 "kofia_maturity": "2026.06.30"
 },
@@ -168028,9 +168139,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.12,
-"wavg": 3.12,
+"n": 48,
 "top": 3.12,
-"n": 48
+"wavg": 3.12
 },
 "kofia_maturity": null
 },
@@ -168070,9 +168181,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 2,
 "top": 3.95,
-"n": 2
+"wavg": 3.95
 },
 "kofia_maturity": null
 },
@@ -168200,9 +168311,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.1,
-"wavg": 4.23,
+"n": 2,
 "top": 4.1,
-"n": 2
+"wavg": 4.23
 },
 "kofia_maturity": null
 },
@@ -168546,9 +168657,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.12,
+"n": 10,
 "top": 4.0,
-"n": 10
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -168633,9 +168744,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.85,
-"wavg": 3.85,
+"n": 1,
 "top": 3.85,
-"n": 1
+"wavg": 3.85
 },
 "kofia_maturity": "2026.08.25"
 },
@@ -168836,9 +168947,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -169047,9 +169158,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 2,
 "kofia_rate_detail": {
 "min": 5.0,
-"wavg": 5.0,
+"n": 1,
 "top": 5.0,
-"n": 1
+"wavg": 5.0
 },
 "kofia_maturity": null
 },
@@ -169127,9 +169238,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.64,
-"wavg": 4.64,
+"n": 8,
 "top": 4.64,
-"n": 8
+"wavg": 4.64
 },
 "kofia_maturity": null
 },
@@ -169379,9 +169490,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.14,
-"wavg": 3.14,
+"n": 36,
 "top": 3.14,
-"n": 36
+"wavg": 3.14
 },
 "kofia_maturity": null
 },
@@ -169766,9 +169877,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.5,
-"wavg": 3.5,
+"n": 1,
 "top": 3.5,
-"n": 1
+"wavg": 3.5
 },
 "kofia_maturity": null
 },
@@ -169898,9 +170009,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.75,
-"wavg": 3.79,
+"n": 10,
 "top": 3.85,
-"n": 10
+"wavg": 3.79
 },
 "kofia_maturity": null
 },
@@ -169980,9 +170091,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.14,
-"wavg": 3.14,
+"n": 48,
 "top": 3.14,
-"n": 48
+"wavg": 3.14
 },
 "kofia_maturity": null
 },
@@ -170227,9 +170338,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.8,
-"wavg": 3.82,
+"n": 2,
 "top": 3.8,
-"n": 2
+"wavg": 3.82
 },
 "kofia_maturity": null
 },
@@ -170655,9 +170766,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.14,
-"wavg": 3.14,
+"n": 48,
 "top": 3.14,
-"n": 48
+"wavg": 3.14
 },
 "kofia_maturity": null
 },
