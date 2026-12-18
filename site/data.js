@@ -1,5 +1,1053 @@
-window.ABS_META = {"generated_at": "2026-12-17 18:01", "retain_days": 180, "sources": {"KIS": {"count": 74, "error": null, "last_ok": "2026-12-17 18:00", "last_try": "2026-12-17 18:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 28, "last_ok": "2026-12-17 18:01", "last_try": "2026-12-17 18:01", "ok": true, "pending": 11}, "KR": {"count": 99, "error": null, "last_ok": "2026-12-17 18:01", "last_try": "2026-12-17 18:00", "ok": true, "pending": 0}, "NICE": {"count": 285, "error": null, "last_ok": "2026-12-17 18:00", "last_try": "2026-12-17 18:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-17", "matched": 1405, "total": 2612}, "SCR": {"count": 5, "error": null, "last_ok": "2026-12-17 18:01", "last_try": "2026-12-17 18:01", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-18 12:01", "retain_days": 180, "sources": {"KIS": {"count": 58, "error": null, "last_ok": "2026-12-18 12:00", "last_try": "2026-12-18 12:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 4, "last_ok": "2026-12-18 12:01", "last_try": "2026-12-18 12:01", "ok": true, "pending": 32}, "KR": {"count": 98, "error": null, "last_ok": "2026-12-18 12:01", "last_try": "2026-12-18 12:00", "ok": true, "pending": 0}, "NICE": {"count": 264, "error": null, "last_ok": "2026-12-18 12:00", "last_try": "2026-12-18 12:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-18", "matched": 1429, "total": 2634}, "SCR": {"count": 5, "error": null, "last_ok": "2026-12-18 12:01", "last_try": "2026-12-18 12:01", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "수익증권 (발행인 : 캡스톤EU일반사모투자신탁12호(전",
+"asset_notes": [
+"의견서: 수익증권 (발행인 : 캡스톤EU일반사모투자신탁12호(전"
+],
+"spc_name": "하나런웨이",
+"sec_type": "ABSTB",
+"series": "46회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)",
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "1,460",
+"arranger": "하나증권",
+"credit_supports": [
+{
+"company": "하나증권",
+"detail": "하나증권㈜의 사모사채 인수 의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "대출채권",
+"asset_notes": [
+"의견서: 대출채권"
+],
+"spc_name": "포레스트시티제일차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "130",
+"arranger": "흥국증권",
+"credit_supports": [
+{
+"company": "현대엔지니어링",
+"detail": "현대엔지니어링㈜의 연대보증"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "NICE",
+"asset": "신종자본증권",
+"asset_notes": [
+"NICE: 신종자본증권"
+],
+"spc_name": "키움케이디비제일차",
+"sec_type": "ABCP",
+"series": "2회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "800",
+"arranger": "한국산업은행",
+"credit_supports": [],
+"detail_source": null,
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "기업구매대금채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"NICE: 기업구매대금채권",
+"의견서: 카드대금채권 참가계약에 따른 참가권"
+],
+"spc_name": "키스비케이제십차",
+"sec_type": "ABCP",
+"series": "18회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A2(sf)",
+"NICE": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.04.19",
+"holding_period_days": 122,
+"issue_amount": "154",
+"arranger": "한국투자증권",
+"credit_supports": [
+{
+"company": "한솔제지",
+"detail": "카드대금채권 채무자인 한솔제지㈜의 신용도"
+},
+{
+"company": "신한카드",
+"detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "기업구매대금채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"NICE: 기업구매대금채권",
+"의견서: 카드대금채권 참가계약에 따른 참가권"
+],
+"spc_name": "키스비케이제십차",
+"sec_type": "ABSTB",
+"series": "15-2회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A2(sf)",
+"NICE": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.02.18",
+"holding_period_days": 62,
+"issue_amount": "172",
+"arranger": "한국투자증권",
+"credit_supports": [
+{
+"company": "한솔제지",
+"detail": "카드대금채권 채무자인 한솔제지㈜의 신용도"
+},
+{
+"company": "신한카드",
+"detail": "참가계약 거래상대방인 신한카드㈜의 신용도"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "KOFIA·NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권",
+"의견서: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
+],
+"spc_name": "케이디초지제일차",
+"sec_type": "ABSTB",
+"series": "5회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.01.18",
+"holding_period_days": 31,
+"issue_amount": "1,500",
+"arranger": "키움증권",
+"credit_supports": [
+{
+"company": "키움증권",
+"detail": "키움증권㈜의 대출채권 매입, 자금보충 및 사모사채 인수 확약으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "KOFIA·NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권",
+"의견서: 대출채권",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
+],
+"spc_name": "케이디초지제이차",
+"sec_type": "ABSTB",
+"series": "5회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.01.18",
+"holding_period_days": 31,
+"issue_amount": "300",
+"arranger": "키움증권",
+"credit_supports": [
+{
+"company": "키움증권",
+"detail": "키움증권㈜의 대출채권 매입, 자금보충 및 사모사채 인수 확약으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "수익증권 (발행인 : 캡스톤EU일반사모투자신탁12호(전",
+"asset_notes": [
+"의견서: 수익증권 (발행인 : 캡스톤EU일반사모투자신탁12호(전"
+],
+"spc_name": "제이엘비스퀘이어",
+"sec_type": "ABSTB",
+"series": "46회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)",
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "1,602",
+"arranger": "하나증권",
+"credit_supports": [
+{
+"company": "하나증권",
+"detail": "하나증권㈜의 사모사채 인수 의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"NICE: PF대출채권",
+"의견서: 대여금채권에 대한 참가계약상 권리",
+"※ 근거가 엇갈려 PF로 분류: NICE PF, 의견서 PF 아님"
+],
+"spc_name": "이스트엘",
+"sec_type": "ABCP",
+"series": "1회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A2(sf)",
+"NICE": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.09.21",
+"holding_period_days": 277,
+"issue_amount": "95",
+"arranger": "BNK투자증권",
+"credit_supports": [
+{
+"company": "롯데건설",
+"detail": "롯데건설㈜의 자금보충(미이행시 채무인수) 의무"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"NICE: 대출채권",
+"의견서: 대출채권"
+],
+"spc_name": "이비지에스와이제삼차",
+"sec_type": "ABCP",
+"series": "2-4회차",
+"curr_rating": "A3(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A3(sf)",
+"NICE": "A3(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.06.30",
+"holding_period_days": 194,
+"issue_amount": "0.55",
+"arranger": "신영증권",
+"credit_supports": [
+{
+"company": "이랜드월드",
+"detail": "기초자산 채무자인 ㈜이랜드월드의 신용도에 연계"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"NICE: 대출채권",
+"의견서: 대출채권"
+],
+"spc_name": "이비지에스와이제삼차",
+"sec_type": "ABSTB",
+"series": "2-4회차",
+"curr_rating": "A3(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A3(sf)",
+"NICE": "A3(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "200",
+"arranger": "신영증권",
+"credit_supports": [
+{
+"company": "이랜드월드",
+"detail": "기초자산 채무자인 ㈜이랜드월드의 신용도에 연계"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "채권형 신종자본증권",
+"asset_notes": [
+"의견서: 채권형 신종자본증권"
+],
+"spc_name": "위비제이오피제이차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "102",
+"arranger": "우리투자증권",
+"credit_supports": [
+{
+"company": "우리투자증권",
+"detail": "(주)우리투자증권의 유동화증권 매입보장 및 신용공여"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"NICE: 대출채권"
+],
+"spc_name": "와이앤디제일차",
+"sec_type": "ABSTB",
+"series": "11회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2026.12.21",
+"holding_period_days": 3,
+"issue_amount": "600",
+"arranger": "유안타증권",
+"credit_supports": [
+{
+"company": "유안타증권",
+"detail": "유안타증권㈜의 사모사채 인수확약으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "신용카드채권",
+"asset_notes": [
+"KOFIA: AB · 신용카드채권",
+"의견서: 카드대금채권 참가계약에 따른 참가권"
+],
+"spc_name": "오케이제이차",
+"sec_type": "ABCP",
+"series": "10회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.04.01",
+"holding_period_days": 104,
+"issue_amount": "982",
+"arranger": "메리츠증권",
+"credit_supports": [
+{
+"company": "현대제철",
+"detail": "카드대금채권 채무자인 현대제철(주)의 신용도"
+},
+{
+"company": "신한카드",
+"detail": "참가계약상 거래상대방인 신한카드(주)의 신용도"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "NICE",
+"asset": "기업구매대금채권",
+"asset_notes": [
+"NICE: 기업구매대금채권"
+],
+"spc_name": "에이치씨디제칠차",
+"sec_type": "ABCP",
+"series": "99회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.06.18",
+"holding_period_days": 182,
+"issue_amount": "126",
+"arranger": "DB증권",
+"credit_supports": [
+{
+"company": "한화솔루션",
+"detail": "카드이용대금 및 수수료 지급의무를 부담하는 한화솔루션㈜의 신용도, 참가대상자산에 관하여"
+},
+{
+"company": "현대카드",
+"detail": "하자담보책임을 부담하는 현대카드㈜의 신용도 수준으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "NICE·의견서",
+"asset": "신종자본증권",
+"asset_notes": [
+"NICE: 신종자본증권",
+"의견서: 채권형 신종자본증권"
+],
+"spc_name": "에스프로젝트코롱인",
+"sec_type": "ABSTB",
+"series": "2회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "300",
+"arranger": "신한은행",
+"credit_supports": [
+{
+"company": "신한은행",
+"detail": "㈜신한은행의 유동화증권 매입약정상 의무로 통제 / ㈜신한은행과 유동성공여 약정을 체결하여 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "기업구매대금채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"NICE: 기업구매대금채권",
+"의견서: 카드대금채권 참가계약에 따른 참가권"
+],
+"spc_name": "에스에프티제일차",
+"sec_type": "ABSTB",
+"series": "2-1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "198",
+"arranger": "에스케이증권",
+"credit_supports": [
+{
+"company": "에스케이텔레콤",
+"detail": "카드이용대금채권 지급의무를 부담하는 에스케이텔레콤㈜의 신용도, 참가대상자산에 관"
+},
+{
+"company": "신한카드",
+"detail": "하여 하자담보책임을 부담하는 신한카드㈜의 신용도 수준으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"NICE: 대출채권",
+"의견서: 1) 대출채권 (차주 : 흥국생명보험(코람코어반호텔일반"
+],
+"spc_name": "신한글래드제일차",
+"sec_type": "ABSTB",
+"series": "1-1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "159",
+"arranger": "신한투자증권",
+"credit_supports": [
+{
+"company": "신한투자증권",
+"detail": "신한투자증권㈜의 대출채권 매입확약 및 자금보충의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"NICE: PF대출채권",
+"의견서: 대여금채권에 대한 참가계약상 권리",
+"※ 근거가 엇갈려 PF로 분류: NICE PF, 의견서 PF 아님"
+],
+"spc_name": "사우스엘",
+"sec_type": "ABCP",
+"series": "1회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A2(sf)",
+"NICE": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.10.19",
+"holding_period_days": 305,
+"issue_amount": "285",
+"arranger": "BNK투자증권",
+"credit_supports": [
+{
+"company": "롯데건설",
+"detail": "롯데건설㈜의 자금보충(미이행시 채무인수) 의무"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "매출채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"의견서: 카드이용대금채권 등 참가계약에 따라 보유하는 제반 권리"
+],
+"spc_name": "비케이씨에스제이십이차",
+"sec_type": "ABSTB",
+"series": "53회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "250",
+"arranger": "부국증권",
+"credit_supports": [
+{
+"company": "한화시스템",
+"detail": "카드대금채권 채무자인 한화시스템㈜의 신용도"
+},
+{
+"company": "삼성카드",
+"detail": "참가계약 거래상대방인 삼성카드㈜의 신용도"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "기업구매대금채권",
+"asset_notes": [
+"KOFIA: AB · 매출채권",
+"NICE: 기업구매대금채권",
+"의견서: 삼성카드와의 참가계약에 따라 카드이용대금채권 관련 회수"
+],
+"spc_name": "비케이씨에스제십구차",
+"sec_type": "ABSTB",
+"series": "27회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "105",
+"arranger": "부국증권",
+"credit_supports": [
+{
+"company": "에스케이스페셜티",
+"detail": "카드이용대금 및 수수료 지급의무를 부담하는 에스케이스페셜티㈜의 신용도, 참가대상자"
+},
+{
+"company": "삼성카드",
+"detail": "산에 관하여 하자담보책임을 부담하는 삼성카드㈜의 신용도 수준으로 통제 / 카드㈜의 신용도 수준으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "대출채권",
+"asset_notes": [
+"의견서: 대출채권"
+],
+"spc_name": "비디퍼스트제일차",
+"sec_type": "ABCP",
+"series": "2회차",
+"curr_rating": "A2(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A2(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.12.17",
+"holding_period_days": 364,
+"issue_amount": "200",
+"arranger": "유진투자증권",
+"credit_supports": [
+{
+"company": "지에스건설",
+"detail": "지에스건설㈜의 연대보증"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": 5.65,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 5.65,
+"wavg": 5.65,
+"top": 5.65,
+"n": 36
+},
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "대출채권",
+"asset_notes": [
+"의견서: 대출채권"
+],
+"spc_name": "블루다이브제일차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "576",
+"arranger": "흥국증권",
+"credit_supports": [
+{
+"company": "현대엔지니어링",
+"detail": "현대엔지니어링㈜의 연대보증"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"NICE: 대출채권",
+"의견서: 대출채권"
+],
+"spc_name": "베리타스디비제십차",
+"sec_type": "ABSTB",
+"series": "7회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.01.15",
+"holding_period_days": 28,
+"issue_amount": "266",
+"arranger": "DB증권",
+"credit_supports": [
+{
+"company": "현대캐피탈",
+"detail": "현대캐피탈㈜의 한도대출 확약 의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "사모사채",
+"asset_notes": [
+"의견서: 사모사채"
+],
+"spc_name": "디에스샬롯제사차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.01.18",
+"holding_period_days": 31,
+"issue_amount": "590",
+"arranger": "대신증권",
+"credit_supports": [
+{
+"company": "대신증권",
+"detail": "대신증권(주)의 유동화자산 매입 및 사모사채 인수 의무"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"KOFIA: AB · 대출채권",
+"의견서: 대출채권"
+],
+"spc_name": "더에이치온제일차",
+"sec_type": "ABSTB",
+"series": "3-1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.03.18",
+"holding_period_days": 90,
+"issue_amount": "1,200",
+"arranger": "현대차증권",
+"credit_supports": [
+{
+"company": "한온시스템",
+"detail": "유동화자산 채무자인 한온시스템㈜의 신용도"
+}
+],
+"detail_source": "KR",
+"agencies": [
+"KR"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "NICE·의견서",
+"asset": "대출채권",
+"asset_notes": [
+"NICE: 대출채권",
+"의견서: 대출채권 (차주 : 코너스톤프라퍼티병점)"
+],
+"spc_name": "네오비전제사차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.18",
+"maturity_date": "2027.02.18",
+"holding_period_days": 62,
+"issue_amount": "274.3",
+"arranger": "DB증권",
+"credit_supports": [
+{
+"company": "DB증권",
+"detail": "DB증권㈜의 사모사채 인수의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
 {
 "pf": "Non-PF",
 "pf_source": "의견서",
@@ -37,9 +1085,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -79,9 +1127,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -122,9 +1170,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.5,
-"wavg": 4.5,
+"n": 1,
 "top": 4.5,
-"n": 1
+"wavg": 4.5
 },
 "kofia_maturity": null
 },
@@ -165,18 +1213,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.5,
+"n": 4,
 "top": 4.5,
-"n": 4
+"wavg": 4.5
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "정기예금",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(외화)",
 "의견서: Qatar National Bank의 USD 정기예금으"
 ],
 "spc_name": "제네시스원창디씨제일차",
@@ -209,18 +1258,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.65,
-"wavg": 4.65,
+"n": 1,
 "top": 4.65,
-"n": 1
+"wavg": 4.65
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "정기예금",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(외화)",
 "의견서: Qatar National Bank의 USD 정기예금으"
 ],
 "spc_name": "제네시스원창디씨제일차",
@@ -251,18 +1301,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.7,
+"n": 1,
 "top": 4.7,
-"n": 1
+"wavg": 4.7
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "정기예금",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(외화)",
 "의견서: Qatar National Bank의 USD 정기예금으"
 ],
 "spc_name": "제네시스원창디씨제일차",
@@ -293,18 +1344,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.61,
-"wavg": 4.61,
+"n": 33,
 "top": 4.61,
-"n": 33
+"wavg": 4.61
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "정기예금",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(외화)",
 "의견서: Qatar National Bank의 USD 정기예금으"
 ],
 "spc_name": "제네시스원창디씨제일차",
@@ -335,18 +1387,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.7,
-"wavg": 4.7,
+"n": 14,
 "top": 4.7,
-"n": 14
+"wavg": 4.7
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "정기예금",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "정기예금(외화)",
 "asset_notes": [
 "KOFIA: AB · 정기예금",
+"NICE: 정기예금(외화)",
 "의견서: Qatar National Bank의 USD 정기예금으"
 ],
 "spc_name": "제네시스원창디씨제일차",
@@ -379,9 +1432,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.4,
+"n": 2,
 "top": 4.4,
-"n": 2
+"wavg": 4.4
 },
 "kofia_maturity": null
 },
@@ -464,9 +1517,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -509,9 +1562,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.12,
-"wavg": 4.15,
+"n": 2,
 "top": 4.12,
-"n": 2
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -554,9 +1607,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.4,
-"wavg": 4.45,
+"n": 6,
 "top": 4.5,
-"n": 6
+"wavg": 4.45
 },
 "kofia_maturity": null
 },
@@ -596,9 +1649,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
@@ -638,18 +1691,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.0,
+"n": 1,
 "top": 4.0,
-"n": 1
+"wavg": 4.0
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
+"NICE: 대출채권",
 "의견서: 1) 대출채권 (차주 : 흥국생명보험(코람코어반호텔일반"
 ],
 "spc_name": "신한글래드제일차",
@@ -680,9 +1734,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.0,
-"wavg": 4.12,
+"n": 4,
 "top": 4.0,
-"n": 4
+"wavg": 4.12
 },
 "kofia_maturity": null
 },
@@ -724,9 +1778,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 24,
 "top": 4.03,
-"n": 24
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -766,9 +1820,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 24,
 "top": 4.03,
-"n": 24
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -847,9 +1901,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.25,
-"wavg": 4.25,
+"n": 1,
 "top": 4.25,
-"n": 1
+"wavg": 4.25
 },
 "kofia_maturity": null
 },
@@ -890,9 +1944,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 49,
 "top": 4.03,
-"n": 49
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -933,18 +1987,19 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.64,
-"wavg": 4.64,
+"n": 32,
 "top": 4.64,
-"n": 32
+"wavg": 4.64
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "매출채권",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "공사대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
+"NICE: 공사대금채권",
 "의견서: 금전채권신탁 제1종 수익권"
 ],
 "spc_name": "뉴스타트디엠제칠차",
@@ -977,9 +2032,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 7.3,
-"wavg": 7.37,
+"n": 5,
 "top": 7.3,
-"n": 5
+"wavg": 7.37
 },
 "kofia_maturity": null
 },
@@ -1019,9 +2074,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 24,
 "top": 4.03,
-"n": 24
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -1061,9 +2116,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.03,
-"wavg": 4.03,
+"n": 25,
 "top": 4.03,
-"n": 25
+"wavg": 4.03
 },
 "kofia_maturity": null
 },
@@ -1105,17 +2160,18 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.35,
-"wavg": 3.35,
+"n": 3,
 "top": 3.35,
-"n": 3
+"wavg": 3.35
 },
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "국민은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"pf_source": "NICE·의견서",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
 ],
 "spc_name": "국민챔피온제십오차",
@@ -1148,9 +2204,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.01,
-"wavg": 4.01,
+"n": 49,
 "top": 4.01,
-"n": 49
+"wavg": 4.01
 },
 "kofia_maturity": null
 },
@@ -1192,9 +2248,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.97,
-"wavg": 3.97,
+"n": 49,
 "top": 3.97,
-"n": 49
+"wavg": 3.97
 },
 "kofia_maturity": null
 },
@@ -1237,9 +2293,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.98,
-"wavg": 3.98,
+"n": 49,
 "top": 3.98,
-"n": 49
+"wavg": 3.98
 },
 "kofia_maturity": null
 },
@@ -1282,9 +2338,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.4,
-"wavg": 3.4,
+"n": 1,
 "top": 3.4,
-"n": 1
+"wavg": 3.4
 },
 "kofia_maturity": null
 },
@@ -3374,11 +4430,16 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
-"kofia_maturity": null
+"kofia_rate": 4.2,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.2,
+"wavg": 4.2,
+"top": 4.2,
+"n": 1
+},
+"kofia_maturity": "2027.01.15"
 },
 {
 "pf": "PF",
@@ -3935,11 +4996,16 @@ window.ABS_DATA = [
 "agencies": [
 "KIS"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
-"kofia_maturity": null
+"kofia_rate": 4.2,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.2,
+"wavg": 4.2,
+"top": 4.2,
+"n": 1
+},
+"kofia_maturity": "2027.01.29"
 },
 {
 "pf": "Non-PF",
@@ -4113,11 +5179,16 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
-"kofia_maturity": null
+"kofia_rate": 3.75,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 3.75,
+"wavg": 3.75,
+"top": 3.75,
+"n": 9
+},
+"kofia_maturity": "2026.12.24"
 },
 {
 "pf": "PF",
@@ -26834,10 +27905,12 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA",
-"asset": "기타",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "수익증권",
 "asset_notes": [
-"KOFIA: AB · 기타"
+"KOFIA: AB · 기타",
+"NICE: 수익증권",
+"의견서: 수익증권 (발행인 : 하나대체투자일반사모부동산투자신탁2"
 ],
 "spc_name": "코모레비제팔차",
 "sec_type": "ABSTB",
@@ -49542,9 +50615,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "특정금전신탁 수익권",
+"pf_source": "NICE·의견서",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 특정금전신탁 수익권"
 ],
 "spc_name": "굿챔피온제일차",
@@ -49583,9 +50657,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "의견서",
-"asset": "특정금전신탁 수익권",
+"pf_source": "NICE·의견서",
+"asset": "정기예금(원화)",
 "asset_notes": [
+"NICE: 정기예금(원화)",
 "의견서: 특정금전신탁 수익권"
 ],
 "spc_name": "굿챔피온제일차",
@@ -107425,10 +108500,11 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
-"asset": "매출채권",
+"pf_source": "KOFIA·NICE·의견서",
+"asset": "공사대금채권",
 "asset_notes": [
 "KOFIA: AB · 매출채권",
+"NICE: 공사대금채권",
 "의견서: 금전채권신탁 제1종 수익권"
 ],
 "spc_name": "뉴스타트디엠제칠차",
@@ -168970,10 +170046,11 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "KOFIA·의견서",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "대출채권",
 "asset_notes": [
 "KOFIA: AB · 대출채권",
+"NICE: 대출채권",
 "의견서: 대출채권"
 ],
 "spc_name": "에프엔대동제일차",
@@ -171806,47 +172883,5 @@ window.ABS_DATA = [
 "wavg": 3.14
 },
 "kofia_maturity": null
-},
-{
-"pf": "Non-PF",
-"pf_source": "KOFIA·NICE",
-"asset": "대출채권",
-"asset_notes": [
-"KOFIA: AB · 대출채권",
-"NICE: 대출채권"
-],
-"spc_name": "더모스트송파제일차",
-"sec_type": "ABSTB",
-"series": "17회차",
-"curr_rating": "A1(sf)",
-"prev_rating": null,
-"ratings_by_agency": {
-"NICE": "A1(sf)"
-},
-"issue_date": "2026.06.20",
-"maturity_date": "2026.09.20",
-"holding_period_days": 92,
-"issue_amount": "60",
-"arranger": "한화투자증권",
-"credit_supports": [
-{
-"company": "한화투자증권",
-"detail": "한화투자증권㈜의 대출채권 매입확약 및 자금보충 의무로 통제"
-}
-],
-"detail_source": "NICE",
-"agencies": [
-"NICE"
-],
-"kofia_rate": 3.95,
-"kofia_rate_source": "매출",
-"kofia_rate_lag_days": 0,
-"kofia_rate_detail": {
-"min": 3.95,
-"n": 1,
-"top": 3.95,
-"wavg": 3.95
-},
-"kofia_maturity": "2026.09.22"
 }
 ];
