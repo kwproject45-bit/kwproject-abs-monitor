@@ -1,4 +1,4 @@
-window.ABS_META = {"generated_at": "2026-12-23 12:01", "retain_days": 180, "sources": {"KIS": {"count": 65, "error": null, "last_ok": "2026-12-23 12:00", "last_try": "2026-12-23 12:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 1, "last_ok": "2026-12-23 12:01", "last_try": "2026-12-23 12:01", "ok": true, "pending": 45}, "KR": {"count": 90, "error": null, "last_ok": "2026-12-23 12:01", "last_try": "2026-12-23 12:00", "ok": true, "pending": 0}, "NICE": {"count": 341, "error": null, "last_ok": "2026-12-23 12:00", "last_try": "2026-12-23 12:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-23", "matched": 1452, "total": 2646}, "SCR": {"count": 2, "error": null, "last_ok": "2026-12-23 12:01", "last_try": "2026-12-23 12:01", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-23 18:00", "retain_days": 180, "sources": {"KIS": {"count": 72, "error": null, "last_ok": "2026-12-23 18:00", "last_try": "2026-12-23 18:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 16, "last_ok": "2026-12-23 18:00", "last_try": "2026-12-23 18:00", "ok": true, "pending": 33}, "KR": {"count": 97, "error": null, "last_ok": "2026-12-23 18:00", "last_try": "2026-12-23 18:00", "ok": true, "pending": 0}, "NICE": {"count": 359, "error": null, "last_ok": "2026-12-23 18:00", "last_try": "2026-12-23 18:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-23", "matched": 1452, "total": 2646}, "SCR": {"count": 2, "error": null, "last_ok": "2026-12-23 18:00", "last_try": "2026-12-23 18:00", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "Non-PF",
@@ -70,10 +70,15 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.3,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.3,
+"wavg": 4.3,
+"top": 4.3,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -110,10 +115,15 @@ window.ABS_DATA = [
 "agencies": [
 "KR"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 3.75,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 3.75,
+"wavg": 3.75,
+"top": 3.75,
+"n": 6
+},
 "kofia_maturity": null
 },
 {
@@ -150,17 +160,23 @@ window.ABS_DATA = [
 "KIS",
 "KR"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.45,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.16,
+"wavg": 4.41,
+"top": 4.45,
+"n": 10
+},
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE·의견서",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "기타",
 "asset_notes": [
+"KOFIA: AB · 회사채",
 "NICE: 기타",
 "의견서: 이익참가부사채 (발행회사: 케이스퀘어구로)"
 ],
@@ -187,10 +203,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.45,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.1,
+"wavg": 4.34,
+"top": 4.45,
+"n": 6
+},
 "kofia_maturity": null
 },
 {
@@ -226,17 +247,23 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.15,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.15,
+"wavg": 4.15,
+"top": 4.15,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
 "pf": "PF",
-"pf_source": "의견서",
-"asset": "PF대출채권 및 부수담보권 (차주 : 더린시티)",
+"pf_source": "KOFIA·의견서",
+"asset": "PF대출채권",
 "asset_notes": [
+"KOFIA: PF AB · 대출채권",
 "의견서: PF대출채권 및 부수담보권 (차주 : 더린시티)"
 ],
 "spc_name": "원더씨엘제사차",
@@ -264,17 +291,23 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.2,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.2,
+"wavg": 4.2,
+"top": 4.2,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE·의견서",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "대출채권",
 "asset_notes": [
+"KOFIA: AB · 대출채권",
 "NICE: 대출채권",
 "의견서: 대출채권 (차주 : 지유코어, 지엔티퍼스트)"
 ],
@@ -309,9 +342,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "Non-PF",
-"pf_source": "NICE·의견서",
+"pf_source": "KOFIA·NICE·의견서",
 "asset": "대출채권",
 "asset_notes": [
+"KOFIA: AB · 대출채권",
 "NICE: 대출채권",
 "의견서: 대출채권 (차주 : 케이더블유퍼스트)"
 ],
@@ -340,10 +374,15 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.15,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.15,
+"wavg": 4.15,
+"top": 4.15,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -386,12 +425,14 @@ window.ABS_DATA = [
 "kofia_maturity": null
 },
 {
-"pf": "Non-PF",
-"pf_source": "NICE·의견서",
-"asset": "수익증권",
+"pf": "PF",
+"pf_source": "KOFIA",
+"asset": "PF대출채권",
 "asset_notes": [
+"KOFIA: PF AB · 대출채권",
 "NICE: 수익증권",
-"의견서: 금전채권 신탁수익권 (신탁원본 : 대출채권 및 부수담보"
+"의견서: 금전채권 신탁수익권 (신탁원본 : 대출채권 및 부수담보",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF 아님, 의견서 PF 아님"
 ],
 "spc_name": "옥정도르제일차",
 "sec_type": "ABSTB",
@@ -418,17 +459,23 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.15,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.15,
+"wavg": 4.15,
+"top": 4.15,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
 "pf": "PF",
-"pf_source": "의견서",
-"asset": "PF대출채권 및 부수담보권 (차주 : 신촌에이텐피에프브",
+"pf_source": "KOFIA·의견서",
+"asset": "PF대출채권",
 "asset_notes": [
+"KOFIA: PF AB · 대출채권",
 "의견서: PF대출채권 및 부수담보권 (차주 : 신촌에이텐피에프브"
 ],
 "spc_name": "엠퍼스트신촌제일차",
@@ -475,6 +522,7 @@ window.ABS_DATA = [
 "curr_rating": "A2(sf)",
 "prev_rating": null,
 "ratings_by_agency": {
+"KIS": "A2(sf)",
 "KR": "A2(sf)"
 },
 "issue_date": "2026.12.23",
@@ -490,12 +538,18 @@ window.ABS_DATA = [
 ],
 "detail_source": "KR",
 "agencies": [
+"KIS",
 "KR"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 5.2,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 5.2,
+"wavg": 5.2,
+"top": 5.2,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -614,9 +668,10 @@ window.ABS_DATA = [
 },
 {
 "pf": "PF",
-"pf_source": "의견서",
-"asset": "PF대출채권 및 부수담보권 (차주 : 에이치엠오송제일차",
+"pf_source": "KOFIA·의견서",
+"asset": "PF대출채권",
 "asset_notes": [
+"KOFIA: PF AB · 대출채권",
 "의견서: PF대출채권 및 부수담보권 (차주 : 에이치엠오송제일차"
 ],
 "spc_name": "에이치엠오송제이차",
@@ -644,10 +699,15 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.4,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.35,
+"wavg": 4.37,
+"top": 4.35,
+"n": 2
+},
 "kofia_maturity": null
 },
 {
@@ -688,10 +748,15 @@ window.ABS_DATA = [
 "KR",
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.3,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.25,
+"wavg": 4.28,
+"top": 4.25,
+"n": 6
+},
 "kofia_maturity": null
 },
 {
@@ -730,10 +795,59 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.1,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.1,
+"wavg": 4.1,
+"top": 4.1,
+"n": 2
+},
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "기타",
+"asset_notes": [
+"KOFIA: AB · 기타",
+"의견서: 아이엠뱅크 MMT"
+],
+"spc_name": "에스에프어브로드제팔차",
+"sec_type": "ABSTB",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KIS": "A1(sf)",
+"KR": "A1(sf)"
+},
+"issue_date": "2026.12.23",
+"maturity_date": "2026.12.24",
+"holding_period_days": 1,
+"issue_amount": "100",
+"arranger": "DS투자증권",
+"credit_supports": [
+{
+"company": "미래에셋증권",
+"detail": "미래에셋증권(주)의 환매조건부채권(RP) 환매대금 지급의무"
+}
+],
+"detail_source": "KIS",
+"agencies": [
+"KIS",
+"KR"
+],
+"kofia_rate": 4.1,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 4.1,
+"wavg": 4.1,
+"top": 4.1,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -810,6 +924,132 @@ window.ABS_DATA = [
 "kofia_rate_source": null,
 "kofia_rate_lag_days": null,
 "kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "의견서",
+"asset": "경남은행의 정기예금으로 운용되는 특정금전신탁 수익권",
+"asset_notes": [
+"의견서: 경남은행의 정기예금으로 운용되는 특정금전신탁 수익권"
+],
+"spc_name": "루크로스제십일차",
+"sec_type": "ABCP",
+"series": "1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.23",
+"maturity_date": "2027.08.10",
+"holding_period_days": 230,
+"issue_amount": "2,450",
+"arranger": "부국증권",
+"credit_supports": [
+{
+"company": "경남은행",
+"detail": "정기예금 원리금 상환 의무자인 ㈜경남은행의 신용도 수준으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"NICE"
+],
+"kofia_rate": 3.81,
+"kofia_rate_source": "직접매입(할인)",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 3.81,
+"wavg": 3.81,
+"top": 3.81,
+"n": 49
+},
+"kofia_maturity": null
+},
+{
+"pf": "PF",
+"pf_source": "KOFIA·NICE",
+"asset": "PF대출채권",
+"asset_notes": [
+"KOFIA: PF AB · 대출채권",
+"NICE: PF대출채권",
+"의견서: 대출채권(자산유동화대출)",
+"※ 근거가 엇갈려 PF로 분류: KOFIA PF, NICE PF, 의견서 PF 아님"
+],
+"spc_name": "더블에이플러스제오차",
+"sec_type": "ABSTB",
+"series": "8회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KR": "A1(sf)",
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.23",
+"maturity_date": "2026.12.29",
+"holding_period_days": 6,
+"issue_amount": "2,500",
+"arranger": "메리츠증권",
+"credit_supports": [
+{
+"company": "현대건설",
+"detail": "현대건설㈜의 자금보충 및 조건부 채무인수 의무로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KR",
+"NICE"
+],
+"kofia_rate": null,
+"kofia_rate_source": null,
+"kofia_rate_lag_days": null,
+"kofia_rate_detail": null,
+"kofia_maturity": null
+},
+{
+"pf": "Non-PF",
+"pf_source": "KOFIA·의견서",
+"asset": "정기예금",
+"asset_notes": [
+"KOFIA: AB · 정기예금",
+"의견서: 국민은행의 정기예금으로 운용되는 특정금전신탁 수익권"
+],
+"spc_name": "금서희제일차",
+"sec_type": "ABSTB",
+"series": "1-1회차",
+"curr_rating": "A1(sf)",
+"prev_rating": null,
+"ratings_by_agency": {
+"KIS": "A1(sf)",
+"NICE": "A1(sf)"
+},
+"issue_date": "2026.12.23",
+"maturity_date": "2027.01.05",
+"holding_period_days": 13,
+"issue_amount": "2,352",
+"arranger": "BNK투자증권",
+"credit_supports": [
+{
+"company": "국민은행",
+"detail": "정기예금 원리금 상환의무자인 ㈜국민은행의 신용도 수준으로 통제"
+}
+],
+"detail_source": "NICE",
+"agencies": [
+"KIS",
+"NICE"
+],
+"kofia_rate": 3.7,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 0,
+"kofia_rate_detail": {
+"min": 3.7,
+"wavg": 3.7,
+"top": 3.7,
+"n": 12
+},
 "kofia_maturity": null
 },
 {
@@ -4017,10 +4257,15 @@ window.ABS_DATA = [
 "agencies": [
 "NICE"
 ],
-"kofia_rate": null,
-"kofia_rate_source": null,
-"kofia_rate_lag_days": null,
-"kofia_rate_detail": null,
+"kofia_rate": 4.3,
+"kofia_rate_source": "매출",
+"kofia_rate_lag_days": 2,
+"kofia_rate_detail": {
+"min": 4.3,
+"wavg": 4.3,
+"top": 4.3,
+"n": 1
+},
 "kofia_maturity": null
 },
 {
@@ -4964,9 +5209,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": "2027.01.08"
 },
@@ -16108,7 +16353,7 @@ window.ABS_DATA = [
 "pf_source": "KOFIA·NICE·의견서",
 "asset": "기타, 주식",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 주식",
 "NICE: 기타, 주식",
 "의견서: 한화임팩트 보통주식 및 한화솔루션와 체결한 주가수익스왑"
 ],
@@ -20730,7 +20975,7 @@ window.ABS_DATA = [
 "pf_source": "KOFIA·NICE·의견서",
 "asset": "기타, 주식",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 수익증권(증서)",
 "NICE: 기타, 주식",
 "의견서: 한화임팩트 보통주식 및 한화솔루션와 체결한 주가수익스왑"
 ],
@@ -21325,7 +21570,7 @@ window.ABS_DATA = [
 "pf_source": "KOFIA·NICE·의견서",
 "asset": "기타, 주식",
 "asset_notes": [
-"KOFIA: AB · 기타",
+"KOFIA: AB · 주식",
 "NICE: 기타, 주식",
 "의견서: 한화임팩트 보통주식 및 한화솔루션와 체결한 주가수익스왑"
 ],
