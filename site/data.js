@@ -1,4 +1,4 @@
-window.ABS_META = {"generated_at": "2026-12-25 12:00", "retain_days": 180, "sources": {"KIS": {"count": 57, "error": null, "last_ok": "2026-12-25 12:00", "last_try": "2026-12-25 12:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 1, "last_ok": "2026-12-25 12:00", "last_try": "2026-12-25 12:00", "ok": true, "pending": 21}, "KR": {"count": 73, "error": null, "last_ok": "2026-12-25 12:00", "last_try": "2026-12-25 12:00", "ok": true, "pending": 0}, "NICE": {"count": 315, "error": null, "last_ok": "2026-12-25 12:00", "last_try": "2026-12-25 12:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-25", "matched": 1463, "total": 2649}, "SCR": {"count": 2, "error": null, "last_ok": "2026-12-25 12:00", "last_try": "2026-12-25 12:00", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2026-12-25 18:00", "retain_days": 180, "sources": {"KIS": {"count": 57, "error": null, "last_ok": "2026-12-25 18:00", "last_try": "2026-12-25 18:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2026-12-25 18:00", "last_try": "2026-12-25 18:00", "ok": true, "pending": 21}, "KR": {"count": 73, "error": null, "last_ok": "2026-12-25 18:00", "last_try": "2026-12-25 18:00", "ok": true, "pending": 0}, "NICE": {"count": 315, "error": null, "last_ok": "2026-12-25 18:00", "last_try": "2026-12-25 18:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2026-12-25", "matched": 1463, "total": 2649}, "SCR": {"count": 2, "error": null, "last_ok": "2026-12-25 18:00", "last_try": "2026-12-25 18:00", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "Non-PF",
@@ -2690,9 +2690,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.3,
-"wavg": 4.3,
+"n": 1,
 "top": 4.3,
-"n": 1
+"wavg": 4.3
 },
 "kofia_maturity": "2027.03.22"
 },
