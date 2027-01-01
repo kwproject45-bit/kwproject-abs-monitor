@@ -1,4 +1,4 @@
-window.ABS_META = {"generated_at": "2027-01-01 12:00", "retain_days": 180, "sources": {"KIS": {"count": 45, "error": null, "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 12:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 5, "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 12:00", "ok": true, "pending": 20}, "KR": {"count": 48, "error": null, "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 12:00", "ok": true, "pending": 0}, "NICE": {"count": 278, "error": null, "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 12:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2027-01-01", "matched": 1487, "total": 2639}, "SCR": {"count": 1, "error": null, "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 12:00", "ok": true, "pending": 0}}};
+window.ABS_META = {"generated_at": "2027-01-01 18:03", "retain_days": 180, "sources": {"KIS": {"count": 45, "error": null, "last_ok": "2027-01-01 18:00", "last_try": "2027-01-01 18:00", "ok": true, "pending": 0}, "KOFIA": {"error": null, "filled": 0, "last_ok": "2027-01-01 18:03", "last_try": "2027-01-01 18:03", "ok": true, "pending": 20}, "KR": {"count": 48, "error": "www.korearatings.com 요청 과다(429)로 일시 차단", "last_ok": "2027-01-01 12:00", "last_try": "2027-01-01 18:00", "ok": false, "pending": 0}, "NICE": {"count": 278, "error": null, "last_ok": "2027-01-01 18:00", "last_try": "2027-01-01 18:00", "ok": true, "pending": 0}, "NICE_SPC": {"date": "2027-01-01", "matched": 1487, "total": 2639}, "SCR": {"count": 1, "error": null, "last_ok": "2027-01-01 18:03", "last_try": "2027-01-01 18:03", "ok": true, "pending": 0}}};
 window.ABS_DATA = [
 {
 "pf": "Non-PF",
@@ -463,9 +463,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.2,
-"wavg": 4.2,
+"n": 1,
 "top": 4.2,
-"n": 1
+"wavg": 4.2
 },
 "kofia_maturity": null
 },
@@ -1039,9 +1039,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.15,
-"wavg": 4.15,
+"n": 1,
 "top": 4.15,
-"n": 1
+"wavg": 4.15
 },
 "kofia_maturity": null
 },
@@ -2896,9 +2896,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 3.95,
-"wavg": 3.95,
+"n": 1,
 "top": 3.95,
-"n": 1
+"wavg": 3.95
 },
 "kofia_maturity": "2027.01.04"
 },
@@ -3631,9 +3631,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.05,
-"wavg": 4.1,
+"n": 2,
 "top": 4.05,
-"n": 2
+"wavg": 4.1
 },
 "kofia_maturity": "2027.03.29"
 },
@@ -4011,9 +4011,9 @@ window.ABS_DATA = [
 "kofia_rate_lag_days": 0,
 "kofia_rate_detail": {
 "min": 4.21,
-"wavg": 4.22,
+"n": 4,
 "top": 4.23,
-"n": 4
+"wavg": 4.22
 },
 "kofia_maturity": "2027.01.29"
 },
